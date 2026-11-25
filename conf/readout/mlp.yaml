@@ -3,3 +3,4 @@ type: mlp
 hidden_dim: 512
 num_layers: 3     # Linear layers, including the output layer
 dropout: 0.1
+input_dropout: 0.0  # Dropout on the input features before the first layer (0 = off)

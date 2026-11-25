@@ -15,12 +15,14 @@ class LinearReadout(nn.Module):
 
 
 class MLPReadout(nn.Module):
-    """num_layers Linear layers (including the output layer) with ReLU and dropout."""
+    """num_layers Linear layers (including the output layer) with ReLU and dropout.
 
-    def __init__(self, in_dim, n_targets, hidden_dim=512, num_layers=3, dropout=0.1):
+    input_dropout randomly zeroes input features (e.g. fingerprint bits) during training."""
+
+    def __init__(self, in_dim, n_targets, hidden_dim=512, num_layers=3, dropout=0.1, input_dropout=0.0):
         super().__init__()
         dims = [in_dim] + [hidden_dim] * (num_layers - 1)
-        layers = []
+        layers = [nn.Dropout(input_dropout)] if input_dropout > 0 else []
         for a, b in zip(dims[:-1], dims[1:]):
             layers += [nn.Linear(a, b), nn.ReLU(), nn.Dropout(dropout)]
         self.mlp = nn.Sequential(*layers, nn.Linear(dims[-1], n_targets))

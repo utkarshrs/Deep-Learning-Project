@@ -1,0 +1,29 @@
+# @package _global_
+# Random search over LightGBM parameters, selected on VALIDATION.
+# n_estimators is not searched: boosting stops early on the validation split.
+# Classification (maximize macro MCC):
+#   python finetune.py -m hparams_search=lgbm_random model=morgan_rdkit_lgbm task=classification device=cpu
+# Regression (minimize macro ST-RAE): add hydra.sweeper.direction=minimize
+defaults:
+  - override /hydra/sweeper: optuna
+  - override /hydra/sweeper/sampler: random
+
+hydra:
+  sweeper:
+    direction: maximize
+    study_name: ${task}_${model.name}
+    n_trials: 30
+    n_jobs: 1
+    sampler:
+      seed: 0
+    params:
+      model.params.learning_rate: tag(log, interval(0.01, 0.1))
+      model.params.num_leaves: tag(log, int(interval(8, 128)))
+      model.params.min_child_samples: tag(log, int(interval(5, 100)))
+      model.params.subsample: interval(0.5, 1.0)
+      model.params.colsample_bytree: interval(0.05, 0.5)
+      model.params.reg_lambda: tag(log, interval(1e-3, 10.0))
+      model.params.reg_alpha: tag(log, interval(1e-3, 10.0))
+  sweep:
+    dir: runs/search/${task}/${model.name}/${now:%Y-%m-%d_%H-%M-%S}
+    subdir: trial_${hydra.job.num}

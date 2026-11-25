@@ -1,0 +1,28 @@
+# @package _global_
+# Random search over MLP readout + training hyperparameters, selected on VALIDATION.
+# Classification (maximize macro MCC):
+#   python finetune.py -m hparams_search=mlp_random model=morgan_mlp task=classification device=cpu
+# Regression (minimize macro ST-RAE): add hydra.sweeper.direction=minimize
+defaults:
+  - override /hydra/sweeper: optuna
+  - override /hydra/sweeper/sampler: random
+
+hydra:
+  sweeper:
+    direction: maximize
+    study_name: ${task}_${model.name}
+    n_trials: 30
+    n_jobs: 1
+    sampler:
+      seed: 0
+    params:
+      model.readout_lr: tag(log, interval(1e-4, 3e-3))
+      train.weight_decay: tag(log, interval(1e-5, 1e-1))
+      train.batch_size: choice(32, 64, 128, 256)
+      readout.hidden_dim: choice(128, 256, 512, 1024, 2048)
+      readout.num_layers: choice(2, 3, 4, 5, 6)
+      readout.dropout: interval(0.0, 0.5)
+      readout.input_dropout: interval(0.0, 0.3)
+  sweep:
+    dir: runs/search/${task}/${model.name}/${now:%Y-%m-%d_%H-%M-%S}
+    subdir: trial_${hydra.job.num}

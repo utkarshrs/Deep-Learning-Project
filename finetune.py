@@ -189,7 +189,8 @@ def main(cfg):
     else:
         predict_frame = train_torch(cfg, train, val, targets, task, data, out)
     validation_predictions = predict_frame(val)
-    (out / 'validation_metrics.json').write_text(json.dumps(metrics(val, validation_predictions, targets, task), indent=2))
+    val_scores = metrics(val, validation_predictions, targets, task)
+    (out / 'validation_metrics.json').write_text(json.dumps(val_scores, indent=2))
     vp = val[['SMILES', 'Molecule_Name']].copy()
     vp[targets] = validation_predictions
     vp.to_csv(out / 'validation_predictions.csv', index=False)
@@ -207,6 +208,8 @@ def main(cfg):
     output[targets] = predictions
     output.to_csv(out / 'test_predictions.csv', index=False)
     print(f'Held-out test metrics: {test_scores}')
+    # Validation score for Hydra sweepers (e.g. hparams_search=mlp_random). Never the test score.
+    return val_scores['macro_ST-RAE' if task == 'regression' else 'macro_MCC']
 
 if __name__ == '__main__':
     main()

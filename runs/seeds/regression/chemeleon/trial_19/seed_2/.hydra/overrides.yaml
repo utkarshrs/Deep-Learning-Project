@@ -1,0 +1,12 @@
+- model=chemeleon
+- task=regression
+- device=cuda
+- model.encoder_lr=8.312119294076976e-06
+- model.readout_lr=0.00011638520567453008
+- train.weight_decay=0.01581916435704675
+- train.batch_size=16
+- readout.hidden_dim=256
+- readout.num_layers=4
+- readout.dropout=0.19633783827354717
+- readout.input_dropout=0.28692171683878465
+- seed=2

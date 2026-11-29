@@ -1,0 +1,22 @@
+task: regression
+data: data
+seed: 42
+device: cuda
+readout:
+  type: mlp
+  hidden_dim: 512
+  num_layers: 3
+  dropout: 0.01032549973286434
+  input_dropout: 0.22751359615084243
+model:
+  name: chemeleon
+  type: chemeleon
+  checkpoint: ~/.chemprop/chemeleon_mp.pt
+  freeze_encoder: false
+  encoder_lr: 1.3063463033178343e-06
+  readout_lr: 0.00043821378082911107
+train:
+  epochs: 30
+  batch_size: 8
+  weight_decay: 0.00017667842861717487
+  grad_clip: 1.0

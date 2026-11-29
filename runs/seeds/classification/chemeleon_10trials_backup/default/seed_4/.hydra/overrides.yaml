@@ -1,0 +1,4 @@
+- model=chemeleon
+- task=classification
+- device=cuda
+- seed=4

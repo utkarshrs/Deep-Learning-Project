@@ -1,0 +1,13 @@
+- model.encoder_lr=2.793593845747821e-06
+- model.readout_lr=0.0025546171024201023
+- train.weight_decay=0.0006144711744841963
+- train.batch_size=8
+- readout.hidden_dim=2048
+- readout.num_layers=5
+- readout.dropout=0.21192752427908984
+- readout.input_dropout=0.1819179642383773
+- hparams_search=chemeleon_random
+- model=chemeleon
+- task=classification
+- seed=42
+- device=cuda

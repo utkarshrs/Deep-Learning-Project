@@ -2,6 +2,7 @@
 # This constraint preserves that tested version when resolving other packages.
 torch==2.6.0
 atom-jepa[rdkit]==0.3.0
+chemprop==2.3.1
 pandas>=2.2,<3
 scikit-learn>=1.5,<2
 e3nn==0.5.8

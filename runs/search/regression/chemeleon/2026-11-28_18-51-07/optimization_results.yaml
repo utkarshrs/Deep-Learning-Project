@@ -1,0 +1,11 @@
+name: optuna
+best_params:
+  model.encoder_lr: 9.015509585925335e-05
+  model.readout_lr: 0.001971081254611066
+  train.weight_decay: 0.0002252349634321645
+  train.batch_size: 8
+  readout.hidden_dim: 128
+  readout.num_layers: 2
+  readout.dropout: 0.4909146949091266
+  readout.input_dropout: 0.14351109211199642
+best_value: 0.6863149651633187

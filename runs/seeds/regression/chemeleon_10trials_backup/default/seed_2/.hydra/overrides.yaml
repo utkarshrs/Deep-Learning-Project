@@ -1,0 +1,4 @@
+- model=chemeleon
+- task=regression
+- device=cuda
+- seed=2

@@ -1,0 +1,5 @@
+- model=chemeleon
+- task=regression
+- seed=42
+- device=cuda
+- model.freeze_encoder=false

@@ -1,0 +1,22 @@
+task: classification
+data: data
+seed: 42
+device: cuda
+readout:
+  type: mlp
+  hidden_dim: 2048
+  num_layers: 6
+  dropout: 0.4844858523351759
+  input_dropout: 0.27148450366497806
+model:
+  name: chemeleon
+  type: chemeleon
+  checkpoint: ~/.chemprop/chemeleon_mp.pt
+  freeze_encoder: false
+  encoder_lr: 3.105463076981121e-06
+  readout_lr: 0.000962841177215152
+train:
+  epochs: 30
+  batch_size: 16
+  weight_decay: 0.0011728273061711366
+  grad_clip: 1.0

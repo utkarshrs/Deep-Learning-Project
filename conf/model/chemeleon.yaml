@@ -1,0 +1,19 @@
+# @package _global_
+# CheMeleon message-passing foundation model (Chemprop v2) + readout head.
+# Checkpoint: Zenodo record 15460715, file chemeleon_mp.pt (download once, see docs/gate_chemeleon.md).
+defaults:
+  - override /readout: mlp
+
+model:
+  name: chemeleon
+  type: chemeleon
+  checkpoint: ~/.chemprop/chemeleon_mp.pt
+  freeze_encoder: false   # true trains only the readout head
+  encoder_lr: 1.0e-5
+  readout_lr: 1.0e-3
+
+train:
+  epochs: 30
+  batch_size: 32
+  weight_decay: 1.0e-4
+  grad_clip: 1.0

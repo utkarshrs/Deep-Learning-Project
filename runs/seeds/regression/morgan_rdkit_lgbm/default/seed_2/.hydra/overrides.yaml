@@ -1,0 +1,4 @@
+- model=morgan_rdkit_lgbm
+- task=regression
+- device=cpu
+- seed=2

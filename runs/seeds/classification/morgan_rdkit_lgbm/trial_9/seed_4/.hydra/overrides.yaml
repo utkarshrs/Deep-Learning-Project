@@ -1,0 +1,11 @@
+- model=morgan_rdkit_lgbm
+- task=classification
+- device=cpu
+- model.params.learning_rate=0.013746209273114545
+- model.params.num_leaves=13
+- model.params.min_child_samples=14
+- model.params.subsample=0.9104966149239675
+- model.params.colsample_bytree=0.09369557410687758
+- model.params.reg_lambda=2.247913678489981
+- model.params.reg_alpha=0.002423224390060893
+- seed=4

@@ -1,0 +1,4 @@
+- model=rdkit_mlp
+- task=classification
+- device=cpu
+- seed=1

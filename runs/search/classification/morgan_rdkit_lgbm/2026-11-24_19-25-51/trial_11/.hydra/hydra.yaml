@@ -1,0 +1,186 @@
+hydra:
+  run:
+    dir: runs/${task}/${model.name}/${now:%Y-%m-%d_%H-%M-%S}
+  sweep:
+    dir: runs/search/${task}/${model.name}/${now:%Y-%m-%d_%H-%M-%S}
+    subdir: trial_${hydra.job.num}
+  launcher:
+    _target_: hydra._internal.core_plugins.basic_launcher.BasicLauncher
+  sweeper:
+    sampler:
+      _target_: optuna.samplers.RandomSampler
+      seed: 0
+    _target_: hydra_plugins.hydra_optuna_sweeper.optuna_sweeper.OptunaSweeper
+    direction: maximize
+    storage: null
+    study_name: ${task}_${model.name}
+    n_trials: 30
+    n_jobs: 1
+    max_failure_rate: 0.0
+    search_space: null
+    params:
+      model.params.learning_rate: tag(log, interval(0.01, 0.1))
+      model.params.num_leaves: tag(log, int(interval(8, 128)))
+      model.params.min_child_samples: tag(log, int(interval(5, 100)))
+      model.params.subsample: interval(0.5, 1.0)
+      model.params.colsample_bytree: interval(0.05, 0.5)
+      model.params.reg_lambda: tag(log, interval(1e-3, 10.0))
+      model.params.reg_alpha: tag(log, interval(1e-3, 10.0))
+    custom_search_space: null
+  help:
+    app_name: ${hydra.job.name}
+    header: '${hydra.help.app_name} is powered by Hydra.
+
+      '
+    footer: 'Powered by Hydra (https://hydra.cc)
+
+      Use --hydra-help to view Hydra specific help
+
+      '
+    template: '${hydra.help.header}
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (group=option)
+
+
+      $APP_CONFIG_GROUPS
+
+
+      == Config ==
+
+      Override anything in the config (foo.bar=value)
+
+
+      $CONFIG
+
+
+      ${hydra.help.footer}
+
+      '
+  hydra_help:
+    template: 'Hydra (${hydra.runtime.version})
+
+      See https://hydra.cc for more info.
+
+
+      == Flags ==
+
+      $FLAGS_HELP
+
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (For example, append hydra/job_logging=disabled
+      to command line)
+
+
+      $HYDRA_CONFIG_GROUPS
+
+
+      Use ''--cfg hydra'' to Show the Hydra config.
+
+      '
+    hydra_help: ???
+  hydra_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '[%(asctime)s][HYDRA] %(message)s'
+    handlers:
+      console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+    root:
+      level: INFO
+      handlers:
+      - console
+    loggers:
+      logging_example:
+        level: DEBUG
+    disable_existing_loggers: false
+  job_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '[%(asctime)s][%(name)s][%(levelname)s] - %(message)s'
+    handlers:
+      console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+      file:
+        class: logging.FileHandler
+        formatter: simple
+        filename: ${hydra.runtime.output_dir}/${hydra.job.name}.log
+    root:
+      level: INFO
+      handlers:
+      - console
+      - file
+    disable_existing_loggers: false
+  env: {}
+  mode: MULTIRUN
+  searchpath: []
+  callbacks: {}
+  output_subdir: .hydra
+  overrides:
+    hydra:
+    - hydra.mode=MULTIRUN
+    task:
+    - model.params.learning_rate=0.01318853515171681
+    - model.params.num_leaves=17
+    - model.params.min_child_samples=7
+    - model.params.subsample=0.658991589696988
+    - model.params.colsample_bytree=0.23641834753160149
+    - model.params.reg_lambda=0.0018054687897594653
+    - model.params.reg_alpha=0.5886924655520671
+    - hparams_search=lgbm_random
+    - model=morgan_rdkit_lgbm
+    - task=classification
+    - device=cpu
+  job:
+    name: finetune
+    chdir: false
+    override_dirname: device=cpu,hparams_search=lgbm_random,model.params.colsample_bytree=0.23641834753160149,model.params.learning_rate=0.01318853515171681,model.params.min_child_samples=7,model.params.num_leaves=17,model.params.reg_alpha=0.5886924655520671,model.params.reg_lambda=0.0018054687897594653,model.params.subsample=0.658991589696988,model=morgan_rdkit_lgbm,task=classification
+    id: '11'
+    num: 11
+    config_name: config
+    env_set: {}
+    env_copy: []
+    config:
+      override_dirname:
+        kv_sep: '='
+        item_sep: ','
+        exclude_keys: []
+  runtime:
+    version: 1.3.2
+    version_base: '1.3'
+    cwd: /Users/utkarsh/Projects/Deep-Learning-Project
+    config_sources:
+    - path: hydra.conf
+      schema: pkg
+      provider: hydra
+    - path: /Users/utkarsh/Projects/Deep-Learning-Project/conf
+      schema: file
+      provider: main
+    - path: ''
+      schema: structured
+      provider: schema
+    output_dir: /Users/utkarsh/Projects/Deep-Learning-Project/runs/search/classification/morgan_rdkit_lgbm/2026-11-24_19-25-51/trial_11
+    choices:
+      hparams_search: lgbm_random
+      model: morgan_rdkit_lgbm
+      readout: mlp
+      hydra/env: default
+      hydra/callbacks: null
+      hydra/job_logging: default
+      hydra/hydra_logging: default
+      hydra/hydra_help: default
+      hydra/help: default
+      hydra/sweeper: optuna
+      hydra/sweeper/sampler: random
+      hydra/launcher: basic
+      hydra/output: default
+  verbose: false

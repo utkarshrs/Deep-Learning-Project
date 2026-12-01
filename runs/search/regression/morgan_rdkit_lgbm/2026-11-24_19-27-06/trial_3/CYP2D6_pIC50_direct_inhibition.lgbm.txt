@@ -1,0 +1,3175 @@
+tree
+version=v4
+num_class=1
+num_tree_per_iteration=1
+label_index=0
+max_feature_idx=1223
+objective=regression
+feature_names=Column_0 Column_1 Column_2 Column_3 Column_4 Column_5 Column_6 Column_7 Column_8 Column_9 Column_10 Column_11 Column_12 Column_13 Column_14 Column_15 Column_16 Column_17 Column_18 Column_19 Column_20 Column_21 Column_22 Column_23 Column_24 Column_25 Column_26 Column_27 Column_28 Column_29 Column_30 Column_31 Column_32 Column_33 Column_34 Column_35 Column_36 Column_37 Column_38 Column_39 Column_40 Column_41 Column_42 Column_43 Column_44 Column_45 Column_46 Column_47 Column_48 Column_49 Column_50 Column_51 Column_52 Column_53 Column_54 Column_55 Column_56 Column_57 Column_58 Column_59 Column_60 Column_61 Column_62 Column_63 Column_64 Column_65 Column_66 Column_67 Column_68 Column_69 Column_70 Column_71 Column_72 Column_73 Column_74 Column_75 Column_76 Column_77 Column_78 Column_79 Column_80 Column_81 Column_82 Column_83 Column_84 Column_85 Column_86 Column_87 Column_88 Column_89 Column_90 Column_91 Column_92 Column_93 Column_94 Column_95 Column_96 Column_97 Column_98 Column_99 Column_100 Column_101 Column_102 Column_103 Column_104 Column_105 Column_106 Column_107 Column_108 Column_109 Column_110 Column_111 Column_112 Column_113 Column_114 Column_115 Column_116 Column_117 Column_118 Column_119 Column_120 Column_121 Column_122 Column_123 Column_124 Column_125 Column_126 Column_127 Column_128 Column_129 Column_130 Column_131 Column_132 Column_133 Column_134 Column_135 Column_136 Column_137 Column_138 Column_139 Column_140 Column_141 Column_142 Column_143 Column_144 Column_145 Column_146 Column_147 Column_148 Column_149 Column_150 Column_151 Column_152 Column_153 Column_154 Column_155 Column_156 Column_157 Column_158 Column_159 Column_160 Column_161 Column_162 Column_163 Column_164 Column_165 Column_166 Column_167 Column_168 Column_169 Column_170 Column_171 Column_172 Column_173 Column_174 Column_175 Column_176 Column_177 Column_178 Column_179 Column_180 Column_181 Column_182 Column_183 Column_184 Column_185 Column_186 Column_187 Column_188 Column_189 Column_190 Column_191 Column_192 Column_193 Column_194 Column_195 Column_196 Column_197 Column_198 Column_199 Column_200 Column_201 Column_202 Column_203 Column_204 Column_205 Column_206 Column_207 Column_208 Column_209 Column_210 Column_211 Column_212 Column_213 Column_214 Column_215 Column_216 Column_217 Column_218 Column_219 Column_220 Column_221 Column_222 Column_223 Column_224 Column_225 Column_226 Column_227 Column_228 Column_229 Column_230 Column_231 Column_232 Column_233 Column_234 Column_235 Column_236 Column_237 Column_238 Column_239 Column_240 Column_241 Column_242 Column_243 Column_244 Column_245 Column_246 Column_247 Column_248 Column_249 Column_250 Column_251 Column_252 Column_253 Column_254 Column_255 Column_256 Column_257 Column_258 Column_259 Column_260 Column_261 Column_262 Column_263 Column_264 Column_265 Column_266 Column_267 Column_268 Column_269 Column_270 Column_271 Column_272 Column_273 Column_274 Column_275 Column_276 Column_277 Column_278 Column_279 Column_280 Column_281 Column_282 Column_283 Column_284 Column_285 Column_286 Column_287 Column_288 Column_289 Column_290 Column_291 Column_292 Column_293 Column_294 Column_295 Column_296 Column_297 Column_298 Column_299 Column_300 Column_301 Column_302 Column_303 Column_304 Column_305 Column_306 Column_307 Column_308 Column_309 Column_310 Column_311 Column_312 Column_313 Column_314 Column_315 Column_316 Column_317 Column_318 Column_319 Column_320 Column_321 Column_322 Column_323 Column_324 Column_325 Column_326 Column_327 Column_328 Column_329 Column_330 Column_331 Column_332 Column_333 Column_334 Column_335 Column_336 Column_337 Column_338 Column_339 Column_340 Column_341 Column_342 Column_343 Column_344 Column_345 Column_346 Column_347 Column_348 Column_349 Column_350 Column_351 Column_352 Column_353 Column_354 Column_355 Column_356 Column_357 Column_358 Column_359 Column_360 Column_361 Column_362 Column_363 Column_364 Column_365 Column_366 Column_367 Column_368 Column_369 Column_370 Column_371 Column_372 Column_373 Column_374 Column_375 Column_376 Column_377 Column_378 Column_379 Column_380 Column_381 Column_382 Column_383 Column_384 Column_385 Column_386 Column_387 Column_388 Column_389 Column_390 Column_391 Column_392 Column_393 Column_394 Column_395 Column_396 Column_397 Column_398 Column_399 Column_400 Column_401 Column_402 Column_403 Column_404 Column_405 Column_406 Column_407 Column_408 Column_409 Column_410 Column_411 Column_412 Column_413 Column_414 Column_415 Column_416 Column_417 Column_418 Column_419 Column_420 Column_421 Column_422 Column_423 Column_424 Column_425 Column_426 Column_427 Column_428 Column_429 Column_430 Column_431 Column_432 Column_433 Column_434 Column_435 Column_436 Column_437 Column_438 Column_439 Column_440 Column_441 Column_442 Column_443 Column_444 Column_445 Column_446 Column_447 Column_448 Column_449 Column_450 Column_451 Column_452 Column_453 Column_454 Column_455 Column_456 Column_457 Column_458 Column_459 Column_460 Column_461 Column_462 Column_463 Column_464 Column_465 Column_466 Column_467 Column_468 Column_469 Column_470 Column_471 Column_472 Column_473 Column_474 Column_475 Column_476 Column_477 Column_478 Column_479 Column_480 Column_481 Column_482 Column_483 Column_484 Column_485 Column_486 Column_487 Column_488 Column_489 Column_490 Column_491 Column_492 Column_493 Column_494 Column_495 Column_496 Column_497 Column_498 Column_499 Column_500 Column_501 Column_502 Column_503 Column_504 Column_505 Column_506 Column_507 Column_508 Column_509 Column_510 Column_511 Column_512 Column_513 Column_514 Column_515 Column_516 Column_517 Column_518 Column_519 Column_520 Column_521 Column_522 Column_523 Column_524 Column_525 Column_526 Column_527 Column_528 Column_529 Column_530 Column_531 Column_532 Column_533 Column_534 Column_535 Column_536 Column_537 Column_538 Column_539 Column_540 Column_541 Column_542 Column_543 Column_544 Column_545 Column_546 Column_547 Column_548 Column_549 Column_550 Column_551 Column_552 Column_553 Column_554 Column_555 Column_556 Column_557 Column_558 Column_559 Column_560 Column_561 Column_562 Column_563 Column_564 Column_565 Column_566 Column_567 Column_568 Column_569 Column_570 Column_571 Column_572 Column_573 Column_574 Column_575 Column_576 Column_577 Column_578 Column_579 Column_580 Column_581 Column_582 Column_583 Column_584 Column_585 Column_586 Column_587 Column_588 Column_589 Column_590 Column_591 Column_592 Column_593 Column_594 Column_595 Column_596 Column_597 Column_598 Column_599 Column_600 Column_601 Column_602 Column_603 Column_604 Column_605 Column_606 Column_607 Column_608 Column_609 Column_610 Column_611 Column_612 Column_613 Column_614 Column_615 Column_616 Column_617 Column_618 Column_619 Column_620 Column_621 Column_622 Column_623 Column_624 Column_625 Column_626 Column_627 Column_628 Column_629 Column_630 Column_631 Column_632 Column_633 Column_634 Column_635 Column_636 Column_637 Column_638 Column_639 Column_640 Column_641 Column_642 Column_643 Column_644 Column_645 Column_646 Column_647 Column_648 Column_649 Column_650 Column_651 Column_652 Column_653 Column_654 Column_655 Column_656 Column_657 Column_658 Column_659 Column_660 Column_661 Column_662 Column_663 Column_664 Column_665 Column_666 Column_667 Column_668 Column_669 Column_670 Column_671 Column_672 Column_673 Column_674 Column_675 Column_676 Column_677 Column_678 Column_679 Column_680 Column_681 Column_682 Column_683 Column_684 Column_685 Column_686 Column_687 Column_688 Column_689 Column_690 Column_691 Column_692 Column_693 Column_694 Column_695 Column_696 Column_697 Column_698 Column_699 Column_700 Column_701 Column_702 Column_703 Column_704 Column_705 Column_706 Column_707 Column_708 Column_709 Column_710 Column_711 Column_712 Column_713 Column_714 Column_715 Column_716 Column_717 Column_718 Column_719 Column_720 Column_721 Column_722 Column_723 Column_724 Column_725 Column_726 Column_727 Column_728 Column_729 Column_730 Column_731 Column_732 Column_733 Column_734 Column_735 Column_736 Column_737 Column_738 Column_739 Column_740 Column_741 Column_742 Column_743 Column_744 Column_745 Column_746 Column_747 Column_748 Column_749 Column_750 Column_751 Column_752 Column_753 Column_754 Column_755 Column_756 Column_757 Column_758 Column_759 Column_760 Column_761 Column_762 Column_763 Column_764 Column_765 Column_766 Column_767 Column_768 Column_769 Column_770 Column_771 Column_772 Column_773 Column_774 Column_775 Column_776 Column_777 Column_778 Column_779 Column_780 Column_781 Column_782 Column_783 Column_784 Column_785 Column_786 Column_787 Column_788 Column_789 Column_790 Column_791 Column_792 Column_793 Column_794 Column_795 Column_796 Column_797 Column_798 Column_799 Column_800 Column_801 Column_802 Column_803 Column_804 Column_805 Column_806 Column_807 Column_808 Column_809 Column_810 Column_811 Column_812 Column_813 Column_814 Column_815 Column_816 Column_817 Column_818 Column_819 Column_820 Column_821 Column_822 Column_823 Column_824 Column_825 Column_826 Column_827 Column_828 Column_829 Column_830 Column_831 Column_832 Column_833 Column_834 Column_835 Column_836 Column_837 Column_838 Column_839 Column_840 Column_841 Column_842 Column_843 Column_844 Column_845 Column_846 Column_847 Column_848 Column_849 Column_850 Column_851 Column_852 Column_853 Column_854 Column_855 Column_856 Column_857 Column_858 Column_859 Column_860 Column_861 Column_862 Column_863 Column_864 Column_865 Column_866 Column_867 Column_868 Column_869 Column_870 Column_871 Column_872 Column_873 Column_874 Column_875 Column_876 Column_877 Column_878 Column_879 Column_880 Column_881 Column_882 Column_883 Column_884 Column_885 Column_886 Column_887 Column_888 Column_889 Column_890 Column_891 Column_892 Column_893 Column_894 Column_895 Column_896 Column_897 Column_898 Column_899 Column_900 Column_901 Column_902 Column_903 Column_904 Column_905 Column_906 Column_907 Column_908 Column_909 Column_910 Column_911 Column_912 Column_913 Column_914 Column_915 Column_916 Column_917 Column_918 Column_919 Column_920 Column_921 Column_922 Column_923 Column_924 Column_925 Column_926 Column_927 Column_928 Column_929 Column_930 Column_931 Column_932 Column_933 Column_934 Column_935 Column_936 Column_937 Column_938 Column_939 Column_940 Column_941 Column_942 Column_943 Column_944 Column_945 Column_946 Column_947 Column_948 Column_949 Column_950 Column_951 Column_952 Column_953 Column_954 Column_955 Column_956 Column_957 Column_958 Column_959 Column_960 Column_961 Column_962 Column_963 Column_964 Column_965 Column_966 Column_967 Column_968 Column_969 Column_970 Column_971 Column_972 Column_973 Column_974 Column_975 Column_976 Column_977 Column_978 Column_979 Column_980 Column_981 Column_982 Column_983 Column_984 Column_985 Column_986 Column_987 Column_988 Column_989 Column_990 Column_991 Column_992 Column_993 Column_994 Column_995 Column_996 Column_997 Column_998 Column_999 Column_1000 Column_1001 Column_1002 Column_1003 Column_1004 Column_1005 Column_1006 Column_1007 Column_1008 Column_1009 Column_1010 Column_1011 Column_1012 Column_1013 Column_1014 Column_1015 Column_1016 Column_1017 Column_1018 Column_1019 Column_1020 Column_1021 Column_1022 Column_1023 Column_1024 Column_1025 Column_1026 Column_1027 Column_1028 Column_1029 Column_1030 Column_1031 Column_1032 Column_1033 Column_1034 Column_1035 Column_1036 Column_1037 Column_1038 Column_1039 Column_1040 Column_1041 Column_1042 Column_1043 Column_1044 Column_1045 Column_1046 Column_1047 Column_1048 Column_1049 Column_1050 Column_1051 Column_1052 Column_1053 Column_1054 Column_1055 Column_1056 Column_1057 Column_1058 Column_1059 Column_1060 Column_1061 Column_1062 Column_1063 Column_1064 Column_1065 Column_1066 Column_1067 Column_1068 Column_1069 Column_1070 Column_1071 Column_1072 Column_1073 Column_1074 Column_1075 Column_1076 Column_1077 Column_1078 Column_1079 Column_1080 Column_1081 Column_1082 Column_1083 Column_1084 Column_1085 Column_1086 Column_1087 Column_1088 Column_1089 Column_1090 Column_1091 Column_1092 Column_1093 Column_1094 Column_1095 Column_1096 Column_1097 Column_1098 Column_1099 Column_1100 Column_1101 Column_1102 Column_1103 Column_1104 Column_1105 Column_1106 Column_1107 Column_1108 Column_1109 Column_1110 Column_1111 Column_1112 Column_1113 Column_1114 Column_1115 Column_1116 Column_1117 Column_1118 Column_1119 Column_1120 Column_1121 Column_1122 Column_1123 Column_1124 Column_1125 Column_1126 Column_1127 Column_1128 Column_1129 Column_1130 Column_1131 Column_1132 Column_1133 Column_1134 Column_1135 Column_1136 Column_1137 Column_1138 Column_1139 Column_1140 Column_1141 Column_1142 Column_1143 Column_1144 Column_1145 Column_1146 Column_1147 Column_1148 Column_1149 Column_1150 Column_1151 Column_1152 Column_1153 Column_1154 Column_1155 Column_1156 Column_1157 Column_1158 Column_1159 Column_1160 Column_1161 Column_1162 Column_1163 Column_1164 Column_1165 Column_1166 Column_1167 Column_1168 Column_1169 Column_1170 Column_1171 Column_1172 Column_1173 Column_1174 Column_1175 Column_1176 Column_1177 Column_1178 Column_1179 Column_1180 Column_1181 Column_1182 Column_1183 Column_1184 Column_1185 Column_1186 Column_1187 Column_1188 Column_1189 Column_1190 Column_1191 Column_1192 Column_1193 Column_1194 Column_1195 Column_1196 Column_1197 Column_1198 Column_1199 Column_1200 Column_1201 Column_1202 Column_1203 Column_1204 Column_1205 Column_1206 Column_1207 Column_1208 Column_1209 Column_1210 Column_1211 Column_1212 Column_1213 Column_1214 Column_1215 Column_1216 Column_1217 Column_1218 Column_1219 Column_1220 Column_1221 Column_1222 Column_1223
+feature_infos=none [0:4] none [0:2] [0:6] none none none none none none none none none [0:2] [0:2] none none none [0:2] none none none none none none none none none [0:2] none none none [0:8] none none [0:3] none none none none [0:2] [0:4] [0:2] none none none none none none none none none [0:2] none none none none none none none none none [0:2] [0:7] none none none none none none none none [0:2] [0:4] [0:2] none [0:4] none none [0:15] none none none none none none none none none [0:3] none none none none none none none none none none none [0:2] none none none none none none none none none [0:2] none [0:2] none none [0:2] none [0:11] none [0:3] none none none none none none [0:4] none [0:2] none none none none none [0:3] none [0:4] [0:4] [0:2] none none none none none none [0:2] none none none none none none none none none none none none none none [0:2] none none none none none none none none none none none none [0:6] none none none none none none none none [0:3] none none none none none none [0:3] none none none none none [0:2] none none [0:2] none none none none none none [0:2] none [0:2] none none [0:3] none [0:3] none [0:3] none [0:2] [0:2] none none [0:2] none none none none [0:4] none none none [0:3] none [0:3] none none none [0:3] none none none none [0:2] none none none none none [0:2] [0:2] none none none none none [0:2] none none none none none none none none none none none none [0:5] none none [0:2] none none none none none none none none none none none [0:4] none [0:3] none none [0:2] [0:4] none none none none [0:3] none none none none none none [0:6] none none none [0:3] none none none none [0:3] none none none [0:4] none none none none [0:2] none none [0:3] none none [0:3] none none none none none none none [0:4] none [0:2] none none [0:2] none none [0:2] none [0:1] none none none none none none [0:2] none [0:3] none none none [0:17] none none none [0:2] [0:2] none none none none [0:2] [0:3] none none none [0:2] none none none none none none [0:6] none none [0:1] none [0:1] none none [0:4] [0:2] none [0:3] none none [0:6] none none none none none none none none none none none none none none [0:2] none none none none none none none none none none none none none none none none none none none none [0:4] [0:6] none [0:1] none none none none none none none none none [0:2] none none none none [0:1] none [0:2] none none none [0:4] none none none [0:5] none [0:3] none none none none [0:2] [0:1] none none none none none none none none none none none none none none none [0:2] none none none [0:4] none [0:2] none none [0:1] none none none none none none none none none none none none [0:2] none none none none none none none none [0:4] [0:2] none none none none none [0:2] none none none none [0:2] none none none [0:2] none none none none none none none none none none none none none none none [0:2] none none none none none [0:3] none none [0:3] none [0:2] none [0:2] [0:4] none none none [0:4] [0:3] none none [0:4] none none none none none none none [0:2] none none none none none [0:2] [0:2] none none none none [0:4] none none none none none none none none none none none none none none none none [0:4] none none none [0:2] none none none [0:2] none none none none none none none none none none none none [0:2] none none none none none none [0:2] none none none none none none none none none none [0:2] none none none none [0:3] none none none [0:5] none [0:2] none none none [0:3] none none [0:4] none none none none none none none [0:2] none none none none [0:2] [0:4] [0:2] [0:2] none none none none none none none none [0:2] none none none none none none none none none none [0:3] none none [0:4] [0:2] none none none [0:4] none none none none none none none none none none [0:4] none none none [0:4] none none [0:2] none none [0:1] none [0:10] none none none [0:3] none none none none none [0:3] none [0:3] [0:3] none [0:2] none none none none none none none none none none none none none none none none none [0:2] none none none none none none none [0:2] none none none none none none none [0:1] none none none none none [0:2] none none [0:2] none [0:2] [0:2] none none none none [0:2] none none none none none none [0:2] [0:3] [0:2] [0:2] none none none [0:2] [0:6] none [0:2] none none none none none none [0:3] none none none none none none none none none none none none none none [0:3] none none none none none none none none none [0:3] [0:3] [0:4] none none none none none [0:17] none none none none none [0:3] none none none none none none none none none none none none none none none none none none none [0:4] none none none none none [0:3] none none none none [0:2] [0:13] none none [0:3] none none [0:4] none none [0:3] none none none none none none none [0:6] none none none none none none none none none none none none none none none none none [0:2] none none none [0:12] [0:3] none none none none [0:3] none none [0:4] none none none none none none none none none none [0:3] none none none [0:3] none none none [0:2] none none none none none none [0:2] none none none [0:2] none [0:1] none none none none none none [0:3] none [0:2] none none none [0:3] none none none none [0:2] none none none none none none none none none none none none none none none none none none [0:2] none none none none none none none none none none none none none none [0:13] none none none none [0.0046526622027158737:0.99493342638015747] [0.0040616691112518311:0.99986624717712402] [0.0027929055504500866:0.99329948425292969] [0.0042374483309686184:0.99337714910507202] [0.0026600072160363197:0.99323201179504395] [0.0043938490562140942:0.99433052539825439] [0.0070440554991364479:0.99266040325164795] [0.0047609996981918812:0.99167865514755249] [0.0057892282493412495:0.99182569980621338] [0.0027040157001465559:0.98865067958831787] [0.0046858289279043674:0.99261009693145752] [0.0024848785251379013:0.9893876314163208] [0.0055731344036757946:0.99203503131866455] [0.003096975851804018:0.98897832632064819] [4.0748876495300124e-10:0.96747690439224243] [2.1752345702452658e-08:0.98318201303482056] none [0.10021776705980301:0.99844193458557129] [0.019674267619848251:0.97533881664276123] [2.5099393050065366e-11:0.99812346696853638] [9.2584169497644808e-11:0.99876648187637329] [5.8561091881193948e-17:0.98757559061050415] [1.0887142707360908e-06:0.82027459144592285] [2.3914504057587216e-11:0.99944126605987549] [7.5224559654279988e-13:0.99001950025558472] [0.0018938552821055055:0.99600827693939209] [0.0034172581508755684:0.9948655366897583] [0.0032587901223450899:0.99648773670196533] [0.0026985094882547855:0.99866980314254761] [2.155533001711122e-14:0.99939030408859253] [0.0012373318895697594:0.99599200487136841] [0.0033827843144536018:0.99402588605880737] [0.001707437913864851:0.99732124805450439] none [0.003418253967538476:0.99232965707778931] [0.0015763647388666868:0.98947465419769287] [0.1245412603020668:0.99954384565353394] [0.0030756208579987288:0.99360674619674683] [0.010124002583324909:0.90957558155059814] [0.05135621502995491:0.99988424777984619] [0.010124002583324909:0.90957558155059814] [0.0083604026585817337:0.99612689018249512] [0.00013132648018654436:0.99795842170715332] [0.0046844468452036381:0.99220740795135498] [0.030645864084362984:0.91558825969696045] [0.012839800678193569:0.94385409355163574] [0.0030065374448895454:0.99657595157623291] [0.0031854438129812479:0.9936026930809021] [0.0018901221919804811:0.99665182828903198] [0.061316333711147308:0.97629386186599731] [0.051529914140701294:0.9940941333770752] [9.9385871767281317e-22:1] [0.14249224960803986:0.97154998779296875] [0.062963135540485382:0.97600221633911133] [0.034722886979579926:0.99844753742218018] [4.82993009600979e-15:0.96608549356460571] [0.011177599430084229:0.99880242347717285] [0.018975840881466866:0.99571925401687622] [0.055286668241024017:0.96946966648101807] [0.00088539533317089081:0.98148149251937866] none [0.0021522983442991972:0.97951704263687134] [0:0.95843559503555298] [1.1424265958926416e-21:0.99906754493713379] [2.4024550609226936e-23:0.97743219137191772] [0.035319451242685318:0.9947851300239563] [0.0087215332314372063:0.98938798904418945] [5.761429288705478e-21:0.9860416054725647] [3.6087525315578982e-15:0.99950534105300903] [0.1459801197052002:0.95593780279159546] [1.7355671977782305e-22:0.99859172105789185] [1.1809375699556313e-10:0.97936326265335083] [0.059983380138874054:0.98756259679794312] [9.0549860942701343e-08:0.95572930574417114] [4.6097836658987035e-10:0.99701970815658569] [0.15707238018512726:0.99999988079071045] [6.0306431725931656e-26:0.9798617959022522] [0.023724067956209183:0.99801766872406006] [0.080760151147842407:0.99708747863769531] [0.027500884607434273:0.99403178691864014] [0.0049284552223980427:0.99986463785171509] [0.12445963174104691:0.9616844654083252] [0.073181651532649994:0.99999994039535522] none [0.075581006705760956:0.99725985527038574] [8.7862223218248985e-24:0.99975889921188354] [0.01985439658164978:0.99450838565826416] [0.030449466779828072:0.96539676189422607] [0.02583693154156208:0.98439663648605347] none [1.4265756690925508e-16:0.77669697999954224] [0.037316039204597473:0.95363497734069824] [6.9527201921118498e-13:0.99925690889358521] [0:0.82531183958053589] [9.7969082932941598e-13:0.9994550347328186] [0.00026428134879097342:0.98672366142272949] [1.2049305997408055e-11:0.97782057523727417] [2.8630500192861064e-09:0.99342072010040283] [0.0082539226859807968:0.99031031131744385] [0.030994493514299393:0.98998188972473145] [2.9948776045785053e-06:1] [0.2776390016078949:0.99694681167602539] none [0.0061713829636573792:0.9753035306930542] none [0.5:0.99996185302734375] [0:1] none none [0.16466452181339264:1] none [0:0.99865347146987915] [0.12214280664920807:0.97000390291213989] [0.0147517379373312:0.036977566778659821] none [3.3236280394532969e-10:0.99999994039535522] [9.6419761064225895e-10:1] none none [1.1988064469234639e-20:0.99001991748809814] [0.16507954895496368:1] none none none [0.20286466181278229:0.9429439902305603] [0.069365881383419037:0.98352164030075073] none none none [6.8718997159322726e-10:0.99549198150634766] [0.0011815729085355997:0.97385835647583008] [0.16433262825012207:0.99999988079071045] none [0.16632573306560516:1] [0.16303414106369019:0.99999868869781494] [0.16507954895496368:1] none none none [0.16580685973167419:1] none [7.1396459588868311e-07:0.9794914722442627] none [0.099912792444229126:0.95423907041549683] [2.8680924302193489e-10:0.99997824430465698] none none none [0.034729927778244019:0.9984477162361145] none [1.8751731605191765e-18:0.99998927116394043] none none none none [1.3174451022211643e-17:0.9207879900932312] none none [3.2592360065590207e-22:0.99927330017089844] none none [0.16545072197914124:1] none none none none none none none [0.1546541154384613:0.99998944997787476] none none none none none none none none [0.15634635090827942:0.99999934434890747] none none none none [2.3881557314412604e-20:1] [0:0.94590061902999878] none none [0.15695106983184814:0.99999988079071045] none none [1.5930611860154656e-17:0.99999195337295532] none none none [0.16738018393516541:1] none [2.3241498811694332e-16:1] none [0.16663339734077454:1] [0.013871089555323124:0.99933761358261108]
+tree_sizes=720 737 753 801 754 843 746 793 868 744 876 799 888 838 936 815 797 918 803 866 781 799 764 724 956 890 731 794 811 784 810 805 950 763 802 767 838 886 760 714 807 714 797 785 868 790 801 885 722 851 790 709 890 747 858 759 705 765 837 857 793 745 878 765 867 773 712 653 835 852 709 756 777 865 726 791 778 832 868 878 885 790 858 896 765 957 794 876 810 866 760 765 854 870 784 871 812 774 841 799 861 869 885 890 726 873 781 870 890 879 808 811 862 868 807 735 860 699 832 637 776 780 927 895 788 848 693 851 652 786 837 760 789 885 841 760 792 854 783 921 866 880 771 885 887 691 877 835 861 794 832 803
+
+Tree=0
+num_leaves=7
+num_cat=0
+split_feature=1106 1127 1116 1036 1049 1069
+split_gain=25.0195 16.0072 5.47183 5.20353 2.85954 2.52083
+threshold=0.56998741626739513 0.43688520789146429 0.98848864436149608 0.3835159987211228 0.18401729315519336 0.79205393791198742
+decision_type=2 2 2 2 2 2
+left_child=1 2 4 -3 -1 -2
+right_child=5 3 -4 -5 -6 -7
+leaf_value=4.7836818249608095 4.7757005162830559 4.7592002203020982 4.7836818249608095 4.7836818249608095 4.8081135180788861 4.7456018358519989
+leaf_weight=52 64 57 85 86 167 61
+leaf_count=52 64 57 85 86 167 61
+internal_value=4.7835 4.78979 4.79849 4.77396 4.80377 4.75799
+internal_weight=572 447 304 143 219 125
+internal_count=572 447 304 143 219 125
+is_linear=0
+shrinkage=1
+
+
+Tree=1
+num_leaves=7
+num_cat=0
+split_feature=1127 1043 1070 1120 1094 1026
+split_gain=11.0259 8.02445 3.80705 3.41934 3.98911 0.701838
+threshold=0.45259863138198858 0.71044284105300914 0.34447129070758825 0.65532767772674572 0.97775667905807506 0.19258388876914981
+decision_type=2 2 2 2 2 2
+left_child=3 2 -2 4 5 -1
+right_child=1 -3 -4 -5 -6 -7
+leaf_value=0.0004710501631068461 -0.0017256097786432856 0.0031030603280983999 -0.030322411658658264 -0.0011768246548732651 0 0.01766392821103132
+leaf_weight=62 65 58 80 86 84 155
+leaf_count=62 65 58 80 86 84 155
+internal_value=0 -0.011616 -0.0201124 0.00649654 0.0099457 0.014495
+internal_weight=590 203 145 387 301 217
+internal_count=590 203 145 387 301 217
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=2
+num_leaves=8
+num_cat=0
+split_feature=1106 1083 579 1148 1111 1112 1052
+split_gain=9.8368 5.80681 5.47996 6.64306 4.17581 3.23358 2.29256
+threshold=0.57278093695640575 0.41861779987812048 1.0000000180025095e-35 0.3514323309063912 0.58431547880172741 0.29220208525657659 0.85197398066520702
+decision_type=2 2 2 2 2 2 2
+left_child=2 -2 3 5 -5 -1 -4
+right_child=1 -3 6 4 -6 -7 -8
+leaf_value=0 0 -0.028090092613833786 0 -0.018549038614638663 0 0.018229446428466717 0.02700441402377184
+leaf_weight=57 52 65 56 76 103 89 57
+leaf_count=57 52 65 56 76 103 89 57
+internal_value=0 -0.0155422 0.00495319 0 -0.00731963 0.0107121 0.016953
+internal_weight=555 117 438 325 179 146 113
+internal_count=555 117 438 325 179 146 113
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=3
+num_leaves=8
+num_cat=0
+split_feature=1105 1097 1098 1052 650 1062 1067
+split_gain=12.883 8.44099 5.2504 3.20218 2.55986 1.56771 0.368713
+threshold=0.49788826704025274 0.62277278304100048 0.9469800889492036 0.75645530223846447 1.5000000000000002 0.30224399268627172 0.29501684010028845
+decision_type=2 2 2 2 2 2 2
+left_child=2 -2 4 -3 5 -1 -4
+right_child=1 3 6 -5 -6 -7 -8
+leaf_value=0.022266002369811536 0.00166985341923097 -0.031079806223092598 0 -0.00064630113998508435 0 0.0039193906005964702 -0.0046032713261045313
+leaf_weight=125 68 74 53 51 53 92 69
+leaf_count=125 68 74 53 51 53 92 69
+internal_value=0.00103735 -0.0114994 0.00817488 -0.0216896 0.0131962 0.0162312 0
+internal_weight=585 193 392 125 270 217 122
+internal_count=585 193 392 125 270 217 122
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=4
+num_leaves=7
+num_cat=0
+split_feature=1072 1036 1092 1036 1028 1067
+split_gain=7.97634 9.27828 4.67836 3.27371 3.17323 0.877873
+threshold=0.46705900132656103 0.60910326242446911 0.98519769310951244 0.23377452790737155 0.31554369628429418 0.5197979509830476
+decision_type=2 2 2 2 2 2
+left_child=2 -2 3 -1 -5 -6
+right_child=1 -3 -4 4 5 -7
+leaf_value=-0.00093695921862088356 -0.031420271326850144 0 -0.0075830462258691111 0.017486515876430915 0.0059831659942629891 -0.00034159921545932773
+leaf_weight=58 60 52 74 159 108 52
+leaf_count=58 60 52 74 159 108 52
+internal_value=0.000129624 -0.0141555 0.00451602 0.00789439 0.010686 0.00156335
+internal_weight=563 112 451 377 319 160
+internal_count=563 112 451 377 319 160
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=5
+num_leaves=8
+num_cat=0
+split_feature=1127 1047 1103 1063 1136 1127 1061
+split_gain=10.1062 6.0163 5.14113 2.7224 2.44879 1.5559 1.14374
+threshold=0.33162687718868261 0.33228442072868353 0.44772996008396154 0.22969655692577365 0.82243862748146068 0.64275023341178905 0.37832953035831457
+decision_type=2 2 2 2 2 2 2
+left_child=2 -2 4 -4 -1 6 -3
+right_child=1 5 3 -5 -6 -7 -8
+leaf_value=-0.0079521065723605223 -0.025292626466909513 0.0070257288714462626 0.0025132771286048667 0.028031610254531065 0.0085536577663353781 -0.010521721741760403 -0.0014005374523892824
+leaf_weight=61 56 93 70 76 80 54 70
+leaf_count=61 56 93 70 76 80 54 70
+internal_value=0.0012465 -0.00662121 0.0100485 0.0183882 0 -5.91517e-05 0.00108634
+internal_weight=560 273 287 146 141 217 163
+internal_count=560 273 287 146 141 217 163
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=6
+num_leaves=7
+num_cat=0
+split_feature=1165 843 1059 1111 1043 1065
+split_gain=10.5321 8.13915 7.81215 6.6186 1.05169 0.982665
+threshold=0.37666100199038516 1.0000000180025095e-35 0.32886078953742987 0.23272218555212024 0.79643574357032787 0.10205334424972536
+decision_type=2 2 2 2 2 2
+left_child=2 3 5 -2 -5 -1
+right_child=1 -3 -4 4 -6 -7
+leaf_value=0.0063359762328367118 -0.030757644181270607 0.0091661997063770886 0.02444222679931991 -0.0081480432460118799 0 -0.0035834174609028473
+leaf_weight=67 76 60 82 147 56 94
+leaf_count=67 76 60 82 147 56 94
+internal_value=-0.000657264 -0.00841543 0.00860906 -0.0135524 -0.00524706 0
+internal_weight=582 339 243 279 203 161
+internal_count=582 339 243 279 203 161
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=7
+num_leaves=8
+num_cat=0
+split_feature=1106 1127 1137 935 1036 1069 1043
+split_gain=18.259 8.5265 7.38226 2.88052 1.52981 1.08893 0.946642
+threshold=0.38871909677982336 0.44754721224308019 0.021756462752819065 1.5000000000000002 0.46764071285724645 0.80307045578956615 0.44868732988834387
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 5 6 -3 -2 -1
+right_child=2 4 -4 -5 -6 -7 -8
+leaf_value=0.0027199854392565481 -0.0090195335581547166 -0.012442176434796981 0 0 0 -0.030202613188852777 0.02490112005168766
+leaf_weight=54 93 51 61 80 52 81 115
+leaf_count=54 93 51 61 80 52 81 115
+internal_value=-6.12828e-05 0.0083509 -0.0142713 0.0150676 -0.00421392 -0.0210551 0.0200523
+internal_weight=587 352 235 249 103 174 169
+internal_count=587 352 235 249 103 174 169
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=8
+num_leaves=9
+num_cat=0
+split_feature=1148 356 579 1052 1043 1093 1034 1133
+split_gain=14.1846 10.8618 4.45936 2.97934 4.07046 1.95732 1.26397 0.279898
+threshold=0.3514323309063912 5.5000000000000009 1.0000000180025095e-35 0.850235015153885 0.68706160783767711 0.84106504917144786 0.30169901251792913 0.99986174702644359
+decision_type=2 2 2 2 2 2 2 2
+left_child=5 2 3 4 -2 6 -1 -8
+right_child=1 -3 -4 -5 -6 -7 7 -9
+leaf_value=0 -0.024546627390455836 -0.024641711802789294 0.012908332404959841 0.00017547933223211929 0 0 0.028725811221299212 0.0064560061158812406
+leaf_weight=52 55 98 75 75 56 54 62 63
+leaf_count=52 55 98 75 75 56 54 62 63
+internal_value=0.000387832 -0.00676605 0 -0.0052807 -0.0123752 0.0131433 0.0164104 0.0205287
+internal_weight=590 359 261 186 111 231 177 125
+internal_count=590 359 261 186 111 231 177 125
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=9
+num_leaves=7
+num_cat=0
+split_feature=1054 842 1046 1116 1071 1154
+split_gain=7.07445 5.86763 3.45952 5.07892 3.49485 1.16555
+threshold=0.45685334503650671 1.0000000180025095e-35 0.62684503197669994 0.99231949448585521 0.28563719987869268 0.29971934866625821
+decision_type=2 2 2 2 2 2
+left_child=1 -1 3 5 -4 -2
+right_child=2 -3 4 -5 -6 -7
+leaf_value=-0.025903770330060378 0.00028584225653305491 0 -0.015125972719651049 -0.00075970974469726069 0.0027779214362713294 0.018239847459210413
+leaf_weight=66 68 66 60 86 88 135
+leaf_count=66 68 66 60 86 88 135
+internal_value=0 -0.0126189 0.00401232 0.00836165 -0.00192461 0.0140893
+internal_weight=569 132 437 289 148 203
+internal_count=569 132 437 289 148 203
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=10
+num_leaves=9
+num_cat=0
+split_feature=356 1065 1116 1127 842 1116 1111 1051
+split_gain=8.64031 8.06779 3.04766 3.73933 2.50612 1.53865 1.18045 0.232354
+threshold=5.5000000000000009 0.45328590273857122 0.99610799551010143 0.17903292924165728 1.0000000180025095e-35 0.48793843388592201 0.63528233766555797 0.84780681133270275
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 3 6 5 -5 -1 -6
+right_child=1 -3 -4 4 7 -7 -8 -9
+leaf_value=0.023661698147296004 0 -0.027477741695209668 -0.0084112249520700792 0 0 -0.0099138251548528868 0.00017721770335502038 0.012357891498638855
+leaf_weight=56 86 84 55 61 53 84 54 57
+leaf_count=56 86 84 55 61 53 84 54 57
+internal_value=-0.00117759 -0.0135972 0.00294876 0.00569703 0 -0.00385456 0.0155723 0.00841198
+internal_weight=590 170 420 365 255 145 110 110
+internal_count=590 170 420 365 255 145 110 110
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=11
+num_leaves=8
+num_cat=0
+split_feature=1149 1106 1127 842 1049 1054 1054
+split_gain=12.1776 14.9762 4.17983 3.40395 2.75761 2.03734 0.0217855
+threshold=0.28468294069170957 0.55522558093070995 0.49913866817951208 1.0000000180025095e-35 0.18401729315519336 0.63344657421112072 0.6070726513862611
+decision_type=2 2 2 2 2 2 2
+left_child=2 3 4 5 -1 -2 -3
+right_child=1 6 -4 -5 -6 -7 -8
+leaf_value=0 -0.011358887962994007 -0.036169024386597914 0 0.010971826686831648 0.022048066464635786 0 -0.0093598079475044772
+leaf_weight=51 76 52 53 99 129 78 52
+leaf_count=51 76 52 53 99 129 78 52
+internal_value=0.00052563 -0.00609354 0.012291 0.000759882 0.0169598 -0.00334863 -0.0264026
+internal_weight=590 357 233 253 180 154 104
+internal_count=590 357 233 253 180 154 104
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=12
+num_leaves=9
+num_cat=0
+split_feature=1106 1092 1165 1167 1174 1102 875 1050
+split_gain=15.4665 5.066 5.32403 5.66491 2.78879 1.6531 1.0411 0.690684
+threshold=0.74814844131469738 0.98175728321075451 0.37666100199038516 0.48981969058513647 0.45701366662979132 0.72934529185295116 1.0000000180025095e-35 0.75767824053764354
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 3 -1 7 6 -3 -4
+right_child=-2 5 4 -5 -6 -7 -8 -9
+leaf_value=0.026749184574556464 -0.029788668235734367 0 -0.0085500620205515281 0 0.0099782053473715642 0.00014070847496594767 -0.015064777494934138 0
+leaf_weight=100 58 52 60 62 95 56 56 72
+leaf_count=100 58 52 60 62 95 56 56 72
+internal_value=0.000393936 0.00424382 0.00848752 0.0174073 0.000455195 -0.00351534 -0.00891365 -0.00353276
+internal_weight=611 553 389 162 227 164 108 132
+internal_count=611 553 389 162 227 164 108 132
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=13
+num_leaves=8
+num_cat=0
+split_feature=1149 579 1053 175 1111 1070 1067
+split_gain=11.6171 16.9915 7.9295 6.43026 4.68944 3.38084 1.43253
+threshold=0.28468294069170957 1.0000000180025095e-35 0.54247963428497326 1.0000000180025095e-35 0.2220856845378876 0.41641429066658026 0.77382919192314159
+decision_type=2 2 2 2 2 2 2
+left_child=4 2 3 -2 -1 -6 -4
+right_child=1 -3 6 -5 5 -7 -8
+leaf_value=-0.00094226712744157367 -0.042892674521582672 0.013834176578697949 0 -0.0066629414018668101 0.00074279322578498072 0.0237371515569684 -0.0104584833321021
+leaf_weight=52 69 87 71 69 85 98 56
+leaf_count=52 69 87 71 69 85 98 56
+internal_value=-0.000192651 -0.00804495 -0.0166555 -0.0275197 0.00995928 0.0151241 -0.00187126
+internal_weight=587 352 265 138 235 183 127
+internal_count=587 352 265 138 235 183 127
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=14
+num_leaves=10
+num_cat=0
+split_feature=630 1111 1063 1042 1056 1097 1069 1062 1052
+split_gain=9.99349 9.37837 4.65591 4.39449 2.20183 1.50908 2.06264 1.26877 0.384375
+threshold=1.0000000180025095e-35 0.43346545100212103 0.84483441710472118 0.15752486139535907 0.36605131626129156 0.63882589340209972 0.79873803257942211 0.33438901603221899 0.85676071047782909
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=1 3 5 -1 8 7 -7 -3 -5
+right_child=-2 2 -4 4 -6 6 -8 -9 -10
+leaf_value=0 0.026329466626473858 0.011063211178215631 0.020748908805694993 -0.012418813233520728 -0.032806681648831736 -0.012094341589140896 0 0 0
+leaf_weight=51 53 66 52 51 52 76 52 77 54
+leaf_count=51 53 66 52 51 52 76 52 77 54
+internal_value=0 -0.00233154 0.00348577 -0.0131838 -0.0184735 0 -0.00479049 0.00461594 -0.00777151
+internal_weight=584 531 323 208 157 271 128 143 105
+internal_count=584 531 323 208 157 271 128 143 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=15
+num_leaves=8
+num_cat=0
+split_feature=842 1067 1053 1114 1036 1097 1116
+split_gain=5.2817 5.38718 7.77169 3.18961 1.432 0.172508 0.271455
+threshold=1.0000000180025095e-35 0.081363938748836531 0.48785892128944403 0.34950417280197155 0.46198877692222601 0.62277278304100048 0.98242372274398815
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 4 -2 -3 -4 -7
+right_child=3 2 5 -5 -6 6 -8
+leaf_value=0.0094714494841584198 0 -0.026399555594622256 0.0024569403763702088 0.014953786999844145 -0.0033126908292089299 0 -0.0046600844093937733
+leaf_weight=62 74 88 65 107 62 60 63
+leaf_count=62 74 88 65 107 62 60 63
+internal_value=-0.00028227 -0.00492772 -0.00868828 0.00789381 -0.0193792 0 -0.00153999
+internal_weight=581 400 338 181 150 188 123
+internal_count=581 400 338 181 150 188 123
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=16
+num_leaves=8
+num_cat=0
+split_feature=1038 1111 1042 1070 842 1065 1065
+split_gain=5.32659 4.93719 4.00921 2.83636 1.28813 1.04027 1.01618
+threshold=0.84294188022613536 0.42694574594497686 0.33262562751770025 0.55863580107688915 1.0000000180025095e-35 0.29143385589122778 0.79754284024238598
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 5 -4 -3 -7
+right_child=-2 3 4 -5 -6 6 -8
+leaf_value=0.004707457077167871 -0.016244193352482696 0 -0.017201637092325563 0.022286542315512387 0 0.010350875348398203 0
+leaf_weight=91 57 88 69 65 51 111 51
+leaf_count=91 57 88 69 65 51 111 51
+internal_value=0.000964593 0.00354872 -0.00260064 0.00886872 -0.011295 0.00386664 0.00696685
+internal_weight=583 526 211 315 120 250 162
+internal_count=583 526 211 315 120 250 162
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=17
+num_leaves=9
+num_cat=0
+split_feature=1042 1025 579 1036 1025 1024 1024 1136
+split_gain=7.21262 4.82156 1.93864 2.10527 5.76309 2.63237 0.867847 0.37487
+threshold=0.1370743662118912 0.62234860658645641 1.0000000180025095e-35 0.49701294302940374 0.34075230360031133 0.34282445907592779 0.32079520821571356 0.83202919363975536
+decision_type=2 2 2 2 2 2 2 2
+left_child=-1 2 3 4 7 -5 -4 -2
+right_child=1 -3 6 5 -6 -7 -8 -9
+leaf_value=0.017754152002464468 0.0050821251224711485 -0.017268959179008399 0.013434112219213206 -0.0010096306298319861 -0.021023665271770804 0.013597614825724285 0 -0.0005149671146010852
+leaf_weight=88 57 68 58 84 70 61 51 54
+leaf_count=88 57 68 58 84 70 61 51 54
+internal_value=0.00071032 -0.00151954 7.29279e-05 -0.00142683 -0.00668409 0.00252679 0.00802885 0
+internal_weight=591 503 435 326 181 145 109 111
+internal_count=591 503 435 326 181 145 109 111
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=18
+num_leaves=8
+num_cat=0
+split_feature=1038 579 1065 1019 1127 1055 1127
+split_gain=8.35165 3.75411 2.72456 4.76921 1.99412 1.28613 0.324134
+threshold=0.83424583077430736 1.0000000180025095e-35 0.25804471969604498 1.0000000180025095e-35 0.44754721224308019 0.33608256280422216 0.18531718850135806
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 6 -4 -3 -5 -1
+right_child=-2 4 3 5 -6 -7 -8
+leaf_value=0.012460743393141559 -0.020750825497643774 0.019523370720355166 -0.015553616851708869 0.0082029487737823002 0 -0.0015077765713132508 0
+leaf_weight=53 67 71 94 73 66 97 54
+leaf_count=53 67 71 94 73 66 97 54
+internal_value=0 0.00289864 0 -0.00382386 0.0118246 0.000436978 0.00805602
+internal_weight=575 508 371 264 137 170 107
+internal_count=575 508 371 264 137 170 107
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=19
+num_leaves=9
+num_cat=0
+split_feature=1105 1179 1094 1031 1027 1072 1027 1070
+split_gain=6.89419 7.32785 2.14223 1.56246 2.15448 1.55505 0.775233 0.0201376
+threshold=0.49915543198585516 0.38042238354682928 0.97713139653205883 0.25471302866935736 0.3674039244651795 0.29702936112880712 0.45167624950408941 0.4448546320199967
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 3 -1 -5 -4 -6 -3
+right_child=1 7 5 4 6 -7 -8 -9
+leaf_value=0 -0.023280078346018741 0 0.0021965827745874522 0.018548702816857839 0 -0.010799849273928262 0.0066535682489707558 0.0012160480096068712
+leaf_weight=80 90 55 52 89 52 51 74 54
+leaf_count=80 90 55 52 89 52 51 74 54
+internal_value=0 -0.00995426 0.00437596 0.00738381 0.0101797 -0.000566038 0.00126558 0
+internal_weight=597 199 398 295 215 103 126 109
+internal_count=597 199 398 295 215 103 126 109
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=20
+num_leaves=8
+num_cat=0
+split_feature=1106 1123 1165 1032 1223 1136 1120
+split_gain=7.42957 3.88222 3.32992 3.17035 2.34148 1.34476 2.11917
+threshold=0.39770050346851354 0.64467036724090587 0.37666100199038516 0.41270723938941961 0.84431952238082897 0.86666306853294384 0.34219820797443395
+decision_type=2 2 2 2 2 2 2
+left_child=3 2 -2 5 -5 6 -1
+right_child=1 -3 -4 4 -6 -7 -8
+leaf_value=0.011662323960252494 0 0 -0.021488317383921929 0.017357769694047682 0 -0.0085393946774411471 -0.00028704047488980344
+leaf_weight=72 52 59 100 112 78 54 68
+leaf_count=72 52 59 100 112 78 54 68
+internal_value=0 -0.0091266 -0.0147279 0.00556394 0.0113462 0 0.00315644
+internal_weight=595 211 152 384 190 194 140
+internal_count=595 211 152 384 190 194 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=21
+num_leaves=8
+num_cat=0
+split_feature=1038 843 1035 1103 1143 1058 1108
+split_gain=3.92288 3.55297 3.93694 3.58537 3.47581 5.21262 2.50084
+threshold=0.84294188022613536 1.0000000180025095e-35 0.34082441031932836 0.46860410273075109 0.84901717305183422 0.37116657197475439 0.79345622658729564
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 -1 5 -4 -6
+right_child=-2 -3 4 -5 6 -7 -8
+leaf_value=-0.015614265294669217 -0.014294673413592841 0.014354469424899501 0.025301065170755043 0 -0.0096660714834921647 0 0.0063277029042976022
+leaf_weight=93 57 88 65 78 74 66 75
+leaf_count=93 57 88 65 78 74 66 75
+internal_value=0.000475032 0.00273888 0 -0.00703217 0.00505547 0.0126429 0
+internal_weight=596 539 451 171 280 131 149
+internal_count=596 539 451 171 280 131 149
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=22
+num_leaves=8
+num_cat=0
+split_feature=1120 1044 1026 1037 1066 1136 1063
+split_gain=6.56501 5.63892 4.28859 3.17725 1.8564 1.62602 1.53027
+threshold=0.69751387834548961 0.78839886188507091 0.33676019310951238 0.51932707428932201 0.52237212657928478 0.85665246844291698 0.22969655692577365
+decision_type=2 2 2 2 2 2 2
+left_child=1 4 -2 -3 5 -1 -6
+right_child=2 3 -4 -5 6 -7 -8
+leaf_value=0.011352225028857878 0 0 -0.026333981662425409 0.022425543483448912 -0.011306724819490554 0 0
+leaf_weight=67 54 73 53 82 88 57 84
+leaf_count=67 54 73 53 82 88 57 84
+internal_value=0 0.00373301 -0.0135857 0.013593 -0.000152269 0.00419932 -0.00548885
+internal_weight=558 451 107 155 296 124 172
+internal_count=558 451 107 155 296 124 172
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=23
+num_leaves=7
+num_cat=0
+split_feature=1149 1106 1019 1066 1032 1065
+split_gain=5.44048 5.65317 2.87585 1.1642 1.288 0.93105
+threshold=0.28468294069170957 0.6976609230041505 1.0000000180025095e-35 0.57171180844306957 0.45783603191375738 0.096917051821947112
+decision_type=2 2 2 2 2 2
+left_child=2 3 5 4 -2 -1
+right_child=1 -3 -4 -5 -6 -7
+leaf_value=0.0069957222240373974 0.0080285932160673625 -0.020585311131977316 0.015615990704651079 -0.0059826432644817093 0 -0.0034914329521722478
+leaf_weight=59 97 68 109 97 95 66
+leaf_count=59 97 68 109 97 95 66
+internal_value=0 -0.00423347 0.00805341 0 0.0024419 0
+internal_weight=591 357 234 289 192 125
+internal_count=591 357 234 289 192 125
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=24
+num_leaves=10
+num_cat=0
+split_feature=1043 1043 1103 1129 1125 1090 1062 1051 1119
+split_gain=5.52163 6.25799 3.91123 6.19148 2.54761 1.65861 1.4341 1.53692 0.166584
+threshold=0.45636156201362615 0.40213449299335485 0.46860410273075109 0.70325496792793285 0.97118699550628673 0.36735948920249945 0.56684300303459179 0.84780681133270275 0.47366562485694891
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=1 5 6 4 -4 -1 7 8 -2
+right_child=2 -3 3 -5 -6 -7 -8 -9 -10
+leaf_value=0.0058179307228644964 0 -0.027334393535073775 0 -0.00086953873330351675 0.026921663450358912 -0.0078029605887617818 -0.0098531884991657544 0.010630655442884213 -0.0035641643414605286
+leaf_weight=63 51 52 51 54 80 73 55 57 52
+leaf_count=63 51 52 51 54 80 73 55 57 52
+internal_value=0 -0.00864124 0.00443241 0.0112391 0.019118 0 0 0.00147287 0
+internal_weight=588 188 400 185 131 136 215 160 103
+internal_count=588 188 400 185 131 136 215 160 103
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=25
+num_leaves=9
+num_cat=0
+split_feature=1039 1106 1072 1051 1051 1051 1106 1050
+split_gain=9.47021 5.52227 3.09359 1.66665 2.52799 0.808457 0.687489 0.833789
+threshold=0.465017780661583 0.57748413085937511 0.1707689240574837 0.84119766950607311 0.65499883890151989 0.92073130607604992 0.22412841022014621 0.68999636173248302
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 6 -1 4 -4 -5 -2 -8
+right_child=1 -3 3 5 -6 -7 7 -9
+leaf_value=0 0.0040701247679962461 -0.022783788054463863 0.01259528631625732 0.028049426580014969 -0.00065785500007872581 0.0042828205678457337 -0.010020893900798113 0
+leaf_weight=63 55 68 75 56 68 60 51 62
+leaf_count=63 55 68 75 56 68 60 51 62
+internal_value=0.0012178 -0.00753553 0.00880812 0.0119925 0.00364787 0.019018 0 -0.00400786
+internal_weight=558 236 322 259 143 116 168 113
+internal_count=558 236 322 259 143 116 168 113
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=26
+num_leaves=7
+num_cat=0
+split_feature=1059 1069 1081 1115 1110 1035
+split_gain=3.97581 3.26278 3.8255 3.35547 3.10686 2.1522
+threshold=0.17530840635299685 0.776849925518036 0.39966878294944769 0.3181509673595429 0.52458441257476818 0.36181034147739416
+decision_type=2 2 2 2 2 2
+left_child=-1 2 4 5 -2 -3
+right_child=1 3 -4 -5 -6 -7
+leaf_value=-0.010984349368519384 0.026104228879224707 -0.00090013234619421196 0 -0.012180953229337892 0.0012616779862630952 0.011731817718112037
+leaf_weight=95 65 61 99 84 83 70
+leaf_count=95 65 61 99 84 83 70
+internal_value=0 0.0030522 0.0082805 -0.0011948 0.0147286 0.00296222
+internal_weight=557 462 247 215 148 131
+internal_count=557 462 247 215 148 131
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=27
+num_leaves=8
+num_cat=0
+split_feature=356 1098 1052 1090 1101 1136 1030
+split_gain=4.05684 2.50838 2.54093 1.8699 1.81272 0.643499 0.589996
+threshold=6.5000000000000009 0.95667707920074474 0.57927900552749645 0.61315694451332103 0.30653193593025213 0.8687340021133424 0.33688676357269293
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 5 -3 6 -4
+right_child=-2 4 3 -5 -6 -7 -8
+leaf_value=-0.0017029008310972603 -0.015299535927515706 0 0.0024340959688638327 0 -0.011427220280553785 0 0.022235267082180845
+leaf_weight=93 68 59 68 57 84 73 57
+leaf_count=93 68 59 68 57 84 73 57
+internal_value=-0.000491842 0.00078856 0.00431251 0.00798986 -0.00514173 0.0109392 0.0144901
+internal_weight=559 491 348 255 143 198 125
+internal_count=559 491 348 255 143 198 125
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=28
+num_leaves=8
+num_cat=0
+split_feature=1051 1063 1029 1043 1148 1096 1041
+split_gain=4.71316 4.19794 3.92226 3.07061 2.81559 0.950656 0.338533
+threshold=0.84780681133270275 0.21105111390352252 0.31992369890213018 0.45636156201362615 0.3514323309063912 0.31578929722309118 0.41942907869815832
+decision_type=2 2 2 2 2 2 2
+left_child=1 4 6 -3 -1 -5 -2
+right_child=2 3 -4 5 -6 -7 -8
+leaf_value=0 0.0041609980998794502 -0.0074057039733133028 0.018947927029810397 0 -0.017433742084494955 0.013841449410927803 -0.0021351363859093133
+leaf_weight=76 62 63 83 68 105 67 59
+leaf_count=76 62 63 83 68 105 67 59
+internal_value=4.85866e-05 -0.00342514 0.00835654 0.00132065 -0.0107066 0.00819517 0
+internal_weight=583 379 204 198 181 135 121
+internal_count=583 379 204 198 181 135 121
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=29
+num_leaves=8
+num_cat=0
+split_feature=1053 1211 1097 1070 1129 807 1051
+split_gain=2.53585 3.50527 2.61486 2.05242 2.65979 0.29155 0.22595
+threshold=0.29984201490879064 0.57846510410308849 0.86753693222999584 0.39851255714893347 0.94226169586181652 1.0000000180025095e-35 0.85038369894027721
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 3 5 -5 -2 -7
+right_child=2 -3 -4 4 -6 6 -8
+leaf_value=-0.018091133985428994 0.0041475063329435308 0 -0.0082423407874496757 0.014717337473925627 0 -0.0041565236510849955 0
+leaf_weight=67 51 53 59 125 75 68 79
+leaf_count=67 51 53 59 125 75 68 79
+internal_value=0 -0.00817954 0.00210632 0.00459097 0.00909055 0 -0.00137724
+internal_weight=577 120 457 398 200 198 147
+internal_count=577 120 457 398 200 198 147
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=30
+num_leaves=8
+num_cat=0
+split_feature=1106 1115 1070 1051 1051 1119 1102
+split_gain=5.89464 5.04646 4.47477 2.68925 1.48223 0.657333 1.92839
+threshold=0.57559627294540416 0.57677650451660167 0.39851255714893347 0.83930394053459179 0.65499883890151989 0.43629580736160284 0.86216974258422863
+decision_type=2 2 2 2 2 2 2
+left_child=2 -2 5 4 -4 -1 -7
+right_child=1 -3 3 -5 -6 6 -8
+leaf_value=0.0037910590266990417 0 -0.022948043879075269 0.0088967994436014546 0.024456255917147143 0 -0.0095811498354034675 0.0011071387328251575
+leaf_weight=57 53 62 111 62 56 102 58
+leaf_count=57 53 62 111 62 56 102 58
+internal_value=0.00122808 -0.0104835 0.00509614 0.0113168 0.00417303 0 -0.0033424
+internal_weight=561 115 446 229 167 217 160
+internal_count=561 115 446 229 167 217 160
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=31
+num_leaves=8
+num_cat=0
+split_feature=1120 1110 1127 1061 1047 1032 1223
+split_gain=5.76906 3.38769 2.631 2.38832 2.23379 0.663147 0.121121
+threshold=0.68994221091270458 0.22437333315610888 0.41258479654788976 0.20621564984321597 0.59051015973091137 0.45783603191375738 0.76394805312156688
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 3 -3 -2 -5 -4
+right_child=4 2 6 5 -6 -7 -8
+leaf_value=-0.007010321838310545 -0.020689566647701902 0 0.0018533241684576326 0.020518598353567747 0 0.0040949490447225213 -0.0018252234358604432
+leaf_weight=61 57 56 70 92 56 95 72
+leaf_count=61 57 56 70 92 56 95 72
+internal_value=0.000192837 0.00406133 0.00679818 0.0107776 -0.0117277 0.0141982 0
+internal_weight=559 446 385 243 113 187 142
+internal_count=559 446 385 243 113 187 142
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=32
+num_leaves=10
+num_cat=0
+split_feature=1120 1056 1053 807 1056 1045 1223 1070 1058
+split_gain=5.59255 4.20189 3.38615 2.77013 4.9936 2.16264 0.733631 0.472599 0.309097
+threshold=0.69953477382659923 0.36605131626129156 0.19145866483449939 1.5000000000000002 0.45395500957965856 0.56262734532356273 0.84197402000427257 0.37612257897853857 0.25262442231178289
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=2 -2 -1 4 5 6 -4 -7 -8
+right_child=1 -3 3 -5 -6 7 8 -9 -10
+leaf_value=-0.0079785140413199014 0 -0.02546486754192219 -0.0052656069337694523 -0.0026169380569069597 0.025601468629176071 0 0.0059261174016403137 0.015796225570910538 0
+leaf_weight=68 53 53 82 65 62 60 53 55 51
+leaf_count=68 53 53 82 65 62 60 53 55 51
+internal_value=0 -0.0129246 0.00300227 0.0056308 0.00814981 0.00329806 0 0.010151 0.00247221
+internal_weight=602 106 496 428 363 301 186 115 104
+internal_count=602 106 496 428 363 301 186 115 104
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=33
+num_leaves=8
+num_cat=0
+split_feature=1083 1052 1119 1065 128 389 1119
+split_gain=5.85201 4.28718 3.39759 2.19773 1.7385 1.49585 0.816797
+threshold=0.41861779987812048 0.88632202148437511 0.14386399090290072 0.58472749590873729 1.0000000180025095e-35 1.0000000180025095e-35 0.59822466969490062
+decision_type=2 2 2 2 2 2 2
+left_child=2 4 -1 5 -2 6 -4
+right_child=1 -3 3 -5 -6 -7 -8
+leaf_value=-0.0071071318992101517 0 0 0.017254978247068505 0 -0.019107654853463003 0 0
+leaf_weight=51 53 77 120 65 110 56 52
+leaf_count=51 53 77 120 65 110 56 52
+internal_value=-8.88679e-05 -0.00823269 0.0044932 0.00780354 -0.0142862 0.0107926 0.0137438
+internal_weight=584 240 344 293 163 228 172
+internal_count=584 240 344 293 163 228 172
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=34
+num_leaves=8
+num_cat=0
+split_feature=579 1041 807 1090 1060 1024 1072
+split_gain=3.87658 4.45373 1.75843 3.78969 7.07769 1.24606 0.431792
+threshold=1.0000000180025095e-35 0.61009865999221813 1.0000000180025095e-35 0.59640488028526317 0.47143290936946874 0.3619814813137055 0.26762776076793676
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 6 4 -4 -2 -1
+right_child=5 -3 3 -5 -6 -7 -8
+leaf_value=0 0.014453943029240652 -0.017518724851540372 -0.022753627723402527 0.0034967331380184167 0.00054470425961762939 0 0.0094792055529340641
+leaf_weight=72 76 72 87 94 58 54 62
+leaf_count=72 76 72 87 94 58 54 62
+internal_value=0 -0.0031574 0 -0.00360979 -0.0108256 0.00917213 0.00536636
+internal_weight=575 445 373 239 145 130 134
+internal_count=575 445 373 239 145 130 134
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=35
+num_leaves=8
+num_cat=0
+split_feature=1056 1056 1111 1136 1223 1056 1223
+split_gain=5.75764 4.96634 2.42334 2.01742 0.760207 1.02663 0.954954
+threshold=0.2501619309186936 0.17036621272563937 0.24618425965309146 0.72048950195312511 0.71466353535652172 0.51396590471267711 0.8375246822834016
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 3 -2 5 -4 -6
+right_child=2 -3 4 -5 6 -7 -8
+leaf_value=0 0 0.01978624254654009 0.011034533039563204 -0.018327337717745199 -0.0082202859694201751 0 0
+leaf_weight=71 51 101 51 62 69 54 97
+leaf_count=71 51 101 51 62 69 54 97
+internal_value=0.000644042 0.010742 -0.00289392 -0.0106537 0 0.00451337 -0.00229685
+internal_weight=556 172 384 113 271 105 166
+internal_count=556 172 384 113 271 105 166
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=36
+num_leaves=8
+num_cat=0
+split_feature=1116 1059 136 1053 1052 1063 1053
+split_gain=4.00677 2.78659 3.38448 0.630507 0.78425 0.875563 0.418624
+threshold=0.99610799551010143 0.12776929140090945 1.0000000180025095e-35 0.68598493933677684 0.67256736755371105 0.24774700403213504 0.80538037419319164
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 3 4 -3 -6 -5
+right_child=-2 2 -4 6 5 -7 -8
+leaf_value=-0.0044178454165359378 -0.009800904662208957 0.00088726655161510879 -0.0015729980618981896 0 0.0047303301928080816 0.024040446758866945 0.0052858336847042353
+leaf_weight=57 70 78 68 52 85 74 77
+leaf_count=57 70 78 68 52 85 74 77
+internal_value=0.00259758 0.00513571 0.00726211 0.0099372 0.0126875 0.016097 0.00195164
+internal_weight=561 491 434 366 237 159 129
+internal_count=561 491 434 366 237 159 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=37
+num_leaves=9
+num_cat=0
+split_feature=1127 1044 1051 1165 1037 1034 1042 1051
+split_gain=4.18477 4.68229 4.55422 1.99051 1.81679 1.32778 0.869138 0.36449
+threshold=0.54883426427841198 0.66967695951461803 0.64876833558082592 0.37666100199038516 0.53120002150535595 0.39611420035362249 0.34881003201007849 0.83589026331901561
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 4 -4 6 -5 -1 -7
+right_child=1 -3 3 5 -6 7 -8 -9
+leaf_value=0.0080886134857270486 0 -0.020160437219309942 0.0038424883994050661 -0.014085188005864068 0.021682548603904776 -0.0050813911233598165 0 0.0012157439042047016
+leaf_weight=62 75 78 97 61 59 53 54 52
+leaf_count=62 75 78 97 61 59 53 54 52
+internal_value=0 -0.00926562 0.00281052 -0.00119513 0.010992 -0.00641768 0.00229297 0
+internal_weight=591 153 438 263 175 166 116 105
+internal_count=591 153 438 263 175 166 116 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=38
+num_leaves=8
+num_cat=0
+split_feature=1037 1068 1168 1037 1088 1119 1056
+split_gain=5.42417 3.79812 2.86007 2.03723 1.60796 1.60469 0.725085
+threshold=0.52210870385169994 0.47790800034999853 0.49976456179654188 0.31116284430027014 0.44033199548721319 0.58542275428771984 0.29538816213607794
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -2 -1 6 -6 -3
+right_child=2 4 -4 -5 5 -7 -8
+leaf_value=0 0.015302238355403269 0.0090349590715750432 0 -0.021129338175933533 -0.011773906298078266 0 0
+leaf_weight=69 119 86 61 63 62 64 51
+leaf_count=69 119 86 61 63 62 64 51
+internal_value=0 -0.00355314 0.00958103 -0.012324 0 -0.00420837 0.00550047
+internal_weight=575 395 180 132 263 126 137
+internal_count=575 395 180 132 263 126 137
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=39
+num_leaves=7
+num_cat=0
+split_feature=1051 1108 1024 1100 893 1072
+split_gain=2.82752 3.07172 2.26057 2.55342 2.01784 1.86019
+threshold=0.84119766950607311 0.58824047446250927 0.4984597116708756 0.19219335913658145 1.0000000180025095e-35 0.3826707154512406
+decision_type=2 2 2 2 2 2
+left_child=1 4 3 -2 -1 -3
+right_child=2 5 -4 -5 -6 -7
+leaf_value=0.0089702129410594023 0 -0.016643788313482399 0 0.016488090396782357 -0.0022239701517636507 0
+leaf_weight=98 55 76 67 105 101 83
+leaf_count=98 55 76 67 105 101 83
+internal_value=0.000455624 -0.00229108 0.00645388 0.0107295 0.00138785 -0.00927463
+internal_weight=585 358 227 160 199 159
+internal_count=585 358 227 160 199 159
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=40
+num_leaves=8
+num_cat=0
+split_feature=1123 1056 1103 1102 1102 1102 1049
+split_gain=3.9225 2.03834 1.4672 0.832455 3.00818 1.49145 0.869661
+threshold=0.67310336232185375 0.47726134955883032 0.50813713669776928 0.58446055650711071 0.40447297692298895 0.76147067546844494 0.25147585570812231
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -2 4 -1 -5 -7
+right_child=2 -3 -4 5 -6 6 -8
+leaf_value=-0.00033826167836033331 0.018664525495394071 -0.01058340753634255 0 -0.0074984214745168068 0.012651290271735271 0 0.0071013585905439465
+leaf_weight=86 68 68 51 93 98 51 82
+leaf_count=86 68 68 51 93 98 51 82
+internal_value=0.00196973 0 0.0122547 0.00106656 0.00452428 -7.47372e-05 0.00227206
+internal_weight=597 478 119 410 184 226 133
+internal_count=597 478 119 410 184 226 133
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=41
+num_leaves=7
+num_cat=0
+split_feature=1119 1070 1070 1051 875 1024
+split_gain=2.44838 4.62678 1.82055 1.4266 1.39549 0.628973
+threshold=0.28002649545669561 0.51795783638954174 0.40027077496051794 0.8981061875820161 1.0000000180025095e-35 0.36415505409240728
+decision_type=2 2 2 2 2 2
+left_child=1 -1 3 5 -4 -2
+right_child=2 -3 4 -5 -6 -7
+leaf_value=0 0 -0.018086335428059847 0 0.0026103058715321206 0.012120670588035341 -0.011289906008597214
+leaf_weight=61 76 83 89 99 92 60
+leaf_count=61 76 83 89 99 92 60
+internal_value=-0.000222194 -0.00781882 0.00149809 -0.000853173 0.00664079 -0.00615591
+internal_weight=560 144 416 235 181 136
+internal_count=560 144 416 235 181 136
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=42
+num_leaves=8
+num_cat=0
+split_feature=1025 1070 1185 1037 1143 1039 1096
+split_gain=4.41188 4.63201 3.25076 4.21429 1.17005 1.79759 1.14504
+threshold=0.62780722975730907 0.70220071077346813 0.58272303640842449 0.26159504055976873 0.84901717305183422 0.50920915603637706 0.31578929722309118
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 -1 5 -5 -6
+right_child=-2 -3 -4 4 6 -7 -8
+leaf_value=-0.013994982121028376 -0.015194679034478466 0.019404831941096153 0.011735194799826773 0.010814327023670167 -0.0098649759388257513 0 0
+leaf_weight=94 64 56 81 94 55 77 78
+leaf_count=94 64 56 81 94 55 77 78
+internal_value=0 0.00225439 0 -0.0020885 0.000348845 0.00475416 -0.00247084
+internal_weight=599 535 479 398 304 171 133
+internal_count=599 535 479 398 304 171 133
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=43
+num_leaves=8
+num_cat=0
+split_feature=1120 378 1101 1019 1122 1103 1030
+split_gain=3.58121 2.39683 3.10676 2.04173 1.81356 1.1455 1.1219
+threshold=0.71667224168777477 1.5000000000000002 0.30102442204952246 1.5000000000000002 0.56441068649292003 0.21551765501499179 0.39785847067832952
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -3 5 -4 -1 -7
+right_child=-2 2 4 -5 -6 6 -8
+leaf_value=-0.0071658605617988032 -0.014559016077241851 0 -0.021891075434837502 0.013252625717854264 0 0 0.0081184397432921725
+leaf_weight=66 96 79 57 56 61 93 85
+leaf_count=66 96 79 57 56 61 93 85
+internal_value=-0.00322996 -0.000280401 -0.00629429 0.00240777 -0.0130594 0 0.00254555
+internal_weight=593 497 197 300 118 244 178
+internal_count=593 497 197 300 118 244 178
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=44
+num_leaves=9
+num_cat=0
+split_feature=1042 1223 80 1115 1133 1069 1070 1061
+split_gain=4.60915 2.33633 6.30834 1.63934 3.24858 0.573043 0.189796 0.150351
+threshold=0.51340419054031383 0.79722532629966747 1.5000000000000002 0.62825879454612743 0.16510155051946643 0.73360127210617077 0.30647976696491247 0.34148040413856512
+decision_type=2 2 2 2 2 2 2 2
+left_child=3 2 -2 4 -1 -6 -3 -7
+right_child=1 6 -4 -5 5 7 -8 -9
+leaf_value=0.017832650201529535 -0.026115433543720416 -0.0021947886627327814 0 0 0.0066618905924680279 0 0.0029603158297721796 -0.0034190874374151674
+leaf_weight=91 63 58 52 67 52 75 54 51
+leaf_count=91 63 58 52 67 52 75 54 51
+internal_value=2.22972e-05 -0.00618633 -0.0124942 0.00534271 0.00773442 0.000446357 0 0
+internal_weight=563 227 115 336 269 178 112 126
+internal_count=563 227 115 336 269 178 112 126
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=45
+num_leaves=8
+num_cat=0
+split_feature=1185 1046 1136 1043 1062 1102 1026
+split_gain=2.42969 2.78201 4.55333 1.75054 3.46097 0.725468 0.153509
+threshold=0.58272303640842449 0.62684503197669994 0.80108186602592479 0.3148800283670426 0.66358092427253734 0.75589731335639965 0.26433072984218603
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -3 -1 5 6 -5
+right_child=-2 2 -4 4 -6 -7 -8
+leaf_value=0.010317900392889285 0.0087825328970344875 0 -0.017891049748235695 0.007840015458570675 -0.016108172151297923 0 0
+leaf_weight=64 95 74 98 63 52 67 55
+leaf_count=64 95 74 98 63 52 67 55
+internal_value=0 -0.00220869 -0.00879769 0.000299728 -0.000809552 0.00144603 0.00525914
+internal_weight=568 473 172 301 237 185 118
+internal_count=568 473 172 301 237 185 118
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=46
+num_leaves=8
+num_cat=0
+split_feature=1222 843 1111 1120 1043 1120 1028
+split_gain=3.30732 3.40905 3.2805 3.99915 3.87907 2.85238 4.55074
+threshold=0.58331669867038738 1.0000000180025095e-35 0.43346545100212103 0.52829089760780346 0.44762845337390905 0.67239490151405346 0.24351793527603152
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 4 -1 6 -4
+right_child=-2 -3 5 -5 -6 -7 -8
+leaf_value=-0.028082732524285659 -0.014011690043164502 0.014681645028919291 -0.0025878854671396298 0 0 -0.0054126117000370512 0.014151614816331431
+leaf_weight=51 61 68 54 77 51 54 157
+leaf_count=51 61 68 54 77 51 54 157
+internal_value=0 0.00149155 0 -0.00708328 -0.0156053 0.00389883 0.00807475
+internal_weight=573 512 444 179 102 265 211
+internal_count=573 512 444 179 102 265 211
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=47
+num_leaves=9
+num_cat=0
+split_feature=1165 1167 1068 1066 1103 1063 1125 1025
+split_gain=3.02906 2.01153 4.08218 2.87622 1.77236 1.4037 1.22882 0.54987
+threshold=0.82598143815994274 0.48981969058513647 0.43110370635986334 0.49395203590393072 0.63555270433425914 0.22600376605987552 0.97153267264366161 0.33151513338088995
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 -3 6 -5 -4 -2
+right_child=7 3 4 5 -6 -7 -8 -9
+leaf_value=0.015564091275545087 0 -0.013892770763853582 0 -0.0025076694979420046 -0.010132952307132884 0.0093779878073823302 0.0094618704285375638 -0.015588350379513194
+leaf_weight=94 51 68 62 74 54 58 71 58
+leaf_count=94 51 68 62 74 54 58 71 58
+internal_value=-0.000620149 0.00082205 0.0048401 -0.00293184 0 0 0.00333991 -0.0104547
+internal_weight=590 481 281 200 187 132 133 109
+internal_count=590 481 281 200 187 132 133 109
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=48
+num_leaves=7
+num_cat=0
+split_feature=356 1223 1127 1054 579 1103
+split_gain=6.81944 3.37562 3.88088 2.1793 2.23909 2.35336
+threshold=6.5000000000000009 0.76196029782295238 0.45259863138198858 0.86888405680656444 1.0000000180025095e-35 0.46380674839019781
+decision_type=2 2 2 2 2 2
+left_child=1 2 -1 4 5 -3
+right_child=-2 3 -4 -5 -6 -7
+leaf_value=0.018343966149454969 -0.018758828557237043 -0.01494440435643501 0 0.0083095071889175542 0.0017377475270269221 0
+leaf_weight=91 71 102 91 59 70 96
+leaf_count=91 71 102 91 59 70 96
+internal_value=0 0.00201073 0.00914843 -0.000805126 -0.00422333 -0.00824134
+internal_weight=580 509 182 327 268 198
+internal_count=580 509 182 327 268 198
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=49
+num_leaves=8
+num_cat=0
+split_feature=1140 843 1137 33 1019 1036 1054
+split_gain=5.51679 2.69559 3.13864 4.68676 3.95218 0.296273 0.281831
+threshold=0.49893105078269701 1.0000000180025095e-35 0.021476330235600475 1.0000000180025095e-35 1.0000000180025095e-35 0.49806556105613714 0.57224437594413768
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 6 -5 -4 -1
+right_child=-2 -3 5 4 -6 -7 -8
+leaf_value=0.0016763427893203462 0.013907192773451874 0.004163381361931031 0.0038135863361086417 -0.028147181262043412 -0.0036270116613399536 -0.001225502802530193 -0.0034119775253515228
+leaf_weight=58 67 68 75 83 102 56 82
+leaf_count=58 67 68 75 83 102 56 82
+internal_value=-0.00182434 -0.00455784 -0.00668799 -0.0100527 -0.0166731 0 0
+internal_weight=591 524 456 325 185 131 140
+internal_count=591 524 456 325 185 131 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=50
+num_leaves=8
+num_cat=0
+split_feature=1185 1037 1031 1043 1033 1071 1042
+split_gain=3.91109 3.17135 2.09621 2.54838 2.15945 1.36462 0.453678
+threshold=0.58272303640842449 0.51836645603179943 0.35439412295818334 0.44762845337390905 0.25978729128837591 0.38664081692695623 0.49402613937854772
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 -1 -5 -3 -4
+right_child=-2 5 6 4 -6 -7 -8
+leaf_value=-0.010168480219769153 0.013213838498570234 0.012487885299094614 0 0 0.011637944646191837 0 -0.017967577455302905
+leaf_weight=81 89 66 54 75 76 100 56
+leaf_count=81 89 66 54 75 76 100 56
+internal_value=0.000712724 -0.000732837 -0.00482677 0 0.00338518 0.00542271 -0.0121656
+internal_weight=597 508 342 232 151 166 110
+internal_count=597 508 342 232 151 166 110
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=51
+num_leaves=7
+num_cat=0
+split_feature=1043 1223 1111 1127 1127 1069
+split_gain=1.58483 4.07111 1.42064 1.36606 0.59042 0.791567
+threshold=0.5661502778530122 0.68847241997718822 0.42087827622890478 0.34432080388069158 0.18475070595741275 0.73901259899139415
+decision_type=2 2 2 2 2 2
+left_child=1 -1 -2 -3 -4 -6
+right_child=2 3 4 -5 5 -7
+leaf_value=-0.0039892633685961951 -0.0089267681040335212 0.016580962916950406 -0.004018022006055829 0 0 0.007356296649178598
+leaf_weight=81 90 91 78 69 78 78
+leaf_count=81 90 91 78 69 78 78
+internal_value=0 0.0044379 -0.00217899 0.0110685 0 0.00263368
+internal_weight=565 241 324 160 234 156
+internal_count=565 241 324 160 234 156
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=52
+num_leaves=9
+num_cat=0
+split_feature=1165 378 1037 1072 1059 1033 1071 1033
+split_gain=2.00348 2.25308 2.0425 1.24509 2.01474 1.52959 1.27927 0.329547
+threshold=0.82598143815994274 1.0000000180025095e-35 0.55011245608329784 0.29349847137928015 0.45207515358924871 0.39232873916625982 0.28389567136764532 0.25802975893020635
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 6 5 -5 7 -3
+right_child=-2 3 -4 4 -6 -7 -8 -9
+leaf_value=0 -0.0068807673140580134 0.0029868682772960886 0.018019802056656407 0 0.00013703228376830124 -0.017466865424938565 0.011613871598757299 -0.0035806609355673504
+leaf_weight=73 103 66 62 51 63 55 54 56
+leaf_count=73 103 66 62 51 63 55 54 56
+internal_value=0.000227297 0.00254073 0.00944114 0 -0.0040167 -0.0100541 0.00354428 0
+internal_weight=583 480 135 345 169 106 176 122
+internal_count=583 480 135 345 169 106 176 122
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=53
+num_leaves=8
+num_cat=0
+split_feature=1112 136 1110 1045 1133 1048 1153
+split_gain=3.93026 4.02293 2.16789 1.43668 2.12936 1.13933 0.0163824
+threshold=0.54153358936309826 1.0000000180025095e-35 0.53021165728569042 0.4603166282176972 0.99824008345603954 0.33317205309867864 0.61774498224258434
+decision_type=2 2 2 2 2 2 2
+left_child=3 2 -2 4 -1 -5 -7
+right_child=1 -3 -4 5 -6 6 -8
+leaf_value=0 0.021559027319567589 0 0 0 -0.011370810518380896 0.011989760341452691 0
+leaf_weight=82 108 52 55 62 87 52 56
+leaf_count=82 108 52 55 62 87 52 56
+internal_value=0.0042618 0.0109221 0.0159757 0 -0.00407385 0.00412491 0.00828348
+internal_weight=554 215 163 339 169 170 108
+internal_count=554 215 163 339 169 170 108
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=54
+num_leaves=8
+num_cat=0
+split_feature=136 843 1041 428 33 1136 1051
+split_gain=5.18147 4.64681 3.58276 2.84526 2.28838 2.1149 0.672378
+threshold=1.0000000180025095e-35 1.0000000180025095e-35 0.58123859763145458 1.0000000180025095e-35 1.0000000180025095e-35 0.87474676966667186 0.71924212574958812
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 4 -1 -5 -6
+right_child=-2 -3 -4 5 6 -7 -8
+leaf_value=0.018131263494404401 -0.014756398503143232 0.016436266584322907 -0.011399453236600913 -0.011038675140996896 0.0067942094173663184 0.0013370957615075523 -0.00070777186795208938
+leaf_weight=62 90 72 99 79 57 54 70
+leaf_count=62 90 72 99 79 57 54 70
+internal_value=-0.000399453 0.00145425 -0.000209556 0.00205608 0.00773506 -0.00316976 0
+internal_weight=583 493 421 322 189 133 127
+internal_count=583 493 421 322 189 133 127
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=55
+num_leaves=8
+num_cat=0
+split_feature=80 1036 1136 1036 1034 1111 1123
+split_gain=4.51621 6.15986 3.18644 4.15059 1.28161 0.624733 0.599345
+threshold=1.5000000000000002 0.54931357502937328 0.55231580138206493 0.29827001690864569 0.46709071099758154 0.59438526630401622 0.36716496944427496
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 -4 6 -3 -2
+right_child=4 5 3 -5 -6 -7 -8
+leaf_value=0 0 0 0 -0.025104225559709325 0 0.0063964702379495182 0.012620855159968766
+leaf_weight=51 51 52 51 116 101 65 61
+leaf_count=51 51 52 51 116 101 65 61
+internal_value=-0.00273992 -0.00768129 -0.0142087 -0.0184175 0.00325571 0.00124764 0.00809541
+internal_weight=548 335 218 167 213 117 112
+internal_count=548 335 218 167 213 117 112
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=56
+num_leaves=7
+num_cat=0
+split_feature=1165 1129 1060 1025 1081 1125
+split_gain=3.29805 3.32248 2.61362 1.86798 1.376 1.07482
+threshold=0.37666100199038516 0.93187108635902416 0.38563026487827307 0.26620654761791235 0.39966878294944769 0.98578062653541576
+decision_type=2 2 2 2 2 2
+left_child=2 3 -1 -2 -4 -5
+right_child=1 -3 4 5 -6 -7
+leaf_value=0 -0.0049738328252187415 -0.011737356150358957 0.017709260575307497 0.0097286734987380562 0 0
+leaf_weight=89 71 99 95 108 70 61
+leaf_count=89 71 99 95 108 70 61
+internal_value=0.00167632 -0.0015091 0.00741702 0.00113395 0.012145 0.0059384
+internal_weight=593 339 254 240 165 169
+internal_count=593 339 254 240 165 169
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=57
+num_leaves=8
+num_cat=0
+split_feature=1039 1067 1065 1154 1036 1070 1133
+split_gain=1.43591 2.71161 2.61935 1.5181 2.33551 1.14905 0.798533
+threshold=0.465017780661583 0.86664181947708141 0.41113218665122991 0.29971934866625821 0.34564699232578283 0.34025214612483984 0.99999824166297924
+decision_type=2 2 2 2 2 2 2
+left_child=3 2 -2 -1 -5 -4 -6
+right_child=1 -3 5 4 6 -7 -8
+leaf_value=-0.0014386092681089415 0 0.0044526710515614149 0 0 0.014656856575280562 -0.020804864956159297 0
+leaf_weight=99 59 55 53 90 95 65 51
+leaf_count=99 59 55 53 90 95 65 51
+internal_value=0 -0.00390027 -0.00863309 0.00254221 0.00581506 -0.0141358 0.0108672
+internal_weight=567 232 177 335 236 118 146
+internal_count=567 232 177 335 236 118 146
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=58
+num_leaves=9
+num_cat=0
+split_feature=1085 1102 41 807 1046 1025 1030 1069
+split_gain=2.07001 1.51004 1.43352 1.41009 1.48747 1.3354 0.149214 0.0347357
+threshold=0.16587257012724879 0.76255017518997203 1.0000000180025095e-35 1.5000000000000002 0.6464364528656007 0.35971072316169744 0.49066373705863958 0.77459242939949047
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 5 3 4 6 -1 -2 -6
+right_child=2 -3 -4 -5 7 -7 -8 -9
+leaf_value=0 0.012922153646203362 0 -0.0015862797961734745 0 0.0016434075063729502 -0.015654983971172948 0 0
+leaf_weight=52 142 51 55 59 51 57 53 64
+leaf_count=52 142 51 55 59 51 57 53 64
+internal_value=0.000979629 -0.00409744 0.00378773 0.00561393 0.00745337 -0.00892083 0.0108887 0
+internal_weight=584 160 424 369 310 109 195 115
+internal_count=584 160 424 369 310 109 195 115
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=59
+num_leaves=9
+num_cat=0
+split_feature=1148 1070 1027 1070 1085 1127 1053 1043
+split_gain=3.24435 1.87881 1.71295 1.66997 2.7394 0.756295 0.566584 0.0460098
+threshold=0.3514323309063912 0.39526484906673437 0.29379273951053625 0.5450035333633424 0.2749833688139916 0.54883426427841198 0.4833951890468598 0.7160722315311433
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 -1 -3 5 -5 6 -2 -8
+right_child=3 2 -4 4 -6 -7 7 -9
+leaf_value=0 0.0065084238315060699 0 0.015528632646270222 -0.022889543090101678 0 -0.0066269471109905824 0 -0.0018465106703699388
+leaf_weight=85 53 59 74 52 54 70 57 54
+leaf_count=85 53 59 74 52 54 70 57 54
+internal_value=-0.0010113 0.00406446 0.00911572 -0.00537839 -0.0124318 -0.000566489 0 -0.000122702
+internal_weight=558 218 133 340 106 234 164 111
+internal_count=558 218 133 340 106 234 164 111
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=60
+num_leaves=8
+num_cat=0
+split_feature=1059 1051 1053 1036 1168 926 1051
+split_gain=1.45331 1.14107 1.57129 1.99767 1.33306 0.834757 0.762869
+threshold=0.17530840635299685 0.73906520009040844 0.68598493933677684 0.37756252288818365 0.49976456179654188 2.5000000000000004 0.5671251416206361
+decision_type=2 2 2 2 2 2 2
+left_child=-1 4 3 -3 5 -2 -7
+right_child=1 2 -4 -5 -6 6 -8
+leaf_value=-0.0075804556579225791 0.0065631726289629337 0 0 0.014217824021796622 -0.0082730852231127864 -0.0075155347134691387 0
+leaf_weight=92 77 60 79 94 79 54 51
+leaf_count=92 77 60 79 94 79 54 51
+internal_value=0 0.000982158 0.00456198 0.00848228 -0.000764244 0.000416673 -0.000488122
+internal_weight=586 494 233 154 261 182 105
+internal_count=586 494 233 154 261 182 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=61
+num_leaves=7
+num_cat=0
+split_feature=630 1133 1025 1036 1065 1036
+split_gain=2.43408 2.31788 2.9777 3.37014 2.4626 1.25228
+threshold=1.0000000180025095e-35 0.17134744673967364 0.19126470386981967 0.54123350977897655 0.40133823454380041 0.42492261528968817
+decision_type=2 2 2 2 2 2
+left_child=1 4 -3 -4 -1 -6
+right_child=-2 2 3 -5 5 -7
+leaf_value=0.01369476365065859 0.012662549284350271 0.0035928540546429394 -0.015160807805132572 0 -0.0068148666220158877 0.0048138176879135913
+leaf_weight=68 60 69 133 101 71 72
+leaf_count=68 60 69 133 101 71 72
+internal_value=0.000302242 -0.000404694 -0.00455552 -0.0085749 0.00376309 0
+internal_weight=574 514 303 234 211 143
+internal_count=574 514 303 234 211 143
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=62
+num_leaves=9
+num_cat=0
+split_feature=1115 1044 1115 1054 1064 1103 1035 1035
+split_gain=2.20341 4.35626 2.61276 1.03187 1.08762 1.57101 0.535557 0.222858
+threshold=0.6075003743171693 0.786820948123932 0.59639009833335888 0.79102027416229259 0.54873234033584606 0.22870030254125598 0.40222142636775976 0.36181034147739416
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 7 3 4 5 -1 -5 -2
+right_child=1 -3 -4 6 -6 -7 -8 -9
+leaf_value=0 -0.00049775634774412443 -0.020217412133774412 0.015949660464592778 0 0.00091080148871154306 -0.010964124595931313 0.0086006129518723697 0.0041316209468347277
+leaf_weight=54 53 56 53 58 93 92 76 51
+leaf_count=54 53 56 53 58 93 92 76 51
+internal_value=0 -0.00592427 0.00270729 0 -0.0015763 -0.00575155 0.00510932 0
+internal_weight=586 160 426 373 239 146 134 104
+internal_count=586 160 426 373 239 146 134 104
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=63
+num_leaves=8
+num_cat=0
+split_feature=1111 1051 1149 579 1133 1047 1029
+split_gain=4.13569 3.1547 2.99931 2.11371 1.87271 0.916692 0.611577
+threshold=0.20807676017284396 0.73906520009040844 0.28468294069170957 1.0000000180025095e-35 0.99988016486167919 0.59051015973091137 0.42896349728107458
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 4 5 -2 6 -4
+right_child=2 -3 3 -5 -6 -7 -8
+leaf_value=-0.019760587472696323 0.016576624693772492 0 0 0.010333145765928349 0 0 -0.0121672332534622
+leaf_weight=57 95 65 67 59 79 93 55
+leaf_count=57 95 65 67 59 79 93 55
+internal_value=0.000481704 -0.0089388 0.00389157 0 0.0103609 -0.003112 -0.00684569
+internal_weight=570 122 448 274 174 215 122
+internal_count=570 122 448 274 174 215 122
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=64
+num_leaves=9
+num_cat=0
+split_feature=1097 1091 1052 1115 1062 1112 1062 1108
+split_gain=4.86411 3.01271 2.76168 1.60556 1.55752 0.878829 0.233257 0.0734185
+threshold=0.79667413234710704 0.73014572262763988 0.87510871887207042 0.57220754027366649 0.2808773815631867 0.36737714707851415 0.07132314890623094 0.43048688769340521
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 4 3 -2 6 -6 -1 -7
+right_child=2 -3 -4 -5 5 7 -8 -9
+leaf_value=0.002856653097466496 0 -0.0069854000284490202 0 -0.023311151543824831 0 0.019244124246116507 -0.0024924542482006305 0.00417114214193136
+leaf_weight=73 51 58 54 57 82 62 53 100
+leaf_count=73 51 58 54 57 82 62 53 100
+internal_value=0 0.00362754 -0.00918165 -0.0150949 0.00631366 0.00926069 0 0.0122752
+internal_weight=590 428 162 108 370 244 126 162
+internal_count=590 428 162 108 370 244 126 162
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=65
+num_leaves=8
+num_cat=0
+split_feature=579 1165 1067 1053 1044 1026 1044
+split_gain=4.10275 3.17088 2.63233 2.81499 1.21336 2.20343 0.651453
+threshold=1.0000000180025095e-35 0.82598143815994274 0.53547558188438427 0.51328060030937206 0.8272387981414796 0.34199750423431402 0.63069680333137523
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 4 -4 5 -1 -2
+right_child=6 -3 3 -5 -6 -7 -8
+leaf_value=-0.011266206438366656 0 -0.013345771864602361 0 0.018353967417864155 0 0 0.015897858393884485
+leaf_weight=123 71 79 55 58 100 55 69
+leaf_count=123 71 79 55 58 100 55 69
+internal_value=0.000369202 -0.00178446 0 0.00860953 -0.00272388 -0.00621447 0.0103013
+internal_weight=610 470 391 113 278 178 140
+internal_count=610 470 391 113 278 178 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=66
+num_leaves=7
+num_cat=0
+split_feature=1120 1037 1068 1065 1091 1024
+split_gain=1.59561 4.7339 2.54768 2.18202 1.8506 2.20714
+threshold=0.70357134938240062 0.51932707428932201 0.71468314528465282 0.64427295327186596 0.71200191974639904 0.50662586092948925
+decision_type=2 2 2 2 2 2
+left_child=1 3 -3 4 5 -1
+right_child=-2 2 -4 -5 -6 -7
+leaf_value=-0.015141308673351313 -0.0062381546354420489 0.018265970269215854 0 0.0056078894258136296 0 0
+leaf_weight=96 101 93 54 95 88 61
+leaf_count=96 101 93 54 95 88 61
+internal_value=0.000126208 0.00222295 0.0119314 -0.000861958 -0.00491477 -0.00918897
+internal_weight=588 487 147 340 245 157
+internal_count=588 487 147 340 245 157
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=67
+num_leaves=6
+num_cat=0
+split_feature=1120 1036 1096 1100 1027
+split_gain=2.27935 2.11027 2.0461 2.41523 0.206441
+threshold=0.70357134938240062 0.21239161491394046 0.61154142022132885 0.25795419514179235 0.44186508655548101
+decision_type=2 2 2 2 2
+left_child=1 -1 3 -3 -4
+right_child=-2 2 4 -5 -6
+leaf_value=-0.0056005803920102116 -0.0075432971003344482 0 -0.0026341354771279852 0.012841778157174709 0.001908821959737269
+leaf_weight=57 90 81 87 172 59
+leaf_count=57 90 81 87 172 59
+internal_value=0.000565696 0.0029958 0.005172 0.00861726 0
+internal_weight=546 456 399 253 146
+internal_count=546 456 399 253 146
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=68
+num_leaves=9
+num_cat=0
+split_feature=1081 1052 1035 1046 1052 1102 1069 1174
+split_gain=8.48228 2.51369 1.49584 1.99722 1.33932 1.30117 1.97737 0.363332
+threshold=0.1265884228050709 0.87928971648216259 0.2633692473173142 0.69536247849464428 0.97301724553108226 0.77789199352264415 0.76402610540390026 0.45701366662979132
+decision_type=2 2 2 2 2 2 2 2
+left_child=-1 2 -2 5 7 6 -4 -3
+right_child=1 4 3 -5 -6 -7 -8 -9
+leaf_value=-0.024788638634834412 0.0014321809308978379 0 0 0 0 0 -0.022571773470861131 0.012849064495891951
+leaf_weight=60 68 62 55 51 57 82 59 81
+leaf_count=60 68 62 55 51 57 82 59 81
+internal_value=-0.00237117 0 -0.00325967 -0.00608291 0.00575383 -0.00932945 -0.0139608 0.00913474
+internal_weight=575 515 315 247 200 196 114 143
+internal_count=575 515 315 247 200 196 114 143
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=69
+num_leaves=9
+num_cat=0
+split_feature=1037 1185 1125 1070 1025 1158 1223 1070
+split_gain=1.79036 3.32679 2.20423 4.63241 1.97616 0.901366 0.304114 0.0688031
+threshold=0.4921631664037705 0.58272303640842449 0.98549383878707897 0.49591957032680517 0.54191815853118908 0.58132725954055797 0.85285413265228283 0.45352950692176824
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 3 6 5 -2 -1 -4
+right_child=4 -3 7 -5 -6 -7 -8 -9
+leaf_value=0 0.012658014125782045 0.0086441931223737861 0 -0.026211493758943265 0 0 -0.003983582799220179 0.0021504174200932449
+leaf_weight=52 105 65 52 54 68 52 78 59
+leaf_count=52 105 65 52 54 68 52 78 59
+internal_value=0 -0.00216475 -0.00582882 -0.0100983 0.00490481 0.00918647 -0.000494711 0
+internal_weight=585 360 295 184 225 157 130 111
+internal_count=585 360 295 184 225 157 130 111
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=70
+num_leaves=7
+num_cat=0
+split_feature=1059 1122 1136 1047 1048 1025
+split_gain=1.4197 2.06755 2.04435 1.73141 0.809326 0.000769217
+threshold=0.17530840635299685 0.3536179810762406 0.88849210739135753 0.4722841084003449 0.37588758766651159 0.24164324253797534
+decision_type=2 2 2 2 2 2
+left_child=-1 4 3 -3 -2 -4
+right_child=1 2 5 -5 -6 -7
+leaf_value=-0.0053625245828012929 -0.0066971038262499359 0 -0.00024455808106446967 0.014182248231392153 0 0
+leaf_weight=101 86 67 51 126 59 81
+leaf_count=101 86 67 51 126 59 81
+internal_value=0.000404815 0.0024491 0.00564879 0.00978456 -0.00211371 0
+internal_weight=571 470 325 193 145 132
+internal_count=571 470 325 193 145 132
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=71
+num_leaves=8
+num_cat=0
+split_feature=1035 1067 1067 1070 1115 1080 1041
+split_gain=2.19362 3.81851 2.21896 1.5826 0.693193 0.658502 0.201426
+threshold=0.33356952667236334 0.58699575066566478 0.2425525784492493 0.40027077496051794 0.3085197806358338 0.50179940462112438 0.42400491237640386
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 6 -5 -6 -2
+right_child=3 -3 -4 4 5 -7 -8
+leaf_value=0 0 0.0041776480468883577 -0.017599609660600507 0 0 0.013457305406360217 -0.0031021842172905896
+leaf_weight=56 79 65 89 69 57 86 83
+leaf_count=56 79 65 89 69 57 86 83
+internal_value=0 -0.00476112 -0.011377 0.0032452 0.00694134 0.00952121 0
+internal_weight=584 210 145 374 212 143 162
+internal_count=584 210 145 374 212 143 162
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=72
+num_leaves=8
+num_cat=0
+split_feature=1123 1059 1053 1153 1051 1070 1119
+split_gain=2.57071 2.56914 2.74982 1.86965 0.648481 2.1616 0.194019
+threshold=0.55449131131172191 0.20843719691038134 0.54247963428497326 0.61774498224258434 0.73455807566642772 0.34979979693889623 0.43396468460559851
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 6 -3 -6 -2
+right_child=3 4 -4 -5 5 -7 -8
+leaf_value=-0.020508811973728062 0.013102943468295899 -0.004167421372937582 0 0 -0.0010866373888126035 0.011249874118346203 0
+leaf_weight=62 78 97 51 84 79 74 57
+leaf_count=62 78 97 51 84 79 74 57
+internal_value=0 -0.00370621 -0.0115881 0.0048767 0 0.00240769 0.00966953
+internal_weight=582 363 113 219 250 153 135
+internal_count=582 363 113 219 250 153 135
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=73
+num_leaves=9
+num_cat=0
+split_feature=1025 1033 881 1070 1110 1067 1110 1037
+split_gain=3.9973 2.18968 1.75226 1.87114 3.18365 1.66378 1.3432 1.00856
+threshold=0.55262526869773876 0.54625666141510021 1.0000000180025095e-35 0.45857751369476324 0.61763459444046032 0.48529039323329931 0.63181844353675853 0.35495455563068395
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 3 6 -5 -2 7 -1
+right_child=5 -3 -4 4 -6 -7 -8 -9
+leaf_value=0.009572478129634748 0 0.012255040496284782 0.0089471328825763662 -0.018223983155604043 0 -0.019662551211403628 -0.0039275625187514211 0
+leaf_weight=90 53 76 79 62 58 51 75 63
+leaf_count=90 53 76 79 62 58 51 75 63
+internal_value=0 0.00233017 0 -0.00133965 -0.00814797 -0.011232 0.000584576 0.00526893
+internal_weight=607 503 427 348 120 104 228 153
+internal_count=607 503 427 348 120 104 228 153
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=74
+num_leaves=7
+num_cat=0
+split_feature=1148 1070 1182 1025 1029 1058
+split_gain=2.31813 4.13976 1.96184 0.400468 0.873608 0.0100073
+threshold=0.3514323309063912 0.57239869236946117 0.4547573328018189 0.37361343204975134 0.27199257910251623 0.26019793748855596
+decision_type=2 2 2 2 2 2
+left_child=2 3 5 4 -2 -1
+right_child=1 -3 -4 -5 -6 -7
+leaf_value=-0.00039052086459164328 0 -0.015623842758176422 0.012569576642431614 0.0035206899125373244 -0.006708403333600909 0.00072900004582296363
+leaf_weight=79 74 85 80 99 85 52
+leaf_count=79 74 85 80 99 85 52
+internal_value=0 -0.00355416 0.0047993 0 -0.00150668 0
+internal_weight=554 343 211 258 159 131
+internal_count=554 343 211 258 159 131
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=75
+num_leaves=8
+num_cat=0
+split_feature=1148 1025 1025 1054 1043 1053 1026
+split_gain=2.10814 1.80836 2.40379 1.39665 1.67308 1.57067 0.854459
+threshold=0.64856767654418956 0.47054874897003179 0.55262526869773876 0.85949739813804638 0.78866341710090648 0.41619223356246954 0.24049153923988345
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -3 4 5 -1 -7
+right_child=-2 2 -4 -5 -6 6 -8
+leaf_value=0 -0.012559044046966124 0.016987536765730664 0 0.0023635517195601144 0 -0.021131591476934383 -0.0023921068661914516
+leaf_weight=88 60 51 83 88 81 51 89
+leaf_count=88 60 51 83 88 81 51 89
+internal_value=-0.00136684 0 0.00622086 -0.00223635 -0.00477062 -0.00774235 -0.0119211
+internal_weight=591 531 134 397 309 228 140
+internal_count=591 531 134 397 309 228 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=76
+num_leaves=8
+num_cat=0
+split_feature=843 1119 1087 1054 1035 1066 1119
+split_gain=3.37587 1.47897 1.89979 2.07972 1.9645 1.40506 0.541086
+threshold=1.0000000180025095e-35 0.236407145857811 0.49000057578086859 0.82333403825759899 0.31571482121944433 0.62513601779937755 0.58850285410881054
+decision_type=2 2 2 2 2 2 2
+left_child=1 5 4 6 -3 -1 -4
+right_child=-2 2 3 -5 -6 -7 -8
+leaf_value=-0.015996950244438649 0.01198178752494412 0 -0.013782840566004881 0.0010617764128574255 0.011365909670765811 0 0
+leaf_weight=51 82 66 71 76 94 51 80
+leaf_count=51 82 66 71 76 94 51 80
+internal_value=0 -0.00181724 0 -0.00374325 0.00521602 -0.00856332 -0.00866686
+internal_weight=571 489 387 227 160 102 151
+internal_count=571 489 387 227 160 102 151
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=77
+num_leaves=9
+num_cat=0
+split_feature=1112 1031 1050 1106 1042 1065 1174 1053
+split_gain=2.51877 2.6381 1.86918 1.5363 1.22411 1.13209 1.50178 0.468448
+threshold=0.54153358936309826 0.28889107704162603 0.80402782559394848 0.39489781856536871 0.48751434683799749 0.51560756564140331 0.45701366662979132 0.69148194789886486
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 4 3 -3 -1 6 -2 -4
+right_child=5 2 7 -5 -6 -7 -8 -9
+leaf_value=-0.017941724953636187 0 0 0.01069910539095939 -0.013451573715584897 0 0 0.014460676704417169 0
+leaf_weight=65 54 85 52 52 57 73 71 51
+leaf_count=65 54 85 52 52 57 73 71 51
+internal_value=-0.000201714 -0.00393621 0 -0.00492073 -0.011477 0.00471539 0.00843414 0.00630538
+internal_weight=560 362 240 137 122 198 125 103
+internal_count=560 362 240 137 122 198 125 103
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=78
+num_leaves=9
+num_cat=0
+split_feature=579 356 1123 1035 1050 1071 1116 1035
+split_gain=4.65725 3.37337 1.57344 1.34519 1.28048 0.998079 0.310745 0.198574
+threshold=1.0000000180025095e-35 5.5000000000000009 0.55488187074661266 0.29682181775569921 0.74385493993759166 0.3384928703308106 0.48793843388592201 0.44332571327686315
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 3 -3 -1 -2 7 -7 -5
+right_child=4 2 -4 5 -6 6 -8 -9
+leaf_value=-0.007551204186794668 0 -0.020991411075887242 0 0.0094208728753590945 0.015293058488300655 0 -0.0041204332159791839 0
+leaf_weight=91 69 68 51 55 60 59 75 51
+leaf_count=91 69 68 51 55 60 59 75 51
+internal_value=-0.00122289 -0.00480264 -0.0141197 -0.000309986 0.00833192 0.0008595 -0.000553796 0.0062148
+internal_weight=579 450 119 331 129 240 134 106
+internal_count=579 450 119 331 129 240 134 106
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=79
+num_leaves=9
+num_cat=0
+split_feature=1025 1069 1052 1063 1029 1026 1089 1046
+split_gain=3.08376 1.71321 1.21016 1.29477 2.20215 1.16002 0.83372 0.204566
+threshold=0.53934916853904735 0.82503777742385875 0.53464326262474071 0.25333032011985784 0.29285813868045812 0.52313154935836803 0.27787353098392492 0.62000325322151195
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 6 -5 -2 -4 -3
+right_child=5 7 3 4 -6 -7 -8 -9
+leaf_value=-0.0070747833690756991 -0.015751404578662091 0.011460756646733896 0.00095725834603485192 0 0.012454535402150718 0 -0.0069281877484762226 0
+leaf_weight=69 52 88 58 71 98 51 68 67
+leaf_count=69 52 88 58 71 98 51 68 67
+internal_value=0.000208144 0.00276012 0 0.00213548 0.0061868 -0.00897782 -0.000296182 0.00832706
+internal_weight=622 519 364 295 169 103 126 155
+internal_count=622 519 364 295 169 103 126 155
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=80
+num_leaves=9
+num_cat=0
+split_feature=1028 1059 1090 1036 1115 1036 1090 1119
+split_gain=2.18157 5.23673 5.81202 2.26373 1.5202 2.59326 1.12897 0.680217
+threshold=0.3147502094507218 0.44827264547348028 0.57625266909599315 0.21483792364597323 0.3085197806358338 0.36842308938503271 0.37826165556907659 0.49528263509273535
+decision_type=2 2 2 2 2 2 2 2
+left_child=3 2 7 -1 -5 -6 -3 -2
+right_child=1 6 -4 4 5 -7 -8 -9
+leaf_value=-0.0066598046680924391 -0.031842484071635611 0.0086612018386964008 0 0 0 0.017754038031668171 -0.00033301982489319535 -0.0053451244888780341
+leaf_weight=63 54 61 58 66 65 73 80 51
+leaf_count=63 54 61 58 66 65 73 80 51
+internal_value=-0.00171175 -0.00568024 -0.0136717 0.00138987 0.00573024 0.00960331 0.00087533 -0.0225757
+internal_weight=571 304 163 267 204 138 141 105
+internal_count=571 304 163 267 204 138 141 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=81
+num_leaves=8
+num_cat=0
+split_feature=1037 1118 1074 1031 1052 1154 1029
+split_gain=1.15101 1.76934 1.37549 0.73246 1.64194 1.30643 1.11363
+threshold=0.26159504055976873 0.98543408513069164 0.40258422493934637 0.45865528285503393 0.66096460819244396 0.29971934866625821 0.32675367593765264
+decision_type=2 2 2 2 2 2 2
+left_child=2 3 -1 5 -5 -2 -7
+right_child=1 -3 -4 4 -6 6 -8
+leaf_value=-0.0097393791086209033 -0.00063686385018879154 0.010437932167962011 0 0 -0.010636397929236213 0 0.011834623387182682
+leaf_weight=81 70 86 52 71 70 70 79
+leaf_count=81 70 86 52 71 70 70 79
+internal_value=0.000175756 0.00229715 -0.00409369 0 -0.00316036 0.00261393 0.00667997
+internal_weight=579 446 133 360 141 219 149
+internal_count=579 446 133 360 141 219 149
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=82
+num_leaves=9
+num_cat=0
+split_feature=849 1118 1056 807 1103 935 1052 1043
+split_gain=2.18871 2.11979 3.16533 1.10251 1.63992 1.24907 1.17534 0.640854
+threshold=9.5000000000000018 0.98543408513069164 0.47726134955883032 1.0000000180025095e-35 0.46160233020782476 1.0000000180025095e-35 0.81170699000358593 0.57143524289131176
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 3 4 -1 -5 -7 -3
+right_child=-2 7 -4 5 -6 6 -8 -9
+leaf_value=0 0.010692591197392907 0.010209408169021994 -0.019113885091211175 0 0.011805637256072917 0 -0.012126487346958335 0
+leaf_weight=62 69 53 51 67 53 72 90 52
+leaf_count=62 69 53 51 67 53 72 90 52
+internal_value=0 -0.00125729 -0.00396614 -0.000620525 0.00277232 -0.00397631 -0.00727502 0.0053302
+internal_weight=569 500 395 344 115 229 162 105
+internal_count=569 500 395 344 115 229 162 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=83
+num_leaves=9
+num_cat=0
+split_feature=1123 1043 1106 1046 1046 1031 1031 1090
+split_gain=1.90884 1.72904 1.94342 3.86078 0.911112 0.536977 1.28047 0.0356869
+threshold=0.67310336232185375 0.17182297259569171 0.37024189531803137 0.61450815200805675 0.69958975911140453 0.25652259588241583 0.38784696161746984 0.56739121675491344
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 -1 5 -4 -2 -3 -7 -5
+right_child=4 2 3 7 -6 6 -8 -9
+leaf_value=0.0057593690122896331 0.010752302901575595 -0.0058032820173590698 -0.018259795990975471 -0.0014642961837263665 0 0.0084426322250391404 -0.00010645602349103889 0
+leaf_weight=52 72 51 93 66 52 77 90 51
+leaf_count=52 72 51 93 66 52 77 90 51
+internal_value=-4.80326e-05 -0.00244093 -0.00432113 -0.00864607 0.00616388 0 0.00157023 0
+internal_weight=604 480 428 210 124 218 167 117
+internal_count=604 480 428 210 124 218 167 117
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=84
+num_leaves=8
+num_cat=0
+split_feature=1054 1069 80 1062 1056 1093 1165
+split_gain=1.58021 2.683 2.37152 3.24181 2.6662 2.0098 0.391252
+threshold=0.85949739813804638 0.11929259076714517 1.5000000000000002 0.63926881551742565 0.20166734606027606 0.84185180068016063 0.37666100199038516
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 3 4 -3 -6 -4
+right_child=-2 2 6 -5 5 -7 -8
+leaf_value=0.0090767171136100049 0.0069012414484264711 0 0.005243939882985417 0 -0.022016308497308863 0 0
+leaf_weight=57 95 51 57 90 100 53 78
+leaf_count=57 95 51 57 90 100 53 78
+internal_value=0 -0.00189315 -0.00423256 -0.00762066 -0.0121125 -0.0162703 0.000343852
+internal_weight=581 486 429 294 204 153 135
+internal_count=581 486 429 294 204 153 135
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=85
+num_leaves=10
+num_cat=0
+split_feature=378 90 1070 1100 1072 1045 1041 1037 1031
+split_gain=2.18415 2.69972 2.56918 2.00144 1.27206 0.935058 0.554708 0.19892 0.163876
+threshold=1.5000000000000002 1.0000000180025095e-35 0.69596821069717418 0.45089682936668402 0.29691545665264135 0.38667526841163641 0.5842113494873048 0.41500498354434973 0.26577854156494146
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=1 2 5 -3 8 -1 -7 -6 -2
+right_child=4 3 -4 -5 7 6 -8 -9 -10
+leaf_value=0 -0.0013793592612332106 0.00024633183090052885 0.02158528356227388 -0.012979186561271424 0 0.0092213357877587634 0 -0.012846292451280083 0.0032922828726713637
+leaf_weight=76 51 59 51 51 61 82 51 60 51
+leaf_count=76 51 59 51 51 61 82 51 60 51
+internal_value=0 0.00352318 0.00750391 -0.00244678 -0.00427148 0.00225745 0.00599066 -0.00867842 0
+internal_weight=593 370 260 110 223 209 133 121 102
+internal_count=593 370 260 110 223 209 133 121 102
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=86
+num_leaves=8
+num_cat=0
+split_feature=1097 1033 1044 1066 1223 893 1032
+split_gain=1.1818 2.07647 1.83182 1.60313 1.07369 1.0235 0.565921
+threshold=0.87098348140716564 0.50128984451293956 0.5931992530822755 0.45198747515678411 0.82712754607200634 1.0000000180025095e-35 0.41270723938941961
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 -3 5 -4 -6
+right_child=-2 3 4 -5 6 -7 -8
+leaf_value=-0.0087457026914481203 -0.0082281644473524759 0 0 0.014553211865843277 0.0082530065284647149 -0.0082761617670058796 0
+leaf_weight=101 68 63 68 67 88 67 52
+leaf_count=101 68 63 68 67 88 67 52
+internal_value=0 0.000404044 -0.00113407 0.00776254 0.000285949 -0.00198239 0.00517533
+internal_weight=574 506 376 130 275 135 140
+internal_count=574 506 376 130 275 135 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=87
+num_leaves=9
+num_cat=0
+split_feature=579 1091 1073 1133 1044 1041 1096 1052
+split_gain=5.88854 2.78276 2.05388 1.25322 0.839097 1.76875 1.81387 0.296402
+threshold=1.0000000180025095e-35 0.18860526382923129 0.57167769968509685 0.99967953562736522 0.88719224929809581 0.39271742105484014 0.34006366133689886 0.83555898070335399
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 -2 5 7 -7 -3
+right_child=3 4 -4 -5 -6 6 -8 -9
+leaf_value=-0.016340846541324804 0.00147694601838402 -0.0044829612713458075 0 0.0209001190267422 -0.005136530987922102 0.014016960998404335 0 0
+leaf_weight=80 84 59 55 60 61 81 51 62
+leaf_count=80 84 59 55 60 61 81 51 62
+internal_value=0.000654753 -0.00220462 -0.00989481 0.0121973 0 0.00260589 0.00812859 -0.000292596
+internal_weight=593 449 135 144 314 253 132 121
+internal_count=593 449 135 144 314 253 132 121
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=88
+num_leaves=8
+num_cat=0
+split_feature=1182 1037 1119 849 849 1028 1028
+split_gain=1.58693 2.52596 1.33244 1.44107 1.31432 0.512168 0.411226
+threshold=0.4547573328018189 0.50810623168945324 0.38356870412826544 4.5000000000000009 4.5000000000000009 0.2840332984924317 0.28520685434341436
+decision_type=2 2 2 2 2 2 2
+left_child=2 4 6 -4 -2 -6 -1
+right_child=1 -3 3 -5 5 -7 -8
+leaf_value=0.0041945124599723051 -0.0096492022202496683 0.011882187572203643 0 -0.010606382578694937 0.0060384243758398277 0 -0.0030340777371190577
+leaf_weight=66 57 74 65 158 56 61 51
+leaf_count=66 57 74 65 158 56 61 51
+internal_value=-0.0013171 0.00147207 -0.00446417 -0.00735386 -0.000781303 0.000305911 0
+internal_weight=588 248 340 223 174 117 117
+internal_count=588 248 340 223 174 117 117
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=89
+num_leaves=9
+num_cat=0
+split_feature=893 1096 1041 1049 1092 1065 1042 1041
+split_gain=1.93576 3.70173 2.51953 1.97978 2.16453 1.05423 1.01736 0.333022
+threshold=1.0000000180025095e-35 0.6229761838912965 0.41182792186737066 0.17512043565511706 0.98097908496856701 0.51560756564140331 0.35287728905677801 0.2135909050703049
+decision_type=2 2 2 2 2 2 2 2
+left_child=3 2 -2 -1 7 -3 -4 -5
+right_child=1 5 6 4 -6 -7 -8 -9
+leaf_value=-0.0037212887739844873 0 0.0073747150788595469 0 0 0 -6.5928116982613859e-05 -0.01982964635171626 0.015730391794366225
+leaf_weight=57 64 83 54 51 68 74 86 78
+leaf_count=57 64 83 54 51 68 74 86 78
+internal_value=-0.000412419 -0.00388397 -0.00984972 0.0030322 0.00690655 0.00145826 -0.0145854 0.0118061
+internal_weight=615 361 204 254 197 157 140 129
+internal_count=615 361 204 254 197 157 140 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=90
+num_leaves=7
+num_cat=0
+split_feature=1037 1056 1120 1053 1103 1133
+split_gain=2.29533 2.75717 2.37855 1.28046 1.48811 0.113916
+threshold=0.51932707428932201 0.35467338562011724 0.5836264193058015 0.41619223356246954 0.21938795596361163 0.97396138310432445
+decision_type=2 2 2 2 2 2
+left_child=1 3 -2 -1 -5 -6
+right_child=2 -3 -4 4 5 -7
+leaf_value=0.0050090314392643772 0.010953362254233531 -0.013030844528622203 -0.00024254409191987823 -0.013019684648264347 0.0018853053789580022 -0.0018736835872373587
+leaf_weight=93 102 104 82 51 54 74
+leaf_count=93 102 104 82 51 54 74
+internal_value=-0.000880177 -0.00422947 0.00390805 0 -0.00391555 0
+internal_weight=560 376 184 272 179 128
+internal_count=560 376 184 272 179 128
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=91
+num_leaves=8
+num_cat=0
+split_feature=1081 1074 1103 1033 1032 1044 1110
+split_gain=1.09018 2.63918 1.20687 1.4954 1.30546 0.707047 1.20134
+threshold=0.1265884228050709 0.24942036718130114 0.52408149838447582 0.29547436535358435 0.5312546193599702 0.77758899331092846 0.52458441257476818
+decision_type=2 2 2 2 2 2 2
+left_child=-1 -2 5 -4 -5 6 -3
+right_child=1 2 3 4 -6 -7 -8
+leaf_value=-0.0067435815436371017 0.010480518162487585 0.0096762029078863512 0 -0.014868907082271236 0 0 0
+leaf_weight=74 104 90 51 68 59 82 65
+leaf_count=74 104 90 51 68 59 82 65
+internal_value=0 0.00135854 -1.5965e-05 -0.0046971 -0.00881 0.00190367 0.00486112
+internal_weight=593 519 415 178 127 237 155
+internal_count=593 519 415 178 127 237 155
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=92
+num_leaves=9
+num_cat=0
+split_feature=216 77 1036 1058 1067 1111 1058 1030
+split_gain=1.69778 2.18797 2.6384 1.76918 1.30304 3.43109 1.29987 1.44533
+threshold=1.0000000180025095e-35 1.0000000180025095e-35 0.375502958893776 0.4537376761436463 0.57676246762275707 0.35269016027450567 0.2778219878673554 0.47152970731258398
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 4 6 5 -1 -4 -8
+right_child=-2 -3 3 -5 -6 -7 7 -9
+leaf_value=-0.024483695614719143 0.011148102656962571 0.0096535892698939654 0 -0.0060659665405471521 0 0 0.015087973059175813 0
+leaf_weight=52 56 72 96 79 56 56 66 57
+leaf_count=52 56 72 96 79 56 56 66 57
+internal_value=0.000620728 0 -0.00206318 0.000317259 -0.00869517 -0.0127535 0.00434731 0.00869237
+internal_weight=590 534 462 298 164 108 219 123
+internal_count=590 534 462 298 164 108 219 123
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=93
+num_leaves=9
+num_cat=0
+split_feature=1122 1070 1065 1112 1108 1029 1029 1069
+split_gain=2.04739 1.9047 2.66087 1.39308 0.933948 0.475754 0.953513 0.584028
+threshold=0.32863718271255499 0.60325762629508983 0.51318365335464489 0.55589994788169872 0.41007699072360998 0.32675367593765264 0.42577284574508673 0.78340509533882152
+decision_type=2 2 2 2 2 2 2 2
+left_child=3 4 -3 -1 -2 7 -7 -6
+right_child=1 2 -4 -5 5 6 -8 -9
+leaf_value=0 -0.0083526545268125998 0 -0.021801209858761841 0.011073003946227558 -0.0063371079650135463 0.0087753242735080072 0 0
+leaf_weight=98 53 57 51 66 59 73 65 67
+leaf_count=98 53 57 51 66 59 73 65 67
+internal_value=-0.000997892 -0.00380013 -0.0112584 0.00395729 -6.57e-05 0.000165136 0.00365186 -0.00065137
+internal_weight=589 425 108 164 317 264 138 126
+internal_count=589 425 108 164 317 264 138 126
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=94
+num_leaves=8
+num_cat=0
+split_feature=656 1043 1043 1036 1043 1042 1061
+split_gain=2.00668 3.155 4.93556 1.41769 0.966782 0.282609 0.0387817
+threshold=1.0000000180025095e-35 0.4501092284917832 0.3148800283670426 0.4276741892099381 0.595085769891739 0.3402798473834992 0.3019592165946961
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 -2 -3 6 -6
+right_child=3 4 -4 -5 5 -7 -8
+leaf_value=0 0 0.00739781063510317 -0.024484495307972927 0.01119345533708431 0.0016191193015046078 -0.0033632121753559971 0
+leaf_weight=62 62 73 55 100 59 99 62
+leaf_count=62 62 73 55 100 59 99 62
+internal_value=4.04034e-05 -0.0016011 -0.0107022 0.00652988 0.000742136 0 8.5546e-05
+internal_weight=572 410 117 162 293 220 121
+internal_count=572 410 117 162 293 220 121
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=95
+num_leaves=9
+num_cat=0
+split_feature=1044 1044 1056 1110 1035 1119 1110 1108
+split_gain=1.43864 2.12646 3.28538 4.29394 1.3259 0.500706 0.18016 0.0346514
+threshold=0.89253434538841259 0.75838297605514537 0.2501619309186936 0.51998016238212597 0.5286659598350526 0.20577242225408557 0.53468474745750438 0.59884712100029003
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 4 -3 -4 5 -1 7 -7
+right_child=-2 2 3 -5 -6 6 -8 -9
+leaf_value=-0.0063926780666945533 0.0066011804605451583 0 -0.026347073100836352 0 0.0088488113152690936 0.0036356076448996375 -0.0011161300815550367 0
+leaf_weight=51 90 54 58 70 66 57 79 53
+leaf_count=51 90 54 58 70 66 57 79 53
+internal_value=0 -0.00191157 -0.00748884 -0.0134732 0.000169435 -0.000641277 0 0.00236647
+internal_weight=578 488 182 128 306 240 189 110
+internal_count=578 488 182 128 306 240 189 110
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=96
+num_leaves=8
+num_cat=0
+split_feature=1052 1083 1043 1063 1028 1101 1043
+split_gain=1.28975 1.21643 2.13321 3.02798 1.45752 1.30629 0.278716
+threshold=0.35956446826457983 0.41861779987812048 0.68330836296081554 0.2377382889389992 0.31197148561477667 0.33411741256713873 0.83716693520545971
+decision_type=2 2 2 2 2 2 2
+left_child=-1 2 3 -2 -3 -6 -4
+right_child=1 4 6 -5 5 -7 -8
+leaf_value=-0.0080890871697302854 0 -0.0090210654028994308 -0.0035986371522863428 0.020496674404787245 0.0098793500808309568 -0.0015335581877606805 0.0012994976682748592
+leaf_weight=72 76 77 77 60 51 86 64
+leaf_count=72 76 77 77 60 51 86 64
+internal_value=0 0.00090629 0.00413696 0.00985186 -0.00150775 0 0
+internal_weight=563 491 277 136 214 137 141
+internal_count=563 491 277 136 214 137 141
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=97
+num_leaves=8
+num_cat=0
+split_feature=1060 1090 1097 1055 1104 1097 1102
+split_gain=1.61298 1.39833 2.14673 2.86516 1.35202 1.03599 0.951485
+threshold=0.519740790128708 0.58686459064483654 0.78789576888084423 0.19372437149286273 0.50551320612430584 0.65645483136177074 0.74387755990028392
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 -1 -3 -2 -5
+right_child=5 4 -4 6 -6 -7 -8
+leaf_value=0 0.010965116360504481 0 0.001084562655055336 -0.017400081955987697 0.009819684452417158 0 0
+leaf_weight=54 88 54 97 91 73 64 55
+leaf_count=54 88 54 97 91 73 64 55
+internal_value=0.000626946 -0.00059546 -0.00367804 -0.00787933 0.00363466 0.00652549 -0.012762
+internal_weight=576 424 297 200 127 152 146
+internal_count=576 424 297 200 127 152 146
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=98
+num_leaves=9
+num_cat=0
+split_feature=1028 1090 1045 849 1045 1045 1050 1026
+split_gain=1.29658 1.59002 0.961167 0.817534 1.55775 0.374273 0.275877 0.0744534
+threshold=0.3147502094507218 0.59549382328987133 0.65487360954284679 5.5000000000000009 0.54864031076431286 0.38881601393222814 0.78432077169418346 0.43858090043067938
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 3 5 -2 -5 6 -1 -3
+right_child=1 7 -4 4 -6 -7 -8 -9
+leaf_value=0.0057457182022215862 0 0 0.008478783422193872 -0.019113851313670046 0 -0.0028291898491833098 0 0.0023601932598302506
+leaf_weight=57 55 65 79 52 79 87 51 53
+leaf_count=57 55 65 79 52 79 87 51 53
+internal_value=0 -0.00328167 0.00261094 -0.00717644 -0.00989299 0 0.00270085 0
+internal_weight=578 304 274 186 131 195 108 118
+internal_count=578 304 274 186 131 195 108 118
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=99
+num_leaves=8
+num_cat=0
+split_feature=456 1046 1071 1036 1027 1058 1122
+split_gain=1.3865 2.27162 1.85979 1.41364 1.00408 0.742908 1.67198
+threshold=1.0000000180025095e-35 0.70296883583068859 0.19477638602256778 0.27396264672279363 0.39132344722747808 0.35950724780559545 0.5749402940273286
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 -4 -5 6 -2
+right_child=5 -3 3 4 -6 -7 -8
+leaf_value=0 -0.010632483963353638 -0.0025767657294711436 0 0.019727821729869692 0.0013844517427183719 0.0017648655176582305 0
+leaf_weight=59 82 53 52 86 74 101 55
+leaf_count=59 82 53 52 86 74 101 55
+internal_value=0.00211063 0.00496701 0.00783829 0.0106455 0.0136086 -0.000188436 -0.00438969
+internal_weight=562 324 271 212 160 238 137
+internal_count=562 324 271 212 160 238 137
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=100
+num_leaves=9
+num_cat=0
+split_feature=1043 1043 1121 926 1047 1143 1101 1032
+split_gain=1.33709 3.04311 1.89493 1.56503 1.34726 0.778042 0.64269 0.188483
+threshold=0.31269817054271704 0.43325954675674444 0.46738913798433573 1.5000000000000002 0.35747757554054266 0.84901717305183422 0.32565458118915563 0.49160589277744299
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 -1 -3 -5 -6 -7 -8
+right_child=1 3 -4 4 5 6 7 -9
+leaf_value=0 -0.015131147224444787 0.0076359493333473024 0.014942150418602583 -0.0097541464021189857 0.0050812121506373436 0 -0.0081298641690561776 0
+leaf_weight=56 57 92 53 65 91 51 61 52
+leaf_count=56 57 92 53 65 91 51 61 52
+internal_value=0 -0.00144783 0.00629489 0 -0.00162199 0 -0.00211822 -0.00539128
+internal_weight=578 469 109 412 320 255 164 113
+internal_count=578 469 109 412 320 255 164 113
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=101
+num_leaves=9
+num_cat=0
+split_feature=1102 1122 1034 1136 1054 1122 1056 1036
+split_gain=3.16014 3.18332 1.5577 2.52647 0.9043 1.4179 0.220794 0.082819
+threshold=0.40910895168781286 0.48138239979743963 0.29744340479373937 0.6015966832637788 0.50274868309497844 0.39440879225730902 0.26204438507556921 0.60524165630340587
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 -1 -2 -4 -5 -6 -7 -8
+right_child=2 -3 3 4 5 6 7 -9
+leaf_value=0 0.0080089082860072651 -0.019524603816347991 -0.013097687959781357 0.0066156714291671949 -0.010398058149226305 0.0039192249249395171 -0.0023795531873023476 0
+leaf_weight=51 84 73 63 77 54 57 58 54
+leaf_count=51 84 73 63 77 54 57 58 54
+internal_value=-0.0021639 -0.0110735 0 -0.00147439 0 -0.000984012 0 0
+internal_weight=571 124 447 363 300 223 169 112
+internal_count=571 124 447 363 300 223 169 112
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=102
+num_leaves=9
+num_cat=0
+split_feature=809 579 1056 1119 1058 1106 1070 1096
+split_gain=2.28184 2.22917 1.63033 3.00199 1.14667 0.666088 0.297263 0.193077
+threshold=1.0000000180025095e-35 1.0000000180025095e-35 0.2501619309186936 0.51347708702087413 0.30622820556163793 0.39631608128547674 0.30360484123229986 0.32214614748954779
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 6 5 -3 -4 -1 -5
+right_child=-2 4 3 7 -6 -7 -8 -9
+leaf_value=-0.0016674905631279347 0.012306966400657114 0.010169519601461204 0 -0.0029442683209682428 0 -0.020264485553998502 0.0034869441513829835 0.0014753944547702634
+leaf_weight=61 54 71 51 72 60 68 83 65
+leaf_count=61 54 71 51 72 60 68 83 65
+internal_value=0 -0.00127968 -0.00415748 -0.00722925 0.00461968 -0.0145762 0 0
+internal_weight=585 531 400 256 131 119 144 137
+internal_count=585 531 400 256 131 119 144 137
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=103
+num_leaves=9
+num_cat=0
+split_feature=1167 1098 1049 1049 1119 1028 1071 1050
+split_gain=1.51224 1.52439 1.22799 2.55258 1.41774 0.935975 0.884955 0.109736
+threshold=0.90148165822029125 0.47319149994057225 0.17512043565511706 0.32874509692192083 0.44525998830795294 0.5290684998035432 0.37731191515922552 0.81761455535888683
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 4 -4 -5 7 -3
+right_child=-2 6 3 5 -6 -7 -8 -9
+leaf_value=0 -0.0091983388227428204 0.002548496701771243 0.020143373236919174 -0.0028747403694452463 0.00028099937899267669 0.0075428778011138869 -0.0077732682587689358 0
+leaf_weight=54 51 67 69 98 74 51 64 62
+leaf_count=54 51 67 69 98 74 51 64 62
+internal_value=0.000187202 0.00177716 0.00462139 0.00647951 0.0125106 0 -0.00136175 0
+internal_weight=590 539 346 292 143 149 193 129
+internal_count=590 539 346 292 143 149 193 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=104
+num_leaves=7
+num_cat=0
+split_feature=843 1120 1071 1065 1120 1133
+split_gain=1.71723 1.39 1.19856 1.83615 1.28563 1.20697
+threshold=1.0000000180025095e-35 0.69953477382659923 0.28389567136764532 0.4744959175586701 0.31760494410991674 0.25978132337331777
+decision_type=2 2 2 2 2 2
+left_child=1 2 3 -1 -4 -6
+right_child=-2 -3 4 -5 5 -7
+leaf_value=-0.0098479787380309231 0.0080173783676896482 -0.0083292755333658625 0.010165578747932483 0 0.0072384649706664483 -0.0048056734978910954
+leaf_weight=101 87 97 71 59 53 87
+leaf_count=101 87 97 71 59 53 87
+internal_value=0 -0.00161293 0 -0.00396388 0.00325752 0
+internal_weight=555 468 371 160 211 140
+internal_count=555 468 371 160 211 140
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=105
+num_leaves=9
+num_cat=0
+split_feature=1071 1030 1101 1042 1071 1046 1046 1114
+split_gain=1.18381 3.0533 1.19705 1.55722 0.802867 0.376953 0.798466 0.0034089
+threshold=0.34549893438816076 0.45499812066555029 0.29606457054615026 0.33262562751770025 0.26222294569015508 0.67276424169540416 0.61450815200805675 0.69927808642387401
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 7 -4 -5 6 -3 -1
+right_child=1 5 3 4 -6 -7 -8 -9
+leaf_value=-0.00051483125476019405 -0.011891739521359192 0 0.012983556288681568 0.0063889363060199095 -0.0040005486323586746 0 0.0097373946527534918 0
+leaf_weight=51 89 70 89 58 51 66 52 54
+leaf_count=51 89 70 89 58 51 66 52 54
+internal_value=0.000480518 -0.00164264 0.00366998 0.00667727 0 0.00119728 0.00380285 0
+internal_weight=580 277 303 198 109 188 122 105
+internal_count=580 277 303 198 109 188 122 105
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=106
+num_leaves=8
+num_cat=0
+split_feature=1101 1058 1027 1058 1050 1052 1136
+split_gain=2.52706 3.83173 2.51398 1.90653 2.069 0.778991 0.468641
+threshold=0.43073548376560217 0.34798087179660803 0.3096247017383576 0.51495069265365612 0.58862280845642101 0.70892456173896801 0.79813882708549511
+decision_type=2 2 2 2 2 2 2
+left_child=1 5 -2 4 -4 -1 -7
+right_child=2 -3 3 -5 -6 6 -8
+leaf_value=-0.0068739690624920495 0.0014283188595016188 0.017156356916881027 0 0 -0.017111988442883933 0.0059357052055386715 0
+leaf_weight=54 94 66 56 62 107 68 59
+leaf_count=54 94 66 56 62 107 68 59
+internal_value=0 0.00413933 -0.00426006 -0.00831783 -0.0119116 0 0.00205716
+internal_weight=566 247 319 225 163 181 127
+internal_count=566 247 319 225 163 181 127
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=107
+num_leaves=9
+num_cat=0
+split_feature=1105 1047 1111 1111 1046 1045 1133 1045
+split_gain=1.69925 2.36042 1.8448 0.931244 0.672176 1.56862 1.51023 1.07344
+threshold=0.32531875371932989 0.31652276217937475 0.24618425965309146 0.67857515811920177 0.65883815288543712 0.5200096368789674 0.59704279899597179 0.51774060726165783
+decision_type=2 2 2 2 2 2 2 2
+left_child=4 -2 -3 -4 6 -6 -1 -8
+right_child=1 2 3 -5 5 -7 7 -9
+leaf_value=0.010264420602259964 0 -0.022210657991467864 0 -0.0093949508228970795 0 -0.012708481926667755 -0.0063898282669792262 0.0032142636197747534
+leaf_weight=63 60 57 69 51 51 51 83 84
+leaf_count=63 60 57 69 51 51 51 83 84
+internal_value=-0.00311306 -0.00719024 -0.0110503 -0.00259617 0 -0.00444648 0.00167966 0
+internal_weight=569 237 177 120 332 102 230 167
+internal_count=569 237 177 120 332 102 230 167
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=108
+num_leaves=9
+num_cat=0
+split_feature=1071 1137 356 1065 1026 1026 1067 1043
+split_gain=3.74623 2.00119 3.58752 1.56541 1.43975 1.71489 0.309001 0.114845
+threshold=0.53936132788658153 0.021635463461279873 5.5000000000000009 0.37655188143253332 0.22933041304349902 0.37171114981174475 0.40137764811515814 0.55791810154914867
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 4 -3 7 6 -6 -1
+right_child=-2 3 -4 -5 5 -7 -8 -9
+leaf_value=0 0.010067848182913262 -0.0024311406667536263 -0.019191709266949436 0.0094467708576591643 0 0 -0.014172360555482906 0.0039867884994585889
+leaf_weight=51 82 73 78 65 53 65 71 52
+leaf_count=51 82 73 78 65 53 65 71 52
+internal_value=-0.00126543 -0.00383955 -0.00645156 0.000422416 -0.00175264 -0.00574377 -0.0102531 0.00189818
+internal_weight=590 508 370 138 292 189 124 103
+internal_count=590 508 370 138 292 189 124 103
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=109
+num_leaves=9
+num_cat=0
+split_feature=1036 1065 1068 1074 1103 1043 1133 1114
+split_gain=1.66875 2.36112 3.68479 2.15799 1.15053 1.00388 0.423598 1.4249
+threshold=0.42398141324520117 0.27491040527820593 0.059362925589084632 0.40258422493934637 0.48308379948139196 0.69350776076316845 0.34375366568565374 0.34950417280197155
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 -1 -3 -4 6 -6 -2 -8
+right_child=4 2 3 -5 5 -7 7 -9
+leaf_value=0.001273430667053699 0.0019067173526505553 0 -0.0262723717896329 -0.00026290093327165738 0.012481329402368371 0 -0.0096155468281702832 0
+leaf_weight=62 58 57 55 60 62 95 77 52
+leaf_count=62 58 57 55 60 62 95 77 52
+internal_value=-0.000243002 -0.00486409 -0.00927579 -0.0159921 0.00180074 0.00601376 0 -0.00337448
+internal_weight=578 234 172 115 344 157 187 129
+internal_count=578 234 172 115 344 157 187 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=110
+num_leaves=8
+num_cat=0
+split_feature=1070 1070 1032 1031 1070 1069 1031
+split_gain=1.67386 3.10938 0.954788 2.79033 0.863747 0.70502 0.261481
+threshold=0.70220071077346813 0.60325762629508983 0.46518518030643469 0.26212413609027868 0.28125794231891638 0.72987672686576854 0.43026027083396917
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 5 -5 -1 -4
+right_child=-2 -3 6 4 -6 -7 -8
+leaf_value=-0.0073043099729919667 0.0092712616497687556 -0.013746556837257257 0 0 0.013242417504878387 0 -0.003959581862728565
+leaf_weight=53 79 63 51 51 104 94 94
+leaf_count=53 79 63 51 51 104 94 94
+internal_value=0.000517408 -9.68833e-05 0.000980698 0.00353758 0.00977573 -0.000466748 -0.00173575
+internal_weight=589 510 447 302 155 147 145
+internal_count=589 510 447 302 155 147 145
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=111
+num_leaves=8
+num_cat=0
+split_feature=1059 1046 849 1103 1136 1028 1024
+split_gain=2.57122 1.90404 2.13682 2.55002 1.16438 0.506215 0.500559
+threshold=0.17530840635299685 0.67591142654418956 4.5000000000000009 0.46860410273075109 0.82059413194656383 0.32775612175464636 0.3779845535755158
+decision_type=2 2 2 2 2 2 2
+left_child=-1 2 5 6 -3 -2 -4
+right_child=1 4 3 -5 -6 -7 -8
+leaf_value=-0.0094092120546590864 0.0021160464992608973 -0.008590295153007136 0.0054829788710645802 0.016139041537846285 0 -0.005172148334055585 -0.001015995516043693
+leaf_weight=89 54 74 64 106 61 66 59
+leaf_count=89 54 74 64 106 61 66 59
+internal_value=0 0.00218787 0.00508498 0.00874127 -0.00249948 0 0
+internal_weight=573 484 349 229 135 120 123
+internal_count=573 484 349 229 135 120 123
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=112
+num_leaves=9
+num_cat=0
+split_feature=1066 1029 1110 1120 1120 1026 1042 1069
+split_gain=1.99758 0.893622 1.31552 0.996931 0.938566 0.625281 0.320984 0.0480304
+threshold=0.21817354112863543 0.20531178265810016 0.52244010567665111 0.52595081925392162 0.55570447444915783 0.38901786506176 0.51148110628128063 0.76622802019119274
+decision_type=2 2 2 2 2 2 2 2
+left_child=5 -2 3 6 7 -1 -3 -4
+right_child=1 2 4 -5 -6 -7 -8 -9
+leaf_value=0.015247032680036642 0.0057594859444377805 0 -0.0018121261548377432 0.0087942257697350718 -0.010043745674567991 0 -0.0046845979731876273 0
+leaf_weight=51 83 71 58 53 95 53 58 51
+leaf_count=51 83 71 58 53 95 53 58 51
+internal_value=0.00159379 0 -0.001431 0.000894789 -0.00536031 0.00949542 0 0
+internal_weight=573 469 386 182 204 104 129 109
+internal_count=573 469 386 182 204 104 129 109
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=113
+num_leaves=9
+num_cat=0
+split_feature=1185 1070 1168 64 1108 1114 1119 1033
+split_gain=1.55746 1.85586 1.99535 1.47709 1.36927 1.55646 0.49436 0.260253
+threshold=0.58272303640842449 0.25602149963378912 0.49976456179654188 1.5000000000000002 0.41424648463726049 0.71498209238052379 0.44525998830795294 0.30632908642292028
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 7 4 -4 -3 -6 -2 -1
+right_child=6 2 3 -5 5 -7 -8 -9
+leaf_value=0 0.012990494247290941 0.0074291937063320178 -0.01390157831427874 0 -0.0083235082847954098 0.0010848046160208441 0 0.0095408212398303011
+leaf_weight=54 51 82 85 62 101 67 51 63
+leaf_count=54 51 82 85 62 101 67 51 63
+internal_value=0.000873672 0 -0.00258689 -0.00847942 0 -0.00231972 0.00807217 0.00633996
+internal_weight=616 514 397 147 250 168 102 117
+internal_count=616 514 397 147 250 168 102 117
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=114
+num_leaves=8
+num_cat=0
+split_feature=1044 1110 1032 1035 1102 1085 33
+split_gain=1.38641 2.1903 2.55693 0.976607 0.496539 0.895128 0.298143
+threshold=0.75838297605514537 0.54234799742698681 0.30980886518955236 0.48960070312023168 0.72795644402503978 0.2749833688139916 1.0000000180025095e-35
+decision_type=2 2 2 2 2 2 2
+left_child=3 2 -2 4 5 -1 -3
+right_child=1 6 -4 -5 -6 -7 -8
+leaf_value=-0.0082602141261225743 0 0.0043721460553306666 -0.017471013458636071 0.0072391788351506064 0.0018530150048804426 0 -0.0013204601347389631
+leaf_weight=76 53 53 81 79 97 56 97
+leaf_count=76 53 53 81 79 97 56 97
+internal_value=-0.00106271 -0.00455761 -0.0104328 0.000931657 0 -0.00352049 0
+internal_weight=592 284 134 308 229 132 150
+internal_count=592 284 134 308 229 132 150
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=115
+num_leaves=7
+num_cat=0
+split_feature=136 1069 1072 1037 1059 1053
+split_gain=5.32028 1.7898 0.898224 1.52506 0.970015 0.716455
+threshold=1.0000000180025095e-35 0.82503777742385875 0.33534331619739538 0.4422768652439118 0.24563638865947726 0.59660261869430553
+decision_type=2 2 2 2 2 2
+left_child=1 2 4 -4 -1 -3
+right_child=-2 5 3 -5 -6 -7
+leaf_value=0.00070031058992290924 -0.013630374464420831 0.015399333673395563 0.012836952390831777 0 -0.0064298552648128582 0
+leaf_weight=90 73 76 58 104 96 53
+leaf_count=90 73 76 58 104 96 53
+internal_value=0.00109868 0.00414598 0.000574302 0.00465495 -0.00094601 0.0108484
+internal_weight=550 477 348 162 186 129
+internal_count=550 477 348 162 186 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=116
+num_leaves=9
+num_cat=0
+split_feature=1106 1071 1100 1060 1108 1108 1059 1053
+split_gain=2.56938 2.24657 1.03495 1.40909 1.20287 0.995409 0.194266 0.479399
+threshold=0.57278093695640575 0.34719040989875799 0.36667820811271673 0.45836098492145544 0.60050562024116527 0.42616029083728796 0.37114985287189489 0.49409461021423345
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 5 -4 -5 -1 7 -7
+right_child=1 -3 3 4 -6 6 -8 -9
+leaf_value=-0.009137922169011832 0 -0.018394240670694433 0 0.013685563744432434 0 0 -0.0021583864652877575 0.0064103447574019416
+leaf_weight=55 51 58 99 74 55 52 53 59
+leaf_count=55 51 58 99 74 55 52 53 59
+internal_value=-0.00101286 -0.0099152 0.000311724 0.00391927 0.00839437 -0.00171672 0 0.00217159
+internal_weight=556 109 447 228 129 219 164 111
+internal_count=556 109 447 228 129 219 164 111
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=117
+num_leaves=7
+num_cat=0
+split_feature=1030 1154 1051 875 1033 1122
+split_gain=1.58173 1.96024 1.45754 2.23926 1.26178 0.0217412
+threshold=0.55814290046691906 0.29971934866625821 0.91715291142463695 1.0000000180025095e-35 0.32536995410919195 0.55025395750999462
+decision_type=2 2 2 2 2 2
+left_child=1 4 3 5 -1 -3
+right_child=-2 2 -4 -5 -6 -7
+leaf_value=0 -0.007468435571905822 0 0 0.01316016976180236 -0.0099399696116110638 0.0011888369856621343
+leaf_weight=53 98 70 101 122 72 61
+leaf_count=53 98 70 101 122 72 61
+internal_value=0 0.00129735 0.00427496 0.00695822 -0.00410882 0
+internal_weight=577 479 354 253 125 131
+internal_count=577 479 354 253 125 131
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=118
+num_leaves=8
+num_cat=0
+split_feature=1059 1202 1119 1143 1093 1101 1133
+split_gain=1.91268 1.51469 2.04807 2.60234 0.565134 0.606296 0.460665
+threshold=0.15124234557151797 0.57812695205211651 0.39085434377193456 0.84901717305183422 0.84106504917144786 0.47727029025554663 0.98828953504562389
+decision_type=2 2 2 2 2 2 2
+left_child=-1 2 3 -2 6 -6 -4
+right_child=1 -3 4 -5 5 -7 -8
+leaf_value=-0.0054337837160752826 0.024024659181784345 -0.00019777977100679574 0 9.1117907614596139e-05 -0.0063758557148180482 0.0003212633128957775 0.0075587673378318615
+leaf_weight=78 55 98 83 81 59 56 76
+leaf_count=78 55 98 83 81 59 56 76
+internal_value=0.00197922 0.00386215 0.00575523 0.012552 0.00100087 0 0.00397758
+internal_weight=586 508 410 136 274 115 159
+internal_count=586 508 410 136 274 115 159
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=119
+num_leaves=6
+num_cat=0
+split_feature=1165 1120 1066 1144 1112
+split_gain=2.23152 1.61169 2.42649 3.35801 1.13845
+threshold=0.82598143815994274 0.65532767772674572 0.91344964504241954 0.58253280073404323 0.2012579292058945
+decision_type=2 2 2 2 2
+left_child=1 2 3 4 -1
+right_child=-2 -3 -4 -5 -6
+leaf_value=0 -0.0080985310868040769 -0.0028417330361697295 -0.0031961631838214699 0 0.013795087074600282
+leaf_weight=52 98 100 62 80 183
+leaf_count=52 98 100 62 80 183
+internal_value=0 0.00225323 0.00460813 0.00734516 0.0113571
+internal_weight=575 477 377 315 235
+internal_count=575 477 377 315 235
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=120
+num_leaves=8
+num_cat=0
+split_feature=1069 1056 1067 1025 1111 1097 1047
+split_gain=1.69401 1.12798 1.412 1.74224 0.981926 0.529214 0.141751
+threshold=0.81388995051383983 0.44574300944805151 0.60172557830810558 0.34075230360031133 0.20807676017284396 0.65645483136177074 0.59363973140716564
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 3 6 -2 -3 -1
+right_child=4 5 -4 -5 -6 -7 -8
+leaf_value=-0.0029960922045853319 0 0.0064139776072467507 0 -0.016702149874373993 0.0081002063192812321 0 0
+leaf_weight=63 53 54 70 66 138 52 67
+leaf_count=63 53 54 70 66 138 52 67
+internal_value=0 -0.00204584 -0.00471246 -0.00766204 0.00519806 0.00107708 -0.000162197
+internal_weight=563 372 266 196 191 106 130
+internal_count=563 372 266 196 191 106 130
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=121
+num_leaves=8
+num_cat=0
+split_feature=1049 1069 1029 1066 1119 1069 1119
+split_gain=1.97403 1.65971 1.92447 1.62286 1.4907 1.42708 0.523389
+threshold=0.23478006571531299 0.17567600309848788 0.50276198983192455 0.24375906586647036 0.39085434377193456 0.82503777742385875 0.52232444286346447
+decision_type=2 2 2 2 2 2 2
+left_child=4 -2 3 -3 -1 6 -5
+right_child=1 2 -4 5 -6 -7 -8
+leaf_value=0.0091970958808110462 0.00094026037698443493 0 0 -0.02212836146567386 0 0 -0.0026785428205001716
+leaf_weight=92 72 56 83 71 76 62 65
+leaf_count=92 72 56 83 71 76 62 65
+internal_value=-0.00128713 -0.0041114 -0.00631322 -0.00910641 0.00333685 -0.0117849 -0.0156143
+internal_weight=577 409 337 254 168 198 136
+internal_count=577 409 337 254 168 198 136
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=122
+num_leaves=10
+num_cat=0
+split_feature=1149 1045 1032 1052 121 1044 1090 1223 1223
+split_gain=2.01506 1.57839 3.24264 1.3639 0.738543 1.45334 0.606906 2.02074 0.922734
+threshold=0.28468294069170957 0.83905890583992015 0.37293764948844915 0.44252949953079229 1.0000000180025095e-35 0.63069680333137523 0.3901487141847611 0.83337110280990612 0.80061784386634838
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=3 2 -2 -1 5 -5 8 -8 -4
+right_child=1 -3 6 4 -6 -7 7 -9 -10
+leaf_value=0 -0.013771292047142308 0.0062362952111598658 -0.0096401511910906637 0 0 0.014975400495061748 0.012581362015108309 0 0
+leaf_weight=52 95 51 51 58 52 96 59 51 51
+leaf_count=52 95 51 51 58 52 96 59 51 51
+internal_value=0.000720999 -0.00156986 -0.00409894 0.00536602 0.00789418 0.0101182 0 0.0034721 -0.00325487
+internal_weight=616 358 307 258 206 154 212 110 102
+internal_count=616 358 307 258 206 154 212 110 102
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=123
+num_leaves=9
+num_cat=0
+split_feature=1165 1120 1223 1167 1125 1042 1120 1098
+split_gain=1.46441 1.43486 1.22387 1.10521 2.28317 0.349817 0.194555 0.154132
+threshold=0.82598143815994274 0.48932394385337835 0.84197402000427257 0.48981969058513647 0.97118699550628673 0.14590279757976535 0.48932394385337835 0.94772145152091991
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 5 4 -3 -1 -2 -7
+right_child=6 3 -4 -5 -6 7 -8 -9
+leaf_value=0.0051648972251938929 -0.0086255929333455324 -0.0030553545228968167 0.010832334572031539 -0.007600520226995369 0.012150823396594596 0 0 -0.0034618135016728051
+leaf_weight=52 58 66 109 74 58 60 53 51
+leaf_count=52 58 66 109 74 58 60 53 51
+internal_value=4.50387e-05 0.00219504 0.00540182 -0.000299684 0.00100667 0 -0.00565037 0
+internal_weight=581 470 272 198 124 163 111 111
+internal_count=581 470 272 198 124 163 111 111
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=124
+num_leaves=8
+num_cat=0
+split_feature=1038 1069 1066 1030 1062 1065 1025
+split_gain=1.74097 2.53202 1.16589 0.887985 0.824928 1.05906 0.686505
+threshold=0.83214652538299572 0.82446539402008068 0.72746276855468761 0.42149266600608831 0.65166026353836071 0.60563549399375927 0.37361343204975134
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 4 -3 5 -1 -4
+right_child=-2 3 6 -5 -6 -7 -8
+leaf_value=-0.01092265017125868 -0.011022009796666342 0.010869097369107581 -5.2859650793240583e-05 0 0 0 0.0072351050452445324
+leaf_weight=119 59 97 82 65 54 59 52
+leaf_count=119 59 97 82 65 54 59 52
+internal_value=-0.000670535 0 -0.00239697 0.00700005 -0.00538448 -0.00749441 0
+internal_weight=587 528 366 162 232 178 134
+internal_count=587 528 366 162 232 178 134
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=125
+num_leaves=9
+num_cat=0
+split_feature=1123 1071 1119 1064 1089 1072 1066 1110
+split_gain=0.703548 1.32536 1.74514 1.0417 0.98571 0.924638 0.909495 0.685816
+threshold=0.25711153447628027 0.36778186261653906 0.43396468460559851 0.2527745813131333 0.4397661834955216 0.33140234649181372 0.48010914027690893 0.71481105685234081
+decision_type=2 2 2 2 2 2 2 2
+left_child=5 2 3 -2 -3 7 -6 -1
+right_child=1 4 -4 -5 6 -7 -8 -9
+leaf_value=-0.012927463799573985 0 -0.0073228014785778955 0 0.013503756629930905 -0.0021109848755992157 0 0.007354114016555272 0
+leaf_weight=52 54 80 93 90 69 51 61 52
+leaf_count=52 54 80 93 90 69 51 61 52
+internal_value=0 0.00104244 0.00475587 0.00923496 -0.00134707 -0.00385565 0 -0.0075771
+internal_weight=602 447 237 144 210 155 130 104
+internal_count=602 447 237 144 210 155 130 104
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=126
+num_leaves=7
+num_cat=0
+split_feature=1042 361 80 1091 1223 1091
+split_gain=1.57528 2.46292 1.73558 1.8884 4.29348 0.819501
+threshold=0.14590279757976535 1.0000000180025095e-35 2.5000000000000004 0.70474335551261913 0.89526277780532848 0.46669138967990881
+decision_type=2 2 2 2 2 2
+left_child=5 2 3 4 -2 -1
+right_child=1 -3 -4 -5 -6 -7
+leaf_value=0.0085777938301551046 -0.020252609110318814 0.0035900321831197168 0 0 0 0
+leaf_weight=69 110 88 57 94 86 64
+leaf_count=69 110 88 57 94 86 64
+internal_value=-0.00108552 -0.00342036 -0.00628842 -0.00842911 -0.0119721 0.0037066
+internal_weight=568 435 347 290 196 133
+internal_count=568 435 347 290 196 133
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=127
+num_leaves=9
+num_cat=0
+split_feature=806 1112 1153 1064 1123 1030 1100 1061
+split_gain=1.53759 1.8295 2.16251 1.30835 1.53416 2.03817 0.294142 0.394137
+threshold=1.0000000180025095e-35 0.62735065817832958 0.61774498224258434 0.40168520808219915 0.23541571944952014 0.39655250310897833 0.36119094491004949 0.29741522669792181
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 3 -3 6 -5 -6 -1 -8
+right_child=-2 2 -4 4 5 -7 7 -9
+leaf_value=-0.0019169467719222602 -0.011784767198053435 0.011655011723380803 0 0 -0.020440221708544423 0 0.0060373472597539963 0
+leaf_weight=98 52 96 59 58 53 56 65 53
+leaf_count=98 52 96 59 58 53 56 65 53
+internal_value=-0.00138069 0 0.00536727 -0.00269895 -0.00691186 -0.0113582 0 0.00261403
+internal_weight=590 538 155 383 167 109 216 118
+internal_count=590 538 155 383 167 109 216 118
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=128
+num_leaves=6
+num_cat=0
+split_feature=1123 1159 1047 428 1165
+split_gain=2.18753 1.11066 0.778647 0.971742 1.13741
+threshold=0.73828378319740307 0.58253280073404323 0.32675130665302282 1.0000000180025095e-35 0.82598143815994274
+decision_type=2 2 2 2 2
+left_child=1 2 -1 4 -4
+right_child=-2 -3 3 -5 -6
+leaf_value=-0.0035765374817863663 0.0096923786328944519 -0.0074294318787327743 0.0082386685973424179 0 0
+leaf_weight=77 97 79 155 87 51
+leaf_count=77 97 79 155 87 51
+internal_value=0.00090565 -0.000150134 0.000381737 0.0027131 0.00540149
+internal_weight=546 449 370 293 206
+internal_count=546 449 370 293 206
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=129
+num_leaves=8
+num_cat=0
+split_feature=1119 1045 1080 1174 1066 1024 1060
+split_gain=2.80714 1.0923 1.44714 1.12486 0.786807 0.649035 0.569413
+threshold=0.14386399090290072 0.41369637846946722 0.23479588702321055 0.45701366662979132 0.55711036920547496 0.3138099759817124 0.41022244095802313
+decision_type=2 2 2 2 2 2 2
+left_child=-1 2 -2 4 -3 -4 -5
+right_child=1 3 5 6 -6 -7 -8
+leaf_value=-0.017048456880342792 0 0 0 0.0098288284284214992 -0.0060925797565036183 -0.012519788991285684 0
+leaf_weight=51 52 98 67 70 89 80 88
+leaf_count=51 52 98 67 70 89 80 88
+internal_value=-0.00253219 -0.000475789 -0.00460903 0.000811831 -0.000990742 -0.00823386 0.00533946
+internal_weight=595 544 199 345 187 147 158
+internal_count=595 544 199 345 187 147 158
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=130
+num_leaves=9
+num_cat=0
+split_feature=356 1069 1101 1100 1101 1101 1046 1028
+split_gain=1.99938 1.4541 1.39953 1.02121 0.441209 1.15992 0.851308 0.166614
+threshold=5.5000000000000009 0.79238647222518932 0.32871100306510931 0.26775884628295904 0.43888324499130255 0.58911842107772838 0.62180680036544811 0.4739286750555039
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 4 -3 -2 6 -6 -1 -5
+right_child=3 2 -4 7 5 -7 -8 -9
+leaf_value=0.0082525418499403407 0 0 0.011316006219367031 -0.012633384896540655 -0.010475906428853602 0 0 0
+leaf_weight=59 52 72 120 54 52 57 54 52
+leaf_count=59 52 72 120 54 52 57 54 52
+internal_value=0.000228588 0.00312777 0.00715034 -0.00497367 0 -0.0031872 0.00238429 -0.00866467
+internal_weight=572 414 192 158 222 109 113 106
+internal_count=572 414 192 158 222 109 113 106
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=131
+num_leaves=8
+num_cat=0
+split_feature=356 1064 1060 1120 1069 1158 1122
+split_gain=2.76134 2.0651 1.59765 0.56733 1.05721 0.554898 0.205928
+threshold=5.5000000000000009 0.65505871176719677 0.46905043721199041 0.28811228275299078 0.77596953511238109 0.58132725954055797 0.41092409193515783
+decision_type=2 2 2 2 2 2 2
+left_child=1 3 -2 4 -1 6 -5
+right_child=2 -3 -4 5 -6 -7 -8
+leaf_value=-0.010219380358508705 -0.013725941816652614 0.011854649751525746 0 0 0 0 0.0056837662305916732
+leaf_weight=55 83 70 69 69 53 54 115
+leaf_count=55 83 70 69 69 53 54 115
+internal_value=0 0.00199054 -0.00782289 0 -0.00379053 0.00171256 0.00396898
+internal_weight=568 416 152 346 108 238 184
+internal_count=568 416 152 346 108 238 184
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=132
+num_leaves=8
+num_cat=0
+split_feature=1120 1041 1120 1046 1060 1033 1136
+split_gain=1.49845 1.82902 1.78917 1.06773 1.14219 0.129954 0.00194691
+threshold=0.70357134938240062 0.21929999440908435 0.28811228275299078 0.64855623245239269 0.44689013063907629 0.33739887177944189 0.82387137413024913
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 4 -3 -4 -5
+right_child=-2 3 5 6 -6 -7 -8
+leaf_value=0.0012601225448866766 -0.0072937979325122942 0 -0.012443389821606456 0 0.011317861027827912 0 -0.00038907202865368654
+leaf_weight=63 101 83 58 59 118 51 51
+leaf_count=63 101 83 58 59 118 51 51
+internal_value=0 0.00108541 -0.00292399 0.00451922 0.00725712 -0.0088128 0
+internal_weight=584 483 172 311 201 109 110
+internal_count=584 483 172 311 201 109 110
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=133
+num_leaves=9
+num_cat=0
+split_feature=1043 1223 1064 1071 1043 1096 1046 1123
+split_gain=1.76765 2.59231 2.31882 1.14707 0.705954 0.767057 0.676187 0.0192204
+threshold=0.44762845337390905 0.64951691031456005 0.63260746002197277 0.24051228910684588 0.595085769891739 0.31578929722309118 0.61217120289802562 0.31259615719318395
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 3 -1 -3 6 -6 -7
+right_child=1 4 -4 -5 5 7 -8 -9
+leaf_value=0 0.011347114199776956 0.0037093606597132373 0 -0.016432799928112442 -0.011486059479159779 -0.00020400741123893402 0 0.0010671799174871079
+leaf_weight=54 86 73 56 74 57 80 52 64
+leaf_count=54 86 73 56 74 57 80 52 64
+internal_value=-0.000202606 0.00138933 -0.00582303 -0.0109809 -7.72656e-05 -0.00266512 -0.00666277 0
+internal_weight=596 412 184 128 326 253 109 144
+internal_count=596 412 184 128 326 253 109 144
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=134
+num_leaves=9
+num_cat=0
+split_feature=1086 1079 1111 197 1102 1123 1102 1030
+split_gain=1.87502 1.04396 1.74434 1.30679 2.15068 0.3803 0.578312 0.262084
+threshold=1.0000000180025095e-35 0.89617428183555614 0.81467592716217052 1.0000000180025095e-35 0.38555541634559637 0.5607622265815736 0.74994155764579784 0.44159984588623052
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 3 4 -1 6 -3 -2
+right_child=7 5 -4 -5 -6 -7 -8 -9
+leaf_value=0 0 0.0078928758276777394 0 0 0.017732023479377673 -0.0020694683150325657 0 -0.0047513028412873339
+leaf_weight=69 68 56 64 52 118 73 51 66
+leaf_count=69 68 56 64 52 118 73 51 66
+internal_value=0.00294453 0.00505344 0.00737367 0.0098931 0.0123613 0 0.00334252 -0.00183391
+internal_weight=617 483 303 239 187 180 107 134
+internal_count=617 483 303 239 187 180 107 134
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=135
+num_leaves=8
+num_cat=0
+split_feature=1148 1035 1073 1041 1103 1103 1041
+split_gain=1.75447 1.64924 1.56129 1.24955 1.3992 0.455036 0.29897
+threshold=0.3514323309063912 0.21593964099884036 0.2486965321004391 0.52786248922348034 0.49863825738430029 0.50120723247528087 0.30331839621067053
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 -3 5 -5 6 -2
+right_child=3 2 -4 4 -6 -7 -8
+leaf_value=0 0 0 0.012178361583989506 -0.012913271535213391 0 -0.0030500806219656744 0.0056875259212225493
+leaf_weight=54 54 60 117 77 68 78 70
+leaf_count=54 54 60 117 77 68 78 70
+internal_value=0 0.00447268 0.00794092 -0.00259485 -0.00709133 0 0.00294961
+internal_weight=578 231 177 347 145 202 124
+internal_count=578 231 177 347 145 202 124
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=136
+num_leaves=8
+num_cat=0
+split_feature=1042 1066 1133 1102 1044 875 1068
+split_gain=2.6952 1.78995 2.42204 1.73072 1.15576 1.66197 0.0987278
+threshold=0.1370743662118912 0.55711036920547496 0.99952355027198803 0.71640431880950939 0.77995264530181896 1.0000000180025095e-35 0.67593815922737133
+decision_type=2 2 2 2 2 2 2
+left_child=-1 4 3 -3 5 -2 -4
+right_child=1 2 6 -5 -6 -7 -8
+leaf_value=0.010896147761846879 0 -0.016854507904832453 0.002743854208185651 0 -0.00066555062254150922 0.012274409119493637 0
+leaf_weight=89 83 80 52 59 90 81 54
+leaf_count=89 83 80 52 59 90 81 54
+internal_value=0.000429915 -0.000678769 -0.00505415 -0.0106828 0.00205225 0.00585035 0
+internal_weight=588 499 245 139 254 164 106
+internal_count=588 499 245 139 254 164 106
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=137
+num_leaves=9
+num_cat=0
+split_feature=1092 1096 1121 1101 1067 1091 1049 1091
+split_gain=1.53039 1.51471 1.47088 1.79996 1.49753 0.914766 0.635708 0.148328
+threshold=0.98097908496856701 0.32525452971458441 0.94337308406829845 0.52265632152557384 0.80007448792457592 0.7104662060737611 0.26566588878631597 0.4843887090682984
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 7 4 -4 5 6 -1 -2
+right_child=1 -3 3 -5 -6 -7 -8 -9
+leaf_value=0 -0.011702137806383399 0.00064882104922835322 -0.0082959352347482165 0.0049047855579604435 0 0 0.016254866234627918 0
+leaf_weight=67 56 81 74 85 56 61 90 57
+leaf_count=67 56 81 74 85 56 61 90 57
+internal_value=0.00119778 -0.00239 0.00367891 0 0.00653271 0.00899334 0.0116366 -0.00791587
+internal_weight=627 194 433 159 274 218 157 113
+internal_count=627 194 433 159 274 218 157 113
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=138
+num_leaves=8
+num_cat=0
+split_feature=1100 1103 1096 1045 579 1066 1032
+split_gain=1.81729 1.68139 1.52915 0.961795 0.618352 1.17232 0.695248
+threshold=0.55124500393867504 0.494463860988617 0.35056023299694067 0.56970989704132091 1.0000000180025095e-35 0.5463508963584901 0.37630824744701391
+decision_type=2 2 2 2 2 2 2
+left_child=2 -2 4 -4 5 -1 -7
+right_child=1 -3 3 -5 -6 6 -8
+leaf_value=5.6186723263359374e-05 -0.011042127972098106 0 0 0.012456166677483279 0.0053884888343389238 -0.011420665537949407 0
+leaf_weight=84 93 52 86 80 52 64 57
+leaf_count=84 93 52 86 80 52 64 57
+internal_value=0 -0.00567624 0.00244793 0.00719718 0 -0.00214385 -0.00679743
+internal_weight=568 145 423 166 257 205 121
+internal_count=568 145 423 166 257 205 121
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=139
+num_leaves=10
+num_cat=0
+split_feature=1052 1102 1102 1133 1093 1059 456 1174 1223
+split_gain=1.51641 1.6062 1.11318 1.02145 0.683058 0.572512 0.542229 0.486254 0.360996
+threshold=0.48465563356876379 0.5772044062614442 0.76255017518997203 0.99990698695182811 0.84106504917144786 0.48894983530044561 1.0000000180025095e-35 0.45701366662979132 0.80061784386634838
+decision_type=2 2 2 2 2 2 2 2 2
+left_child=5 3 6 8 7 -1 -3 -4 -2
+right_child=1 2 4 -5 -6 -7 -8 -9 -10
+leaf_value=-0.011201225317792577 0 0 0 0 -0.0052696037974643692 0 -0.012752421822897816 0.0073264411756929848 0.011372816706498517
+leaf_weight=73 59 57 52 55 51 51 52 60 77
+leaf_count=73 59 57 52 55 51 51 52 60 77
+internal_value=-0.00122134 0 -0.00263756 0.00484164 0 -0.00745361 -0.00760646 0.003397 0.00791866
+internal_weight=587 463 272 191 163 124 109 112 136
+internal_count=587 463 272 191 163 124 109 112 136
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=140
+num_leaves=9
+num_cat=0
+split_feature=1223 1074 1037 356 1103 1044 1120 1133
+split_gain=0.973897 1.98969 1.82171 1.04101 2.36796 0.235832 0.0882575 0.150727
+threshold=0.82712754607200634 0.40258422493934637 0.51638817787170421 3.5000000000000004 0.53578874468803417 0.78229263424873363 0.53062355518341076 0.99886816740036022
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 2 -1 5 -5 -2 7 -3
+right_child=3 6 -4 4 -6 -7 -8 -9
+leaf_value=-0.014147036071078979 -0.0043974985159479741 -0.0033264729762021543 0 0.012504270737802839 0 0 0.0021053739776711548 0
+leaf_weight=101 77 56 53 83 56 53 74 51
+leaf_count=101 77 56 53 83 56 53 74 51
+internal_value=-0.00143915 -0.00390174 -0.0091843 0.000221367 0.00508032 -0.00206407 0 -0.000453138
+internal_weight=604 335 154 269 139 130 181 107
+internal_count=604 335 154 269 139 130 181 107
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=141
+num_leaves=9
+num_cat=0
+split_feature=1052 1120 1060 1119 1049 1071 1091 1110
+split_gain=1.08987 1.69032 1.43026 1.74227 1.51785 1.79485 0.343987 0.00468019
+threshold=0.53464326262474071 0.48685188591480261 0.46352115273475653 0.47979727387428289 0.33251546323299414 0.28180538117885595 0.4685190618038178 0.62458017468452465
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 -1 4 -4 5 6 -2 -5
+right_child=2 -3 3 7 -6 -7 -8 -9
+leaf_value=0 -0.0049435989620366903 -0.01222573373235839 0.015041873573486669 0.00051490777060555983 -0.0079211891490245153 0.012085574017977973 0.00051847317992646054 0
+leaf_weight=81 55 57 67 70 79 56 74 59
+leaf_count=81 55 57 67 70 79 56 74 59
+internal_value=0.00035138 -0.00362855 0.00236776 0.0064881 0 0.00239611 0 0
+internal_weight=598 138 460 196 264 185 129 129
+internal_count=598 138 460 196 264 185 129 129
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=142
+num_leaves=8
+num_cat=0
+split_feature=1027 1036 1050 1050 1066 1136 1070
+split_gain=1.0656 1.21491 0.610483 0.609721 1.35498 0.843871 0.184795
+threshold=0.3661354929208756 0.59760901331901561 0.69963979721069347 0.91408503055572521 0.388916626572609 0.79320800304412853 0.49591957032680517
+decision_type=2 2 2 2 2 2 2
+left_child=3 2 -2 4 -1 -6 -3
+right_child=1 6 -4 -5 5 -7 -8
+leaf_value=0.012576072872877916 -0.011121710888868529 0 0 0 -0.0019762679862508361 0.0060824629337904107 0.0032827460541769871
+leaf_weight=67 70 77 67 76 99 80 68
+leaf_count=67 70 77 67 76 99 80 68
+internal_value=0 -0.00224397 -0.00674769 0.00295187 0.00460808 0 0
+internal_weight=604 282 137 322 246 179 145
+internal_count=604 282 137 322 246 179 145
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=143
+num_leaves=9
+num_cat=0
+split_feature=806 1090 1059 1061 1119 1071 1030 1034
+split_gain=2.92038 1.30519 1.92101 1.27005 2.90284 2.04744 0.556511 0.353746
+threshold=1.0000000180025095e-35 0.55995666980743419 0.42598973214626318 0.33530554175376898 0.51659297943115245 0.28180538117885595 0.35378552973270422 0.30420124530792242
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 3 6 5 -5 7 -3 -1
+right_child=-2 2 -4 4 -6 -7 -8 -9
+leaf_value=0.0029867645255428734 -0.011517018581954997 0 0 -0.012441638810526165 0.0021614727853859019 0.013989369408396313 0.016448034125980716 -0.0031753268268136505
+leaf_weight=77 52 51 84 84 67 58 77 71
+leaf_count=77 52 51 84 84 67 58 77 71
+internal_value=0.00135963 0.00320132 0.0072056 0 -0.003457 0.00396094 0.0120626 0
+internal_weight=621 569 212 357 151 206 128 148
+internal_count=621 569 212 357 151 206 128 148
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=144
+num_leaves=9
+num_cat=0
+split_feature=1149 1041 1106 1127 1041 1103 1115 1051
+split_gain=1.68796 1.89509 1.06754 0.668943 0.619301 0.516803 0.0929343 0.00069949
+threshold=0.28468294069170957 0.20988865196704867 0.6976609230041505 0.20577782392501834 0.42400491237640386 0.46380674839019781 0.60297635197639476 0.72237077355384838
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 7 3 -2 -5 -3 -6 -1
+right_child=2 5 -4 4 6 -7 -8 -9
+leaf_value=-0.00023321061284495081 -0.0035457722459686699 0 -0.0080215515599994808 0.0075479113762012655 0.0020064374615976553 0.015351459179076998 -0.0010500595844567589 0
+leaf_weight=51 71 52 67 74 71 73 75 52
+leaf_count=51 71 52 67 74 71 73 75 52
+internal_value=0.00132176 0.00578856 -0.000466356 0 0.0028285 0.0110108 0 0
+internal_weight=586 228 358 291 220 125 146 103
+internal_count=586 228 358 291 220 125 146 103
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=145
+num_leaves=7
+num_cat=0
+split_feature=1099 1120 1063 1112 1112 1063
+split_gain=1.34308 1.21987 1.93577 1.91228 0.747025 0.821492
+threshold=0.99996954202651989 0.69953477382659923 0.14423450827598575 0.62016800045967113 0.46659110486507421 0.57468026876449596
+decision_type=2 2 2 2 2 2
+left_child=1 2 -1 4 5 -4
+right_child=-2 -3 3 -5 -6 -7
+leaf_value=0 -0.001451328984667193 0 0.007990282172663286 0.015409611456944493 0 0
+leaf_weight=62 97 79 120 121 53 58
+leaf_count=62 97 79 120 121 53 58
+internal_value=0.00289792 0.004521 0.00600205 0.00801113 0.00249791 0.00497394
+internal_weight=590 493 414 352 231 178
+internal_count=590 493 414 352 231 178
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=146
+num_leaves=9
+num_cat=0
+split_feature=1116 1054 1060 1123 1122 1101 1068 1091
+split_gain=1.27495 1.31714 0.905195 1.31167 0.754413 0.546939 0.32441 0.249846
+threshold=0.98467722535133373 0.56045553088188182 0.42819270491600042 0.28323951363563543 0.49407777190208441 0.43403501808643347 0.70165324211120617 0.46489253640174871
+decision_type=2 2 2 2 2 2 2 2
+left_child=2 -2 3 -1 -4 -5 -6 -3
+right_child=1 7 4 5 6 -7 -8 -9
+leaf_value=0 -0.012792137031196497 -0.0042687072067373105 -0.0061046742827118236 0.012521298367811498 0 0 0.0047928888584986926 0.00095747851744176088
+leaf_weight=54 63 51 84 70 89 57 56 67
+leaf_count=54 63 51 84 70 89 57 56 67
+internal_value=-0.000558463 -0.00530109 0.000612594 0.00446266 -0.000778567 0.00832705 0 0
+internal_weight=591 181 410 181 229 127 145 118
+internal_count=591 181 410 181 229 127 145 118
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=147
+num_leaves=9
+num_cat=0
+split_feature=1041 378 1027 1042 1096 1038 1041 1042
+split_gain=1.53679 1.02633 0.964013 0.830803 0.752995 0.850206 0.578598 0.265797
+threshold=0.58539879322052013 1.0000000180025095e-35 0.37527501583099371 0.36285808682441717 0.31578929722309118 0.57708823680877697 0.24102689325809482 0.47190468013286596
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 3 -2 -1 6 7 -3 -6
+right_child=2 4 -4 -5 5 -7 -8 -9
+leaf_value=0 0 0 -0.011458512706428817 0.012019545809869943 0.0087874060063134907 0 -0.0091681412463821554 0
+leaf_weight=52 57 85 70 56 68 53 53 52
+leaf_count=52 57 85 70 56 68 53 53 52
+internal_value=0 0.00131635 -0.00650148 0.00666387 0 0.00218432 -0.00395686 0.00591393
+internal_weight=546 419 127 108 311 173 138 120
+internal_count=546 419 127 108 311 173 138 120
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=148
+num_leaves=9
+num_cat=0
+split_feature=1048 1063 1063 1035 1027 1090 1054 1065
+split_gain=1.22138 2.1252 1.01466 1.06527 2.31838 0.328428 0.19091 0.48116
+threshold=0.34274250268936163 0.19593033939599994 0.25206552445888525 0.27801685035228735 0.39132344722747808 0.34809300303459173 0.44892401993274694 0.34638172388076788
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 6 5 -4 -5 -2 -1 -8
+right_child=2 -3 3 4 -6 -7 7 -9
+leaf_value=0.0031037713173219482 -0.0052310529768045434 -0.011855614468132238 0 0.017588887851432238 0 0 0 -0.0059654637731192169
+leaf_weight=55 51 91 62 58 68 78 57 60
+leaf_count=55 51 91 62 58 68 78 57 60
+internal_value=-0.000445584 -0.00407308 0.00137064 0.00490659 0.00833351 -0.000850074 0 -0.00139354
+internal_weight=580 263 317 188 126 129 172 117
+internal_count=580 263 317 188 126 129 172 117
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=149
+num_leaves=8
+num_cat=0
+split_feature=456 1052 1096 1159 1098 1034 1063
+split_gain=1.13042 2.28458 1.91257 1.84069 0.821339 0.634635 0.326914
+threshold=1.0000000180025095e-35 0.48465563356876379 0.3098356574773789 0.58253280073404323 0.94772145152091991 0.49695464968681341 0.21174449473619464
+decision_type=2 2 2 2 2 2 2
+left_child=1 -1 -2 4 -3 -4 -7
+right_child=2 3 5 -5 -6 6 -8
+leaf_value=-0.0027223009579855771 -0.011108761579297828 0.013700285996195806 -0.0016433150916311918 0 0 0.0083200252909996133 0
+leaf_weight=83 66 124 79 70 64 52 52
+leaf_count=83 66 124 79 70 64 52 52
+internal_value=0.000771716 0.00354016 -0.00150036 0.00702109 0.0103188 0 0.0047061
+internal_weight=590 341 249 258 188 183 104
+internal_count=590 341 249 258 188 183 104
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=150
+num_leaves=9
+num_cat=0
+split_feature=656 1103 1054 1122 1073 1060 1060 1042
+split_gain=1.08575 1.48383 1.4319 1.34806 1.11355 0.764315 0.480453 0.296729
+threshold=1.0000000180025095e-35 0.41366949677467352 0.76188173890113842 0.45515000820159918 0.57167769968509685 0.49096569418907171 0.40667633712291723 0.33549897372722631
+decision_type=2 2 2 2 2 2 2 2
+left_child=1 4 6 -3 7 -5 -2 -1
+right_child=2 3 -4 5 -6 -7 -8 -9
+leaf_value=0 0 0 0 -0.01383888864027364 0.0081453139532779058 0 0.013107143086801984 -0.0047568685431539845
+leaf_weight=51 52 102 51 76 73 53 65 52
+leaf_count=51 52 102 51 76 73 53 65 52
+internal_value=0 -0.00133191 0.00461856 -0.00517183 0.0015586 -0.00945183 0.00889725 0
+internal_weight=575 407 168 231 176 129 117 103
+internal_count=575 407 168 231 176 129 117 103
+is_linear=0
+shrinkage=0.0629736
+
+
+Tree=151
+num_leaves=8
+num_cat=0
+split_feature=136 1127 1065 1063 1045 1115 1073
+split_gain=2.22127 1.9157 1.8462 0.691748 1.14591 0.554393 0.300239
+threshold=1.0000000180025095e-35 0.21267490833997729 0.065321393311023726 0.54890844225883495 0.76923123002052318 0.3181509673595429 0.2486965321004391
+decision_type=2 2 2 2 2 2 2
+left_child=1 2 -1 4 5 -3 -4
+right_child=-2 3 6 -5 -6 -7 -8
+leaf_value=0 -0.0083399083390004319 0.0015966439064130254 0 -0.0050051292360817814 0.0098341694640899611 -0.0051750081456550905 0.015896257149502064
+leaf_weight=53 86 106 51 94 51 72 75
+leaf_count=53 86 106 51 94 51 72 75
+internal_value=0.000168763 0.00238005 0.00763719 0 0.0013022 0 0.0118729
+internal_weight=588 502 179 323 229 178 126
+internal_count=588 502 179 323 229 178 126
+is_linear=0
+shrinkage=0.0629736
+
+
+end of trees
+
+feature_importances:
+Column_1070=28
+Column_1043=26
+Column_1120=24
+Column_1036=22
+Column_1119=22
+Column_1051=20
+Column_1052=20
+Column_1069=20
+Column_1065=19
+Column_1103=19
+Column_1042=17
+Column_1127=17
+Column_1223=17
+Column_1025=16
+Column_1037=16
+Column_1102=16
+Column_1111=16
+Column_1041=15
+Column_1046=15
+Column_1053=15
+Column_1056=15
+Column_1071=15
+Column_1106=15
+Column_1133=15
+Column_1136=15
+Column_1044=14
+Column_1059=14
+Column_1063=14
+Column_1066=14
+Column_579=13
+Column_1035=13
+Column_1054=13
+Column_1067=13
+Column_1045=12
+Column_1101=12
+Column_1110=12
+Column_1123=12
+Column_1165=12
+Column_1060=11
+Column_1090=11
+Column_1096=11
+Column_1026=10
+Column_1028=10
+Column_1030=10
+Column_1032=10
+Column_1115=10
+Column_1122=10
+Column_356=9
+Column_1027=9
+Column_1029=9
+Column_1031=9
+Column_1033=9
+Column_1049=9
+Column_1050=9
+Column_1058=9
+Column_1072=9
+Column_1091=9
+Column_1097=9
+Column_1112=9
+Column_1024=8
+Column_1047=8
+Column_1062=8
+Column_1108=8
+Column_1116=8
+Column_843=7
+Column_1100=7
+Column_1148=7
+Column_1034=6
+Column_1061=6
+Column_1068=6
+Column_1149=6
+Column_136=5
+Column_807=5
+Column_842=5
+Column_849=5
+Column_1038=5
+Column_1064=5
+Column_1098=5
+Column_1125=5
+Column_1174=5
+Column_1185=5
+Column_80=4
+Column_378=4
+Column_875=4
+Column_1019=4
+Column_1073=4
+Column_1074=4
+Column_1081=4
+Column_1092=4
+Column_1093=4
+Column_1114=4
+Column_1143=4
+Column_1154=4
+Column_1167=4
+Column_33=3
+Column_456=3
+Column_893=3
+Column_1039=3
+Column_1048=3
+Column_1083=3
+Column_1085=3
+Column_1105=3
+Column_1129=3
+Column_1137=3
+Column_1153=3
+Column_1168=3
+Column_428=2
+Column_630=2
+Column_656=2
+Column_806=2
+Column_926=2
+Column_935=2
+Column_1055=2
+Column_1080=2
+Column_1089=2
+Column_1094=2
+Column_1118=2
+Column_1121=2
+Column_1158=2
+Column_1159=2
+Column_1182=2
+Column_41=1
+Column_64=1
+Column_77=1
+Column_90=1
+Column_121=1
+Column_128=1
+Column_175=1
+Column_197=1
+Column_216=1
+Column_361=1
+Column_389=1
+Column_650=1
+Column_809=1
+Column_881=1
+Column_1079=1
+Column_1086=1
+Column_1087=1
+Column_1088=1
+Column_1099=1
+Column_1104=1
+Column_1140=1
+Column_1144=1
+Column_1179=1
+Column_1202=1
+Column_1211=1
+Column_1222=1
+
+parameters:
+[boosting: gbdt]
+[objective: regression]
+[metric: l2]
+[tree_learner: serial]
+[device_type: cpu]
+[data_sample_strategy: bagging]
+[data: ]
+[valid: ]
+[num_iterations: 5000]
+[learning_rate: 0.0629736]
+[num_leaves: 28]
+[num_threads: 4]
+[seed: 42]
+[deterministic: 0]
+[force_col_wise: 0]
+[force_row_wise: 0]
+[histogram_pool_size: -1]
+[max_depth: -1]
+[min_data_in_leaf: 51]
+[min_sum_hessian_in_leaf: 0.001]
+[bagging_fraction: 0.559137]
+[pos_bagging_fraction: 1]
+[neg_bagging_fraction: 1]
+[bagging_freq: 1]
+[bagging_seed: 400]
+[bagging_by_query: 0]
+[feature_fraction: 0.337964]
+[feature_fraction_bynode: 1]
+[feature_fraction_seed: 30056]
+[extra_trees: 0]
+[extra_seed: 12879]
+[early_stopping_round: 0]
+[early_stopping_min_delta: 0]
+[first_metric_only: 0]
+[max_delta_step: 0]
+[lambda_l1: 6.00725]
+[lambda_l2: 0.00374467]
+[linear_lambda: 0]
+[min_gain_to_split: 0]
+[drop_rate: 0.1]
+[max_drop: 50]
+[skip_drop: 0.5]
+[xgboost_dart_mode: 0]
+[uniform_drop: 0]
+[drop_seed: 17869]
+[top_rate: 0.2]
+[other_rate: 0.1]
+[min_data_per_group: 100]
+[max_cat_threshold: 32]
+[cat_l2: 10]
+[cat_smooth: 10]
+[max_cat_to_onehot: 4]
+[top_k: 20]
+[monotone_constraints: ]
+[monotone_constraints_method: basic]
+[monotone_penalty: 0]
+[feature_contri: ]
+[forcedsplits_filename: ]
+[refit_decay_rate: 0.9]
+[cegb_tradeoff: 1]
+[cegb_penalty_split: 0]
+[cegb_penalty_feature_lazy: ]
+[cegb_penalty_feature_coupled: ]
+[path_smooth: 0]
+[interaction_constraints: ]
+[verbosity: -1]
+[saved_feature_importance_type: 0]
+[use_quantized_grad: 0]
+[num_grad_quant_bins: 4]
+[quant_train_renew_leaf: 0]
+[stochastic_rounding: 1]
+[linear_tree: 0]
+[max_bin: 255]
+[max_bin_by_feature: ]
+[min_data_in_bin: 3]
+[bin_construct_sample_cnt: 200000]
+[data_random_seed: 175]
+[is_enable_sparse: 1]
+[enable_bundle: 1]
+[use_missing: 1]
+[zero_as_missing: 0]
+[feature_pre_filter: 1]
+[pre_partition: 0]
+[two_round: 0]
+[header: 0]
+[label_column: ]
+[weight_column: ]
+[group_column: ]
+[ignore_column: ]
+[categorical_feature: ]
+[forcedbins_filename: ]
+[precise_float_parser: 0]
+[parser_config_file: ]
+[objective_seed: 16083]
+[num_class: 1]
+[is_unbalance: 0]
+[scale_pos_weight: 1]
+[sigmoid: 1]
+[boost_from_average: 1]
+[reg_sqrt: 0]
+[alpha: 0.9]
+[fair_c: 1]
+[poisson_max_delta_step: 0.7]
+[tweedie_variance_power: 1.5]
+[lambdarank_truncation_level: 30]
+[lambdarank_norm: 1]
+[label_gain: ]
+[lambdarank_position_bias_regularization: 0]
+[eval_at: ]
+[multi_error_top_k: 1]
+[auc_mu_weights: ]
+[num_machines: 1]
+[local_listen_port: 12400]
+[time_out: 120]
+[machine_list_filename: ]
+[machines: ]
+[gpu_platform_id: -1]
+[gpu_device_id: -1]
+[gpu_use_dp: 0]
+[num_gpu: 1]
+
+end of parameters
+
+pandas_categorical:null

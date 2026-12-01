@@ -83,6 +83,11 @@ def train_torch(cfg, train, val, targets, task, data, out):
     """Trains a torch model with the epoch loop; returns a function frame -> predictions."""
     if cfg.train.epochs < 1 or cfg.train.batch_size < 1:
         raise ValueError('epochs and batch_size must be positive')
+    # LP-FT: freeze_epochs must leave at least one epoch for the unfrozen phase.
+    if cfg.model.get('freeze_epochs', 0) >= cfg.train.epochs:
+        raise ValueError(f'model.freeze_epochs={cfg.model.freeze_epochs} leaves no epoch with an '
+                         f'unfrozen encoder (train.epochs={cfg.train.epochs}); use '
+                         f'model.freeze_encoder=true to freeze the whole run')
     model = MODELS[cfg.model.type](cfg.model, cfg.readout, len(targets), data, cfg.device)
     model.fit_preprocessing(train)  # Feature scaling etc. is fitted on the training split ONLY.
     mean = torch.zeros(len(targets), device=model.device)
@@ -98,6 +103,10 @@ def train_torch(cfg, train, val, targets, task, data, out):
     optimizer = torch.optim.AdamW(model.param_groups(), weight_decay=cfg.train.weight_decay)
     best = float('inf')
     for epoch in range(1, cfg.train.epochs + 1):
+        phase = {}
+        if hasattr(model, 'on_epoch_start'):
+            # e.g. Atom-JEPA unfreezes its encoder after model.freeze_epochs; returns history fields.
+            phase = model.on_epoch_start(epoch) or {}
         model.train()
         loss_sum, observed = 0., 0
         for batch in train_loader:
@@ -120,7 +129,7 @@ def train_torch(cfg, train, val, targets, task, data, out):
         if primary is None:
             raise ValueError('Validation metric undefined; check endpoint coverage and split')
         selection = primary if task == 'regression' else -primary
-        record = {'epoch': epoch, 'train_loss': loss_sum / observed, **score}
+        record = {'epoch': epoch, **phase, 'train_loss': loss_sum / observed, **score}
         with (out / 'history.jsonl').open('a') as f:
             f.write(json.dumps(record) + '\n')
         print(json.dumps(record), flush=True)

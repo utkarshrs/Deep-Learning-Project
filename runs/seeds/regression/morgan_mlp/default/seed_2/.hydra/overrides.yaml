@@ -1,0 +1,4 @@
+- model=morgan_mlp
+- task=regression
+- device=cpu
+- seed=2

@@ -1,0 +1,28 @@
+task: classification
+data: data
+seed: 42
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 512
+  num_layers: 6
+  dropout: 0.2718390269140476
+  input_dropout: 0.08480989528366098
+model:
+  name: morgan_rdkit_mlp
+  type: features
+  featurizers:
+  - morgan
+  - rdkit
+  morgan:
+    radius: 2
+    n_bits: 1024
+    use_counts: true
+  scaling: quantile
+  readout_lr: 0.0003109073337006077
+  feature_workers: 4
+train:
+  epochs: 100
+  batch_size: 32
+  weight_decay: 0.04973190169207532
+  grad_clip: 10.0

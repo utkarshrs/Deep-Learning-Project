@@ -1,0 +1,10 @@
+name: optuna
+best_params:
+  model.readout_lr: 0.00010674577168579633
+  train.weight_decay: 0.00016080489570097155
+  train.batch_size: 32
+  readout.hidden_dim: 1024
+  readout.num_layers: 5
+  readout.dropout: 0.2179324626328134
+  readout.input_dropout: 0.2675770065047016
+best_value: 0.342261189730764

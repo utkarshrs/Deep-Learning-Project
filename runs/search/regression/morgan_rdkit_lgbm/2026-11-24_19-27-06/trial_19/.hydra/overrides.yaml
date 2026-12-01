@@ -1,0 +1,11 @@
+- model.params.learning_rate=0.019873864567793106
+- model.params.num_leaves=38
+- model.params.min_child_samples=28
+- model.params.subsample=0.7871626244247893
+- model.params.colsample_bytree=0.3439403689357101
+- model.params.reg_lambda=0.40589441913636404
+- model.params.reg_alpha=0.05317086697454861
+- hparams_search=lgbm_random
+- model=morgan_rdkit_lgbm
+- task=regression
+- device=cpu

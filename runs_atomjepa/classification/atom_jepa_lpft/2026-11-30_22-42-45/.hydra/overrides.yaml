@@ -1,0 +1,8 @@
+- model=atom_jepa
+- task=classification
+- seed=42
+- device=cuda
+- model.name=atom_jepa_lpft
+- model.num_conformers=1
+- model.freeze_encoder=false
+- model.freeze_epochs=5

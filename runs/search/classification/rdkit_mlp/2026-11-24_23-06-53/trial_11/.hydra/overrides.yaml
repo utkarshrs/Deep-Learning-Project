@@ -1,0 +1,11 @@
+- model.readout_lr=0.00012181930181910018
+- train.weight_decay=0.0005465960667547246
+- train.batch_size=64
+- readout.hidden_dim=512
+- readout.num_layers=3
+- readout.dropout=0.01032549973286434
+- readout.input_dropout=0.22751359615084243
+- hparams_search=mlp_random
+- model=rdkit_mlp
+- task=classification
+- device=cpu

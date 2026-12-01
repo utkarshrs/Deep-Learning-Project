@@ -1,0 +1,11 @@
+- model.readout_lr=0.00015692794993933554
+- train.weight_decay=1.6357191085058403e-05
+- train.batch_size=128
+- readout.hidden_dim=512
+- readout.num_layers=3
+- readout.dropout=0.02768716021059897
+- readout.input_dropout=0.09047959034428274
+- hparams_search=mlp_random
+- model=morgan_rdkit_mlp
+- task=regression
+- device=cpu

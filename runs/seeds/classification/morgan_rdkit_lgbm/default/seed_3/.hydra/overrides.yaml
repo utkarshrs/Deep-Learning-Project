@@ -1,0 +1,4 @@
+- model=morgan_rdkit_lgbm
+- task=classification
+- device=cpu
+- seed=3

@@ -1,0 +1,28 @@
+task: regression
+data: data
+seed: 42
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 256
+  num_layers: 3
+  dropout: 0.0340370369873601
+  input_dropout: 0.07558229647382787
+model:
+  name: morgan_rdkit_mlp
+  type: features
+  featurizers:
+  - morgan
+  - rdkit
+  morgan:
+    radius: 2
+    n_bits: 1024
+    use_counts: true
+  scaling: quantile
+  readout_lr: 0.0003349059623229703
+  feature_workers: 4
+train:
+  epochs: 100
+  batch_size: 256
+  weight_decay: 0.000267194529127506
+  grad_clip: 10.0

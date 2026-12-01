@@ -1,0 +1,11 @@
+- model=morgan_mlp
+- task=classification
+- device=cpu
+- model.readout_lr=0.00017509479620199023
+- train.weight_decay=0.0030613543792987557
+- train.batch_size=128
+- readout.hidden_dim=512
+- readout.num_layers=4
+- readout.dropout=0.11370731398666162
+- readout.input_dropout=0.07630694453111787
+- seed=2

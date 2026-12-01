@@ -1,0 +1,33 @@
+task: classification
+data: data
+seed: 1
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 512
+  num_layers: 3
+  dropout: 0.1
+  input_dropout: 0.0
+model:
+  name: morgan_rdkit_lgbm
+  type: lightgbm
+  featurizers:
+  - morgan
+  - rdkit
+  morgan:
+    radius: 2
+    n_bits: 1024
+    use_counts: true
+  feature_workers: 4
+  early_stopping_rounds: 200
+  params:
+    n_estimators: 5000
+    learning_rate: 0.07880369761217118
+    num_leaves: 21
+    min_child_samples: 17
+    subsample: 0.9459616775078361
+    subsample_freq: 1
+    colsample_bytree: 0.4127872950707386
+    reg_lambda: 0.6539647417815888
+    reg_alpha: 0.0025171410325101444
+    n_jobs: 4

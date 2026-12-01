@@ -1,0 +1,23 @@
+task: regression
+data: data
+seed: 1
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 512
+  num_layers: 4
+  dropout: 0.2960209656359195
+  input_dropout: 0.171675571737262
+model:
+  name: rdkit_mlp
+  type: features
+  featurizers:
+  - rdkit
+  scaling: none
+  readout_lr: 0.00029550509331092317
+  feature_workers: 4
+train:
+  epochs: 100
+  batch_size: 64
+  weight_decay: 0.004673492174823725
+  grad_clip: 10.0

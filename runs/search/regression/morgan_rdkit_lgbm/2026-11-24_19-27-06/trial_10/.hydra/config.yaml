@@ -1,0 +1,33 @@
+task: regression
+data: data
+seed: 42
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 512
+  num_layers: 3
+  dropout: 0.1
+  input_dropout: 0.0
+model:
+  name: morgan_rdkit_lgbm
+  type: lightgbm
+  featurizers:
+  - morgan
+  - rdkit
+  morgan:
+    radius: 2
+    n_bits: 1024
+    use_counts: true
+  feature_workers: 4
+  early_stopping_rounds: 200
+  params:
+    n_estimators: 5000
+    learning_rate: 0.09472387696052412
+    num_leaves: 28
+    min_child_samples: 94
+    subsample: 0.802422759872523
+    subsample_freq: 1
+    colsample_bytree: 0.38266861072923575
+    reg_lambda: 0.0014346671987806323
+    reg_alpha: 0.01352782107034763
+    n_jobs: 4

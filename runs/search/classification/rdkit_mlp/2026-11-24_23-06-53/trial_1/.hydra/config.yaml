@@ -1,0 +1,23 @@
+task: classification
+data: data
+seed: 42
+device: cpu
+readout:
+  type: mlp
+  hidden_dim: 1024
+  num_layers: 4
+  dropout: 0.009394900218177571
+  input_dropout: 0.1852906491227631
+model:
+  name: rdkit_mlp
+  type: features
+  featurizers:
+  - rdkit
+  scaling: none
+  readout_lr: 0.001410690937355148
+  feature_workers: 4
+train:
+  epochs: 100
+  batch_size: 32
+  weight_decay: 0.030202896401586646
+  grad_clip: 10.0

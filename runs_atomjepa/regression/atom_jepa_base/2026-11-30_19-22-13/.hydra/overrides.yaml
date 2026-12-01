@@ -1,0 +1,8 @@
+- model=atom_jepa
+- task=regression
+- seed=42
+- device=cuda
+- model.name=atom_jepa_base
+- model.num_conformers=1
+- model.freeze_encoder=false
+- model.freeze_epochs=0

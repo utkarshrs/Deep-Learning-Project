@@ -1,0 +1,311 @@
+% 02456 Deep Learning Project Report (DTU Compute, Fall 2026)
+% Uses 02456.sty and IEEEbib.bst from the provided course template.
+\documentclass{article}
+\usepackage{amsmath,graphicx,booktabs,multirow,url,times,02456}
+
+\toappear{02456 Deep Learning, DTU Compute, Fall 2026}
+
+% Title
+% -----
+\title{Predicting CYP Inhibition with Molecular Foundation Models}
+
+% Author names and student numbers (replace placeholders before submission)
+% -------------------------------------------------------------------------
+\name{%
+  Author One (sXXXXXX), Author Two (sXXXXXX)
+}
+\address{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Cytochrome P450 (CYP) enzymes play a major role in drug metabolism, so predicting whether a candidate molecule inhibits them is important in early drug discovery. In this project, we evaluate three model families on the OpenADMET CYP Inhibition benchmark across two tasks: multi-task regression of direct inhibition ($\text{pIC}_{50}$ for four enzymes, measured by MA-ST-RAE, lower is better) and multi-task classification of time-dependent inhibition (TDI for two enzymes, measured by macro MCC at threshold 0.5, higher is better). We compare tuned molecular-feature baselines (MLPs and LightGBM on Morgan fingerprints and RDKit descriptors), a 3D pretrained foundation model (Atom-JEPA), and a 2D graph foundation model (CheMeleon). All model choices are made strictly on the validation set. On the held-out test set, both foundation models outperform the tuned baseline on regression, with 5-conformer Atom-JEPA achieving the lowest error (0.729 vs.\ 0.747 for CheMeleon and 0.756 for LightGBM). On classification, fine-tuned CheMeleon performs best (0.252 MCC), ahead of the Morgan+RDKit MLP baseline (0.204) and LP-FT Atom-JEPA (0.194).
+\end{abstract}
+
+% =========================================================================
+\section{Introduction and Setup}
+\label{sec:intro}
+% =========================================================================
+
+In drug discovery, inhibiting Cytochrome P450 (CYP) enzymes can slow down how the body clears other medicines, causing unwanted drug--drug interactions. Testing every candidate compound in the lab is slow and expensive, so machine learning models are used to flag risky molecules early. A key question is whether pretrained molecular foundation models improve over simpler models built on classical chemical features when experimental data are limited.
+
+We study this question on two tasks from the OpenADMET CYP Inhibition dataset:
+\begin{itemize}
+  \item \textbf{Regression (Direct Inhibition):} Predict continuous $\text{pIC}_{50}$ values for four enzymes (CYP1A2, CYP2C9, CYP2D6, CYP3A4), where higher $\text{pIC}_{50}$ means stronger inhibition. Performance is measured by macro-averaged ST-RAE (MA-ST-RAE, lower is better), which measures prediction error outside each label's credible interval relative to predicting the training mean.
+  \item \textbf{Classification (Time-Dependent Inhibition, TDI):} Predict binary inhibition labels for CYP2D6 and CYP3A4. Performance is measured by macro Matthews Correlation Coefficient (MCC, higher is better) using a fixed probability threshold of 0.5.
+\end{itemize}
+
+Using the provided pipeline, we generate 3D molecular conformers (ETKDGv3 + MMFF94 via RDKit~\cite{rdkit}) and split the data 70/15/15 into train, validation, and test sets with \texttt{GroupShuffleSplit} on canonical SMILES (seed 42). Grouping by canonical SMILES across both tables ensures that the same molecule never appears in different splits. Two molecules failed conformer generation and were excluded, leaving 3,415 / 728 / 762 molecules (train / val / test) for regression and 3,382 / 715 / 723 for classification. Not every molecule is labelled for every enzyme, and classification labels are imbalanced (about 20--27\% positive; full per-enzyme counts are given in Appendix~\ref{app:data}, Table~\ref{tab:dataset}).
+
+Neural models are trained with masked losses computed only over observed labels: MSE on training-standardized targets for regression, and binary cross-entropy with logits for classification. Preprocessing (target scaling and feature quantile scaling) is always fitted on the training split only. We use the validation split to choose checkpoints, hyperparameters, and final model configurations, and inspect the test set only for the locked final models.
+
+% =========================================================================
+\section{Molecular-Feature Baselines}
+\label{sec:baselines}
+% =========================================================================
+
+We explored all four starter baselines so we could understand which classical features matter most before choosing a final baseline for each task:
+\begin{enumerate}
+  \item \texttt{morgan\_mlp}: 1024-bit count Morgan fingerprints (radius 2)~\cite{ecfp2010} fed to a multi-layer perceptron (MLP).
+  \item \texttt{rdkit\_mlp}: 200 normalized 2D RDKit physicochemical descriptors~\cite{rdkit} fed to an MLP.
+  \item \texttt{morgan\_rdkit\_mlp}: Concatenated Morgan + RDKit features (1224 dims) with quantile scaling fed to an MLP.
+  \item \texttt{morgan\_rdkit\_lgbm}: One LightGBM~\cite{lightgbm2017} model per enzyme on the same concatenated features, using validation early stopping (200 rounds).
+\end{enumerate}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig1_baselines_val.png}
+  \caption{Validation performance of the four molecular-feature baselines (default vs.\ tuned, mean $\pm$ std over seeds 1--5). Orange marks the validation-selected baseline for each task: \texttt{morgan\_rdkit\_lgbm} (\texttt{trial\_28}) for regression and \texttt{morgan\_rdkit\_mlp} (\texttt{trial\_0}) for classification.}
+  \label{fig:baselines_val}
+\end{figure*}
+
+\textbf{Tuning protocol.} We ran a 30-trial random search per model and task on seed 42 using the Hydra Optuna sweeper~\cite{optuna2019}. For the MLPs (100 epochs, best validation epoch kept), we searched over learning rate, weight decay, batch size, hidden width, depth, dropout, and an added \emph{input dropout} layer that randomly masks input features during training to reduce overfitting on sparse fingerprints. For LightGBM, we searched over learning rate, \texttt{num\_leaves}, \texttt{min\_child\_samples}, row/column subsampling, and L1/L2 penalties. The full search spaces and selected settings are listed in Appendix~\ref{app:hparams} (Tables~\ref{tab:search_space} and~\ref{tab:chosen_hparams}).
+
+Because the best of 30 trials on a single seed can reflect luck, we reran the top validation trials and the default settings on five fresh training seeds (1--5, excluding seed 42). When two configs were statistically tied on validation, we preferred the smaller or more stable one.
+
+\textbf{Validation findings.} Figure~\ref{fig:baselines_val} summarizes the 5-seed validation results (exact numbers in Appendix~\ref{app:hparams}, Table~\ref{tab:baseline_val}):
+\begin{itemize}
+  \item \textbf{RDKit descriptors are critical.} On regression, \texttt{morgan\_mlp} lags far behind (0.831), whereas adding RDKit descriptors drops validation error by about 0.10 (to 0.728 for \texttt{morgan\_rdkit\_mlp} and 0.721 for \texttt{morgan\_rdkit\_lgbm}).
+  \item \textbf{Multi-seed verification prevented overfitting.} Several search winners on seed 42 dropped noticeably on seeds 1--5 (for example, \texttt{morgan\_rdkit\_mlp} \texttt{trial\_7} fell from 0.342 to 0.293 on classification). Selecting on the 5-seed mean avoided picking lucky single-seed runs.
+  \item \textbf{Selected baselines.} For \textbf{regression}, we selected \texttt{morgan\_rdkit\_lgbm} (\texttt{trial\_28}, val $0.721 \pm 0.003$), which had the lowest validation error, smallest seed spread, and fast training. For \textbf{classification}, we selected \texttt{morgan\_rdkit\_mlp} (\texttt{trial\_0}, val $0.305 \pm 0.014$); it tied the largest trial (\texttt{trial\_29}, $0.314 \pm 0.019$) while being much smaller ($4\times512$ vs.\ $6\times2048$). LightGBM struggled on classification (val $0.167 \pm 0.027$) because it predicted almost no positives for the imbalanced CYP2D6 target at the 0.5 threshold.
+\end{itemize}
+
+% =========================================================================
+\section{Fine-Tuning Atom-JEPA}
+\label{sec:atomjepa}
+% =========================================================================
+
+Atom-JEPA~\cite{atomjepa2026} is a 3D molecular foundation model pretrained with a Joint-Embedding Predictive Architecture, where the encoder learns to predict latent representations of masked 3D atomic substructures from their surrounding geometry. We start from the released \texttt{molecules} checkpoint with a 3-layer, 512-unit MLP readout (dropout 0.1), trained for 20 epochs with AdamW (batch size 8, encoder LR $10^{-5}$, readout LR $10^{-3}$, weight decay $10^{-4}$). Because the 3D encoder is much heavier to train than the baselines or 2D models, each Atom-JEPA configuration was run on a single seed (42), which we account for when interpreting the results.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig2_atomjepa_val.png}
+  \caption{Validation performance of the five Atom-JEPA fine-tuning strategies (seed 42). Orange marks the validation-selected strategy for each task: \texttt{conf5} (5 conformers, full fine-tuning) for regression and \texttt{lpft} (5 frozen warmup epochs, then full fine-tuning) for classification.}
+  \label{fig:atomjepa_val}
+\end{figure*}
+
+To study how best to adapt Atom-JEPA, we ran controlled one-change-at-a-time experiments along \textbf{two distinct directions}:
+\begin{enumerate}
+  \item \textbf{Freezing strategies:} We compared full end-to-end fine-tuning from epoch 1 (\texttt{base}), keeping the pretrained encoder completely frozen (\texttt{probe}), and linear-probe-then-fine-tune (\texttt{lpft})~\cite{kumar2022lpft}, where only the readout trains for the first 5 epochs before unfreezing the encoder for epochs 6--20. The motivation for LP-FT is that a randomly initialized readout can send noisy gradients into the pretrained encoder early in training.
+  \item \textbf{Multiple 3D conformers:} Flexible drug molecules adopt multiple 3D shapes, so a single conformer may not represent the active binding geometry. We generated 5 conformers per molecule using the same ETKDGv3 + MMFF94 protocol (falling back to 1 conformer if multi-conformer embedding failed). During training, one random conformer is sampled per molecule each epoch (acting as 3D data augmentation); during validation and testing, predictions are averaged over all 5 conformers. We tested this both with full fine-tuning (\texttt{conf5}) and combined with LP-FT (\texttt{lpft\_conf5}).
+\end{enumerate}
+
+\textbf{Validation findings.} Figure~\ref{fig:atomjepa_val} shows the validation results across all five strategies (epoch-by-epoch learning curves are shown in Appendix~\ref{app:extra_results}, Figure~\ref{fig:atomjepa_curves}):
+\begin{itemize}
+  \item \textbf{Unfreezing the encoder is essential.} Keeping the encoder frozen (\texttt{probe}) performs poorly on both tasks (0.768 MA-ST-RAE on regression, 0.164 MCC on classification). The pretrained 3D features need task-specific adaptation to predict CYP binding.
+  \item \textbf{Multiple conformers help regression most.} Using 5 conformers with full fine-tuning (\texttt{conf5}) achieves the best validation regression error (0.650 vs.\ 0.670 for \texttt{base}), clearly outperforming the best baseline (0.721). Averaging over 5 conformers reduces noise from any single 3D geometry.
+  \item \textbf{LP-FT helps classification most.} On TDI classification, warming up the readout for 5 epochs (\texttt{lpft}) raises validation MCC from 0.296 (\texttt{base}) to 0.363. In the learning curves (Figure~\ref{fig:atomjepa_curves}), \texttt{lpft} climbs steadily once the encoder unfreezes at epoch 6, avoiding early gradient distortion on the smaller, noisier classification signal. Combining both (\texttt{lpft\_conf5}) did not beat the individual winners on validation (0.658 on regression, 0.301 on classification), likely because 15 unfrozen epochs with stochastic conformer sampling were slightly under-converged.
+  \item \textbf{Selected Atom-JEPA configs.} Following strict validation selection, we chose \texttt{conf5} for regression and \texttt{lpft} for classification.
+\end{itemize}
+
+% =========================================================================
+\section{Additional Foundation Model: CheMeleon}
+\label{sec:chemeleon}
+% =========================================================================
+
+As our second molecular foundation model, we implemented and integrated \textbf{CheMeleon}~\cite{chemeleon2025} using the official pretrained checkpoint \texttt{chemeleon\_mp.pt} (Zenodo record 15460715) within Chemprop v2. CheMeleon is a 2D directed message-passing neural network (\texttt{BondMessagePassing} with mean aggregation) paired with our MLP readout head.
+
+\textbf{How CheMeleon differs from Atom-JEPA.} CheMeleon contrasts with Atom-JEPA in three main ways: (1)~\emph{Input:} it operates directly on 2D molecular graphs (atom and bond connectivity from canonical SMILES) and requires no 3D conformers; (2)~\emph{Pretraining:} rather than self-supervised 3D latent masking, CheMeleon is pretrained to predict classical molecular descriptors at scale, distilling rich 2D chemical knowledge into a neural encoder; and (3)~\emph{Compute cost:} 2D message passing is much faster than 3D equivariant attention, which allowed us to run full hyperparameter search and 5-seed evaluation.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig3_chemeleon_val.png}
+  \caption{CheMeleon validation performance (mean $\pm$ std over seeds 1--5) for the top 5 trials from the 30-trial random search and the default fine-tuning configuration. Orange marks the validation-selected configs: \texttt{trial\_15} for regression and \texttt{trial\_14} for classification.}
+  \label{fig:chemeleon_val}
+\end{figure*}
+
+\textbf{Fine-tuning protocol and validation findings.} We first screened frozen vs.\ end-to-end fine-tuning on seed 42 (30 epochs, batch size 32, encoder LR $10^{-5}$, readout LR $10^{-3}$). Just as with Atom-JEPA, fine-tuning beat freezing the encoder on both tasks: validation MCC rose from 0.257 to 0.295 on classification, and validation MA-ST-RAE improved from 0.711 to 0.700 on regression (training and validation curves in Appendix~\ref{app:extra_results}, Figure~\ref{fig:chemeleon_screen}).
+
+Keeping the encoder unfrozen, we ran a 30-trial random search over encoder LR, readout LR, weight decay, batch size, and MLP readout parameters (Appendix~\ref{app:hparams}, Table~\ref{tab:search_space}), then reran the top 5 trials and default settings on seeds 1--5 (Figure~\ref{fig:chemeleon_val}). Tuning improved both tasks consistently over the default:
+\begin{itemize}
+  \item \textbf{Regression:} \texttt{trial\_15} achieved the lowest validation error ($0.697 \pm 0.007$ vs.\ default $0.732 \pm 0.005$, better on 5/5 seeds), using a compact 2-layer 128-unit readout with strong dropout (0.49), batch size 8, and a higher encoder LR ($9.0 \times 10^{-5}$).
+  \item \textbf{Classification:} \texttt{trial\_14} achieved the highest validation MCC ($0.311 \pm 0.005$ vs.\ default $0.278 \pm 0.023$) with very low seed-to-seed variance, also favoring a compact 2-layer 128-unit readout and higher weight decay (0.041).
+\end{itemize}
+
+% =========================================================================
+\section{Final Comparison and Discussion}
+\label{sec:final}
+% =========================================================================
+
+Table~\ref{tab:final} presents the consolidated held-out test results for the validation-selected configurations of all three model families across both tasks.
+
+\begin{table*}[t]
+  \centering
+  \caption{Consolidated test-set comparison of validation-selected configurations across both prediction tasks. Baseline and CheMeleon scores are mean $\pm$ std over training seeds 1--5; Atom-JEPA was run on a single seed (42) due to higher 3D training cost. Best test score per task is in \textbf{bold}.}
+  \label{tab:final}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}l lcc c lcc@{}}
+    \toprule
+    & \multicolumn{3}{c}{\textbf{Regression: MA-ST-RAE ($\downarrow$)}} & & \multicolumn{3}{c}{\textbf{Classification: Macro MCC ($\uparrow$)}} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+    \textbf{Model Family} & \textbf{Selected Config} & \textbf{Val} & \textbf{Test} & & \textbf{Selected Config} & \textbf{Val} & \textbf{Test} \\
+    \midrule
+    Feature Baseline & \texttt{morgan\_rdkit\_lgbm} (\texttt{trial\_28}) & $0.721 \pm 0.003$ & $0.756 \pm 0.005$ & & \texttt{morgan\_rdkit\_mlp} (\texttt{trial\_0}) & $0.305 \pm 0.014$ & $0.204 \pm 0.018$ \\
+    Atom-JEPA (3D FM) & \texttt{atom\_jepa\_conf5} (seed 42) & $0.650$ & $\mathbf{0.729}$ & & \texttt{atom\_jepa\_lpft} (seed 42) & $0.363$ & $0.194$ \\
+    CheMeleon (2D FM) & \texttt{chemeleon} (\texttt{trial\_15}) & $0.697 \pm 0.007$ & $0.747 \pm 0.006$ & & \texttt{chemeleon} (\texttt{trial\_14}) & $0.311 \pm 0.005$ & $\mathbf{0.252 \pm 0.027}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\textbf{What the results tell us about molecular pretraining.}
+Both pretrained foundation models outperform the tuned feature baseline on direct inhibition regression (MA-ST-RAE: 0.729 for Atom-JEPA and 0.747 for CheMeleon vs.\ 0.756 for LightGBM). Atom-JEPA's advantage on regression comes largely from CYP2C9 (0.637 vs.\ 0.720 for CheMeleon and 0.823 for LightGBM) and CYP3A4 (0.459 vs.\ 0.509 and 0.475; see Appendix~\ref{app:extra_results}, Figure~\ref{fig:per_enzyme}). This suggests that 3D atomic geometry and multi-conformer averaging capture steric and shape effects that matter for direct enzyme binding affinity.
+
+On TDI classification, however, 2D CheMeleon is the clear winner (0.252 test MCC vs.\ 0.204 for the MLP baseline and 0.194 for Atom-JEPA), leading on both CYP3A4 (0.384) and CYP2D6 (0.120). Time-dependent inhibition often depends on specific reactive 2D functional groups (metabolic alerts) that chemically modify the enzyme, which CheMeleon's descriptor-pretrained 2D graph encoder captures effectively without the noise of 3D conformer generation.
+
+\textbf{Protocol differences and limitations.}
+We intentionally adapted our training protocols to each model's compute cost. Baselines and CheMeleon trained fast enough to run 30-trial random searches and 5-seed evaluations, reducing variance and giving reliable uncertainty estimates. For Atom-JEPA, full 30-trial sweeps were impractical, so we instead ran controlled ablations over freezing and conformer count on seed 42. Because single-seed scores carry higher variance, the exact gap between Atom-JEPA and CheMeleon should be interpreted with some caution.
+
+\textbf{Validation-to-test drop and enzyme difficulty.}
+Across all neural models, classification MCC drops substantially from validation to test (e.g., 0.305 $\rightarrow$ 0.204 for \texttt{morgan\_rdkit\_mlp}; 0.363 $\rightarrow$ 0.194 for Atom-JEPA). Two factors explain this: first, selecting the best epoch directly on validation MCC optimizes for the noisy 0.5 threshold on a small validation set; second, CYP2D6 has only 222 labelled test molecules (57 positives) and proves very hard for every model (test MCC 0.04--0.12, and test ST-RAE 0.92--0.98 on regression). By contrast, CYP3A4 has more than twice as many labels and much stronger predictions across all three families (Figure~\ref{fig:per_enzyme}).
+
+% =========================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+% =========================================================================
+
+We compared classical molecular-feature baselines against two pretrained foundation models on CYP direct and time-dependent inhibition. End-to-end fine-tuning was consistently superior to frozen probing for both foundation models, and simple task-aware adaptations—multi-conformer averaging for 3D Atom-JEPA and compact, well-regularized readouts for 2D CheMeleon—made a clear difference. Overall, 3D Atom-JEPA achieved the best regression performance (0.729 MA-ST-RAE) while 2D CheMeleon achieved the best classification performance (0.252 MCC), showing that 3D and 2D molecular pretraining offer complementary strengths across ADMET endpoints.
+
+\vfill
+\pagebreak
+
+% =========================================================================
+% References (not counted toward the 4-page limit)
+% =========================================================================
+\bibliographystyle{IEEEbib}
+\bibliography{references}
+
+% =========================================================================
+% Appendices (optional, max 10 pages; every section/table/figure referenced
+% from the main text)
+% =========================================================================
+\newpage
+\appendix
+\onecolumn
+
+\section{Dataset Details}
+\label{app:data}
+
+Table~\ref{tab:dataset} lists the number of labelled molecules per enzyme across the training, validation, and test splits created by \texttt{prepare\_data.py} (seed 42, 70/15/15 grouped by canonical SMILES). Note that CYP2D6 has the fewest classification labels, contributing to higher metric variance on that endpoint.
+
+\begin{table}[h]
+  \centering
+  \caption{Per-enzyme labelled molecule counts across splits (classification positive rates in parentheses).}
+  \label{tab:dataset}
+  \small
+  \begin{tabular}{@{}l rrr@{}}
+    \toprule
+    \textbf{Task / Enzyme} & \textbf{Train} & \textbf{Validation} & \textbf{Test} \\
+    \midrule
+    \multicolumn{4}{@{}l}{\emph{Regression (Direct Inhibition $\text{pIC}_{50}$; total molecules: 3,415 / 728 / 762)}} \\
+    CYP1A2 & 973 & 210 & 229 \\
+    CYP2C9 & 877 & 209 & 199 \\
+    CYP2D6 & 1,041 & 230 & 222 \\
+    CYP3A4 & 1,624 & 337 & 374 \\
+    \midrule
+    \multicolumn{4}{@{}l}{\emph{Classification (TDI; total molecules: 3,382 / 715 / 723)}} \\
+    CYP2D6 & 1,045 (19.5\%) & 230 (27.4\%) & 222 (25.7\%) \\
+    CYP3A4 & 2,516 (21.3\%) & 530 (20.4\%) & 536 (22.2\%) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% =========================================================================
+\section{Hyperparameter Search and Selected Settings}
+\label{app:hparams}
+
+Table~\ref{tab:search_space} details the random search ranges used in the 30-trial Optuna sweeps for the MLP baselines, LightGBM, and CheMeleon. Table~\ref{tab:chosen_hparams} reports the exact hyperparameters of the validation-selected configurations, and Table~\ref{tab:baseline_val} provides the complete 5-seed validation numbers for all four molecular-feature baselines shown in Figure~\ref{fig:baselines_val}.
+
+\begin{table}[h]
+  \centering
+  \caption{Hyperparameter search spaces (30 random trials per model and task on seed 42).}
+  \label{tab:search_space}
+  \footnotesize
+  \begin{tabular}{@{}ll p{9.5cm}@{}}
+    \toprule
+    \textbf{Model Family} & \textbf{Hyperparameter} & \textbf{Range / Values} \\
+    \midrule
+    \multirow{4}{*}{MLP Baselines (100 epochs)}
+      & \texttt{readout\_lr}, \texttt{weight\_decay} & $[10^{-4}, 3\times10^{-3}]$ (log), $[10^{-5}, 10^{-1}]$ (log) \\
+      & \texttt{batch\_size} & $\{32, 64, 128, 256\}$ \\
+      & \texttt{hidden\_dim}, \texttt{num\_layers} & $\{128, 256, 512, 1024, 2048\}$, $\{2, 3, 4, 5, 6\}$ \\
+      & \texttt{dropout}, \texttt{input\_dropout} & $[0.0, 0.5]$, $[0.0, 0.3]$ \\
+    \midrule
+    \multirow{3}{*}{LightGBM (early stop 200)}
+      & \texttt{learning\_rate}, \texttt{num\_leaves} & $[0.01, 0.1]$ (log), $[8, 128]$ (log) \\
+      & \texttt{min\_child\_samples}, \texttt{subsample} & $[5, 100]$ (log), $[0.5, 1.0]$ \\
+      & \texttt{colsample\_bytree}, \texttt{reg\_lambda}, \texttt{reg\_alpha} & $[0.05, 0.5]$, $[10^{-3}, 10]$ (log), $[10^{-3}, 10]$ (log) \\
+    \midrule
+    \multirow{2}{*}{CheMeleon (30 epochs)}
+      & \texttt{encoder\_lr}, \texttt{batch\_size} & $[10^{-6}, 10^{-4}]$ (log), $\{8, 16, 32\}$ \\
+      & Readout \& regularization & Same as MLP baselines above \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[h]
+  \centering
+  \caption{Hyperparameters of the final validation-selected baseline and CheMeleon configurations.}
+  \label{tab:chosen_hparams}
+  \footnotesize
+  \begin{tabular}{@{}ll p{9.5cm}@{}}
+    \toprule
+    \textbf{Model (Task)} & \textbf{Trial} & \textbf{Selected Hyperparameters} \\
+    \midrule
+    \texttt{morgan\_rdkit\_lgbm} (Reg.) & \texttt{trial\_28} & \texttt{lr}=0.0169, \texttt{leaves}=15, \texttt{min\_child}=5, \texttt{sub}=0.717, \texttt{col}=0.190, $\lambda$=0.610, $\alpha$=0.032 \\
+    \texttt{morgan\_rdkit\_mlp} (Cls.) & \texttt{trial\_0} & \texttt{lr}=$6.47\times10^{-4}$, \texttt{wd}=$7.26\times10^{-3}$, \texttt{bs}=256, $4\times512$, \texttt{drop}=0.010, \texttt{in\_drop}=0.250 \\
+    \texttt{chemeleon} (Reg.) & \texttt{trial\_15} & \texttt{enc\_lr}=$9.02\times10^{-5}$, \texttt{ro\_lr}=$1.97\times10^{-3}$, \texttt{wd}=$2.25\times10^{-4}$, \texttt{bs}=8, $2\times128$, \texttt{drop}=0.491, \texttt{in\_drop}=0.144 \\
+    \texttt{chemeleon} (Cls.) & \texttt{trial\_14} & \texttt{enc\_lr}=$3.39\times10^{-5}$, \texttt{ro\_lr}=$1.28\times10^{-3}$, \texttt{wd}=$4.12\times10^{-2}$, \texttt{bs}=32, $2\times128$, \texttt{drop}=0.032, \texttt{in\_drop}=0.146 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[h]
+  \centering
+  \caption{Validation scores (mean $\pm$ std over seeds 1--5) for all four molecular-feature baselines. Selected baselines in \textbf{bold}.}
+  \label{tab:baseline_val}
+  \small
+  \begin{tabular}{@{}l cc cc@{}}
+    \toprule
+    & \multicolumn{2}{c}{\textbf{Regression Val MA-ST-RAE ($\downarrow$)}} & \multicolumn{2}{c}{\textbf{Classification Val Macro MCC ($\uparrow$)}} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+    \textbf{Baseline Model} & \textbf{Default} & \textbf{Tuned} & \textbf{Default} & \textbf{Tuned} \\
+    \midrule
+    \texttt{morgan\_mlp}        & $0.836 \pm 0.011$ & $0.831 \pm 0.009$ (\texttt{trial\_5})  & $0.196 \pm 0.014$ & $0.267 \pm 0.011$ (\texttt{trial\_10}) \\
+    \texttt{rdkit\_mlp}         & $0.747 \pm 0.006$ & $0.738 \pm 0.006$ (\texttt{trial\_5})  & $0.260 \pm 0.010$ & $0.276 \pm 0.009$ (\texttt{trial\_22}) \\
+    \texttt{morgan\_rdkit\_mlp} & $0.759 \pm 0.012$ & $0.728 \pm 0.009$ (\texttt{trial\_7})  & $0.252 \pm 0.022$ & $\mathbf{0.305 \pm 0.014}$ (\texttt{trial\_0}) \\
+    \texttt{morgan\_rdkit\_lgbm}& $0.738 \pm 0.004$ & $\mathbf{0.721 \pm 0.003}$ (\texttt{trial\_28}) & $0.134 \pm 0.008$ & $0.167 \pm 0.027$ (\texttt{trial\_14}) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% =========================================================================
+\section{Additional Training Curves and Per-Enzyme Results}
+\label{app:extra_results}
+
+Figure~\ref{fig:atomjepa_curves} shows the epoch-by-epoch validation curves for all five Atom-JEPA strategies, illustrating how \texttt{probe} plateaus early while \texttt{lpft} improves after the encoder unfreezes at epoch 6. Figure~\ref{fig:chemeleon_screen} compares frozen vs.\ fine-tuned CheMeleon during initial screening on seed 42. Finally, Figure~\ref{fig:per_enzyme} breaks down the held-out test performance of the three final models by individual CYP enzyme.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/figA1_atomjepa_curves.png}
+  \caption{Atom-JEPA validation score per epoch across all five strategies (seed 42). The vertical dotted line at epoch 5 marks the end of the frozen readout-only phase for LP-FT runs.}
+  \label{fig:atomjepa_curves}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.90\textwidth]{figures/figA2_chemeleon_screen.png}
+  \caption{CheMeleon initial screening (seed 42, default settings): frozen encoder vs.\ end-to-end fine-tuning on validation score (left) and training loss (right).}
+  \label{fig:chemeleon_screen}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/figA3_per_enzyme_test.png}
+  \caption{Per-enzyme held-out test performance for the three final validation-selected models: Baseline (\texttt{morgan\_rdkit\_lgbm} for regression, \texttt{morgan\_rdkit\_mlp} for classification), Atom-JEPA, and CheMeleon.}
+  \label{fig:per_enzyme}
+\end{figure}
+
+\end{document}

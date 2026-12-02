@@ -9,7 +9,7 @@ For each model Optuna does hyperparameter search and run 30 trials to find the b
 ## Script to run the trials over the seed
 rerun_top_trials.py is the script to run the best 5 trials (hyperparametes) over seeds 1-5 to get the average the of score.
 
-```uv pip run python rerun_top_trials.py --model <model name>```
+```uv run python rerun_top_trials.py --model <model name>```
 
 ## Atom-JEPA: how much of the encoder to train
 Three strategies, all with the same readout head and 20 epochs:

@@ -9,4 +9,3 @@ outputs/*
 .DS_Store
 .python-version
 docs/
-*.lgbm.txt

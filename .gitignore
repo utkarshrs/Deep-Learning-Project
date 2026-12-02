@@ -8,4 +8,3 @@ outputs/*
 *.pt
 .DS_Store
 .python-version
-docs/

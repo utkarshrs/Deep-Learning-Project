@@ -6,3 +6,5 @@ data/
 outputs/*
 !outputs/.gitkeep
 *.pt
+.DS_Store
+.python-version

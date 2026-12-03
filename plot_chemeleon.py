@@ -1,9 +1,3 @@
-# Make the Task 4 figures for CheMeleon.
-#
-# It only reads validation files (history.jsonl, validation_metrics.json and
-# summary.csv). It never opens test files. The figures are saved in plots/.
-#
-# Run it from the repo root:  uv run python plot_chemeleon.py
 
 import json
 from pathlib import Path
@@ -13,12 +7,10 @@ import pandas as pd
 
 Path('plots').mkdir(exist_ok=True)
 
-# The score we look at for each task, and which direction is better.
 SCORE = {'classification': 'macro_MCC', 'regression': 'macro_ST-RAE'}
 LABEL = {'classification': 'Validation macro MCC (higher is better)',
          'regression': 'Validation macro ST-RAE (lower is better)'}
 
-# The config chosen on validation for each task (see docs/selection.md).
 CHOSEN = {'classification': 'trial_14', 'regression': 'trial_15'}
 
 
@@ -29,8 +21,7 @@ def read_history(folder):
 
 
 # ---------------------------------------------------------------------------
-# Figure 1: frozen encoder vs fine-tuned encoder (seed 42, default settings).
-# Left column: validation score per epoch. Right column: training loss.
+# Figure 1: frozen encoder vs fine-tuned encoder (seed 42).
 # ---------------------------------------------------------------------------
 fig, axes = plt.subplots(2, 2, figsize=(11, 8))
 for row, task in enumerate(['classification', 'regression']):
@@ -51,7 +42,6 @@ fig.savefig('plots/chemeleon_frozen_vs_finetuned.png', dpi=150)
 
 # ---------------------------------------------------------------------------
 # Figure 2: the chosen config trained with seeds 1 to 5.
-# One line per seed shows how much the score moves from run to run.
 # ---------------------------------------------------------------------------
 fig, axes = plt.subplots(1, 2, figsize=(11, 4))
 for col, task in enumerate(['classification', 'regression']):
@@ -69,7 +59,6 @@ fig.savefig('plots/chemeleon_chosen_config_seeds.png', dpi=150)
 # ---------------------------------------------------------------------------
 # Figure 3: mean +- std over seeds 1 to 5 for each config that was rerun
 # (the top 5 trials from the 30-trial search, plus the default settings).
-# The numbers come from summary.csv, written by rerun_top_trials.py.
 # ---------------------------------------------------------------------------
 fig, axes = plt.subplots(1, 2, figsize=(11, 4))
 for col, task in enumerate(['classification', 'regression']):
@@ -87,5 +76,3 @@ for col, task in enumerate(['classification', 'regression']):
 fig.suptitle('CheMeleon: validation mean ± std over seeds 1 to 5 (orange = chosen)')
 fig.tight_layout()
 fig.savefig('plots/chemeleon_seed_summary.png', dpi=150)
-
-print('Saved 3 figures in plots/')

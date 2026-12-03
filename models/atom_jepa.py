@@ -61,10 +61,7 @@ class AtomJEPAModel(nn.Module):
         self.encoder.requires_grad_(not frozen)
 
     def on_epoch_start(self, epoch):
-        """Train only the readout for the first freeze_epochs epochs, then the whole model.
-
-        Returns the phase, which finetune.py writes to history.jsonl. The optimizer is built once
-        with both parameter groups; a frozen encoder has no gradients, so AdamW skips it."""
+        #Train only the readout for the first freeze_epochs epochs, then the whole model.
         if not self.cfg.freeze_encoder:
             was_frozen = self.encoder_frozen
             self.set_encoder_frozen(epoch <= self.cfg.freeze_epochs)
@@ -89,7 +86,7 @@ class AtomJEPAModel(nn.Module):
                           collate_fn=self.encoder.collate if shuffle else self.collate_all)
 
     def collate_all(self, items):
-        """Batch every conformer of each molecule; conformer_group maps conformers to molecules."""
+        #Batch every conformer of each molecule; conformer_group maps conformers to molecules.
         conformers = [c for cs, _ in items for c in cs]
         batch = self.encoder.collate(conformers)
         batch['conformer_group'] = torch.cat([torch.full((len(cs),), i) for i, (cs, _) in enumerate(items)])

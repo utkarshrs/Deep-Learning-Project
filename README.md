@@ -39,6 +39,25 @@ bsub -env "K=5" < make_conformers.sh
 ```
 `model.num_conformers=1` uses the original `data/conformers`.
 
+## CheMeleon: a pretrained molecule model
+CheMeleon is a model that was already trained on a very large set of molecules (a "foundation model"). It reads a molecule as a graph (atoms are nodes, bonds are edges) and turns it into a list of numbers. We take this pretrained encoder, add our own readout head (an MLP) on top, and train it on our task.
+
+The code is in `models/chemeleon.py` and the settings are in `conf/model/chemeleon.yaml`.
+
+Download the pretrained weights once (Zenodo record 15460715, file `chemeleon_mp.pt`) and put them at `~/.chemprop/chemeleon_mp.pt`.
+
+| Strategy | Overrides | What trains |
+|---|---|---|
+| Fine-tuning (default) | none | Readout at `readout_lr`, encoder at `encoder_lr` |
+| Readout only | `model.freeze_encoder=true` | Readout only; the encoder stays frozen |
+
+```
+uv run python finetune.py model=chemeleon task=classification device=cpu
+uv run python finetune.py model=chemeleon task=regression model.freeze_encoder=true device=cpu
+```
+
+For the hyperparameter search use `hparams_search=chemeleon_random` (see the Hyperparameter Finetuning section above). It searches the encoder and readout learning rates, weight decay, batch size and the readout MLP size. Run `uv run python plot_chemeleon.py` to make the plots (frozen vs fine-tuned, and the results over seeds 1-5) in the `plots` folder.
+
 ## Models Hyperparameters for the Optuna Tuning
 conf/hparams_search Directory has hyperparameters for tuning
 

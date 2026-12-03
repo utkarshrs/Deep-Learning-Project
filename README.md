@@ -39,15 +39,6 @@ bsub -env "K=5" < make_conformers.sh
 ```
 `model.num_conformers=1` uses the original `data/conformers`.
 
-### Faster GPU runs
-`model.compile=true` compiles the encoder with `torch.compile` (CUDA only; the first minutes of the job
-are spent compiling). On an A100 also use bf16; on a V100 keep fp32. The queue is set with `-q`:
-```
-bsub -env "MODEL=atom_jepa, TASK=regression, OVERRIDES=model.compile=true" < finetune.sh
-bsub -q gpua100 -env "MODEL=atom_jepa, TASK=regression, OVERRIDES=model.compile=true model.precision=bf16" < finetune.sh
-```
-If compiling fails with a C compiler error, add `module load gcc` to `finetune.sh`.
-
 ## Models Hyperparameters for the Optuna Tuning
 conf/hparams_search Directory has hyperparameters for tuning
 
